@@ -68,10 +68,13 @@
    "id": "cost-to-join-credit-union",
    "title": "What It Costs to Join a Credit Union: Share Deposits, Fees and Donations",
    "why_now": "This audit re-read join pages for every credit union we cover and found Pelican Credit Union now charges a $10 membership fee plus a $5 minimum balance ($15 total, up from $10). Readers comparing anyone-can-join paths want one table of the real up-front cost.",
-   "status": "drafted",
+   "status": "published",
    "added": "2026-11-23",
    "draft_branch": "draft/cost-to-join-credit-union",
-   "drafted": "2026-11-23"
+   "drafted": "2026-11-23",
+   "published": "2026-11-29",
+   "updated": "2026-11-29",
+   "published_url": "https://creditunionreviewer.com/cost-to-join-credit-union/"
   },
   {
    "id": "zip-code-rate-pricing",

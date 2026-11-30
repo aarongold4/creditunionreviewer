@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_verified": "2026-11-23",
+  "last_verified": "2026-11-30",
   "schema_version": "1.1",
   "count": 100,
   "sources": "Credit union websites (membership and rate pages) and NCUA Credit Union Locator records (charter, HQ, status, members, assets); ncua_charter holds each NCUA charter number.",
@@ -19,8 +19,8 @@
    "charter": "federal",
    "ncua_charter": 5536,
    "fom": {
-    "summary": "Active duty, retired, and veteran members of all branches of the armed forces, Department of Defense civilian employees and contractors, and immediate family and household members of any of the above. Family eligibility extends broadly \u2014 parents, grandparents, siblings, children, and grandchildren of someone eligible can all join.",
-    "easy_path": "If anyone in your family ever served in the military, you almost certainly qualify through them \u2014 even if they never joined Navy Federal themselves.",
+    "summary": "Active duty, retired, and veteran members of all branches of the armed forces, Department of Defense civilian employees and contractors, and immediate family and household members of any of the above. Family eligibility extends broadly — parents, grandparents, siblings, children, and grandchildren of someone eligible can all join.",
+    "easy_path": "If anyone in your family ever served in the military, you almost certainly qualify through them — even if they never joined Navy Federal themselves.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit to a savings account"
    },
@@ -34,17 +34,17 @@
    "pros": [
     "Largest credit union in the country with 350+ branches, many on or near bases worldwide",
     "Certificate specials and auto rates regularly among the best available anywhere",
-    "Very generous family eligibility \u2014 one veteran in the family tree can unlock membership for many relatives",
+    "Very generous family eligibility — one veteran in the family tree can unlock membership for many relatives",
     "24/7 phone support staffed for military time zones"
    ],
    "cons": [
     "No path to membership without a military or DoD connection",
-    "Savings account base rate is unremarkable \u2014 the good yields are in certificates",
+    "Savings account base rate is unremarkable — the good yields are in certificates",
     "So large that service can feel like a big bank at times"
    ],
    "editorial": [
-    "Navy Federal is the credit union most Americans have actually heard of, and for good reason: it is roughly three times the size of its nearest competitor and behaves like a full-service national bank that happens to return its profits to members. For military families it is close to a default choice \u2014 early pay deposit, base-adjacent branches, and lending products built around deployment realities like the Servicemembers Civil Relief Act.",
-    "The catch is the front door. Navy Federal has no donation workaround, no association membership trick, and no open charter. You either have a military or DoD connection \u2014 including through immediate family \u2014 or you don't get in. Before assuming you're excluded, though, walk your family tree: a parent or grandparent who served is enough, and household members of eligible people also qualify.",
+    "Navy Federal is the credit union most Americans have actually heard of, and for good reason: it is roughly three times the size of its nearest competitor and behaves like a full-service national bank that happens to return its profits to members. For military families it is close to a default choice — early pay deposit, base-adjacent branches, and lending products built around deployment realities like the Servicemembers Civil Relief Act.",
+    "The catch is the front door. Navy Federal has no donation workaround, no association membership trick, and no open charter. You either have a military or DoD connection — including through immediate family — or you don't get in. Before assuming you're excluded, though, walk your family tree: a parent or grandparent who served is enough, and household members of eligible people also qualify.",
     "Where Navy Federal earns its reputation is pricing on the products that matter. Its certificate specials routinely top national leaderboards, its auto loans undercut most banks, and its credit cards carry APR ranges capped below the industry norm of 29%-plus. If you qualify, it belongs on your shortlist even if you keep another credit union for daily banking."
    ],
    "website": "https://www.navyfederal.org",
@@ -83,17 +83,17 @@
    "pros": [
     "Second-largest credit union in the US with a branch in every North Carolina county",
     "A salary advance loan that is a genuine payday-loan alternative, not a fee trap",
-    "In-house mortgage servicing \u2014 your loan is never sold",
+    "In-house mortgage servicing — your loan is never sold",
     "Famously low and simple fee schedule"
    ],
    "cons": [
-    "Membership is strictly tied to NC public employment and family \u2014 no workaround",
+    "Membership is strictly tied to NC public employment and family — no workaround",
     "Technology and app experience lag the big national players",
     "Deposit rates are fair rather than market-leading"
    ],
    "editorial": [
     "SECU is what people imagine when they picture a credit union doing right by its members: a branch in all 100 North Carolina counties, a $1 checking account, and a salary advance product that exists specifically to keep state employees away from payday lenders. It is a deeply mission-driven institution that has resisted the temptation to chase growth outside its charter.",
-    "That discipline cuts both ways. There is no donation trick or association membership that gets an outsider in \u2014 if you are not connected to North Carolina public employment or to a current member's family, SECU is simply not available to you. And members occasionally grumble that the technology feels a generation behind Navy Federal or Alliant.",
+    "That discipline cuts both ways. There is no donation trick or association membership that gets an outsider in — if you are not connected to North Carolina public employment or to a current member's family, SECU is simply not available to you. And members occasionally grumble that the technology feels a generation behind Navy Federal or Alliant.",
     "For those who do qualify, the value is in the totality: low fees, fair loan pricing, mortgages that are never sold to a servicer you didn't choose, and physical access everywhere in the state. It is less a rate-shopper's credit union than a keep-everything-here credit union."
    ],
    "website": "https://www.ncsecu.org",
@@ -116,7 +116,7 @@
    "charter": "federal",
    "ncua_charter": 227,
    "fom": {
-    "summary": "Open to everyone. PenFed dropped its military-affiliation requirement in 2019 \u2014 any US citizen or permanent resident can join by opening a savings account with $5.",
+    "summary": "Open to everyone. PenFed dropped its military-affiliation requirement in 2019 — any US citizen or permanent resident can join by opening a savings account with $5.",
     "easy_path": "Just open a $5 savings account during the application. No donation, no association fee, no military connection needed.",
     "anyone_can_join": true,
     "join_cost": "$5 minimum deposit"
@@ -129,7 +129,7 @@
    },
    "rates_note": "PenFed's online savings and certificates are priced to compete with online banks, not local branches; verify current APYs at penfed.org.",
    "pros": [
-    "Anyone in the US can join \u2014 one of the largest truly open credit unions",
+    "Anyone in the US can join — one of the largest truly open credit unions",
     "Certificate and online savings rates that compete with internet banks",
     "Full product shelf: mortgages, autos, cards, personal loans",
     "Heritage of serving military members without requiring military ties"
@@ -140,8 +140,8 @@
     "Checking rates require direct deposit to hit the advertised tier"
    ],
    "editorial": [
-    "PenFed is the easiest answer to the most common credit union question: 'can I even join one?' Since 2019 the answer here is yes, full stop \u2014 a $5 savings deposit makes anyone a member. That open door, combined with online-bank-grade deposit rates, makes PenFed the default national pick for people who don't have a local credit union connection.",
-    "Functionally, PenFed behaves like a hybrid of an online bank and a traditional credit union. Its money market certificates and Premium Online Savings are priced against Marcus and Ally rather than against the bank branch on the corner, and its credit cards \u2014 particularly the Pathfinder and Power Cash Rewards lines \u2014 are competitive with major issuers.",
+    "PenFed is the easiest answer to the most common credit union question: 'can I even join one?' Since 2019 the answer here is yes, full stop — a $5 savings deposit makes anyone a member. That open door, combined with online-bank-grade deposit rates, makes PenFed the default national pick for people who don't have a local credit union connection.",
+    "Functionally, PenFed behaves like a hybrid of an online bank and a traditional credit union. Its money market certificates and Premium Online Savings are priced against Marcus and Ally rather than against the bank branch on the corner, and its credit cards — particularly the Pathfinder and Power Cash Rewards lines — are competitive with major issuers.",
     "The trade-off is service depth. Branches are sparse unless you live near Washington, DC, and member reviews of loan servicing are noticeably more mixed than at smaller credit unions. Treat PenFed as a rate-driven national institution rather than a relationship-driven local one and you'll calibrate your expectations correctly."
    ],
    "website": "https://www.penfed.org",
@@ -190,7 +190,7 @@
    ],
    "editorial": [
     "SchoolsFirst is the country's largest education-sector credit union and one of the clearest examples of a niche charter done well. Its product design assumes you get paid ten months a year: summer saver accounts smooth income across the gap, and its planning tools are built for school-district pay calendars rather than retrofitted from generic bank products.",
-    "Membership is genuinely restricted \u2014 you need a connection to California education, either directly or through family. There is no donation path. But the definition is broader than 'teacher': classified staff, college employees, school vendors' staff in some cases, and retirees all count, and one family member unlocks eligibility for the rest.",
+    "Membership is genuinely restricted — you need a connection to California education, either directly or through family. There is no donation path. But the definition is broader than 'teacher': classified staff, college employees, school vendors' staff in some cases, and retirees all count, and one family member unlocks eligibility for the rest.",
     "Member satisfaction surveys routinely place SchoolsFirst near the top of all US financial institutions, which matters more here than headline APY. If you're a California educator choosing between this and a megabank, the fee schedule alone usually settles the argument."
    ],
    "website": "https://www.schoolsfirstfcu.org",
@@ -206,19 +206,19 @@
    "hq_city": "Tukwila",
    "hq_state": "WA",
    "founded": 1935,
-   "members_approx": 1500000,
+   "members_approx": 1600000,
    "assets_b_approx": 30,
    "charter": "state",
    "ncua_charter": 62604,
    "fom": {
     "summary": "Anyone who lives, works, worships, or attends school in Washington state or select Idaho and Oregon counties; Boeing employees anywhere; and members of partner associations.",
-    "easy_path": "Washington residency is the wide-open door \u2014 no employer connection needed despite the name.",
+    "easy_path": "Washington residency is the wide-open door — no employer connection needed despite the name.",
     "anyone_can_join": false,
     "join_cost": "$10 minimum deposit online (no deposit required in person)"
    },
    "products": {
     "checking": "Free checking with no monthly fees and a first-year rate boost on initial balances",
-    "savings": "Member Advantage accounts pay an elevated rate on the first $500 \u2014 a clever incentive for small savers",
+    "savings": "Member Advantage accounts pay an elevated rate on the first $500 — a clever incentive for small savers",
     "cds": "Standard and bump-rate certificates",
     "loans": "Competitive auto and mortgage rates, plus one of the lower credit card APR ranges among large issuers"
    },
@@ -231,13 +231,13 @@
    ],
    "cons": [
     "Name still confuses people into thinking it's Boeing-only",
-    "Limited physical branches relative to its size \u2014 built around a self-service model",
+    "Limited physical branches relative to its size — built around a self-service model",
     "Best rates cap out at low balance tiers"
    ],
    "editorial": [
     "BECU's name is its biggest marketing problem: most Washingtonians don't realize that 'Boeing Employees' Credit Union' has been open to every resident of the state for years. It is now the largest credit union in the Northwest and one of the largest in the country, with a charter that requires nothing more than living, working, or studying in Washington.",
     "Its signature move is paying a meaningfully elevated APY on the first $500 in savings and checking through Member Advantage. Rate chasers with six figures will find better homes for bulk cash, but for someone building a first emergency fund, earning a top-tier rate on early dollars is a genuinely member-first design choice.",
-    "BECU runs lean on branches and pushes members toward shared branching, ATMs, and digital channels \u2014 closer to an online bank with local roots than a branch-on-every-corner institution. Pair that with consistently low loan pricing and it's the obvious first stop for anyone banking in Washington."
+    "BECU runs lean on branches and pushes members toward shared branching, ATMs, and digital channels — closer to an online bank with local roots than a branch-on-every-corner institution. Pair that with consistently low loan pricing and it's the obvious first stop for anyone banking in Washington."
    ],
    "website": "https://www.becu.org",
    "best_for": "Washington residents and Pacific Northwest savers",
@@ -261,7 +261,7 @@
    "charter": "state",
    "ncua_charter": 61650,
    "fom": {
-    "summary": "All Californians \u2014 anyone who lives or works in California can join, plus family members of existing members regardless of location.",
+    "summary": "All Californians — anyone who lives or works in California can join, plus family members of existing members regardless of location.",
     "easy_path": "California residency alone qualifies you; one of the simplest large-CU charters in the country.",
     "anyone_can_join": false,
     "join_cost": "$1 minimum deposit"
@@ -287,7 +287,7 @@
    "editorial": [
     "Golden 1 is California's everyman credit union: no employer requirement, no association dues, just proof you live or work in the state. With more than a million members and branches from Redding to San Diego, it functions as a statewide community bank that happens to be member-owned.",
     "Its center of gravity is auto lending. Golden 1 consistently prices new and used auto loans below California bank averages and runs first-time buyer programs that are friendlier than dealer financing for thin-credit borrowers. If you walk into a California dealership, the rate you bring from Golden 1 is a strong negotiating baseline.",
-    "On the deposit side it is solid rather than spectacular \u2014 the online savings tier helps, but rate maximizers will pair Golden 1 with an internet bank. Think of it as the relationship hub for Californians: checking, auto loan, branch access, with overflow savings parked wherever yields are highest."
+    "On the deposit side it is solid rather than spectacular — the online savings tier helps, but rate maximizers will pair Golden 1 with an internet bank. Think of it as the relationship hub for Californians: checking, auto loan, branch access, with overflow savings parked wherever yields are highest."
    ],
    "website": "https://www.golden1.com",
    "best_for": "California residents, especially auto loan shoppers",
@@ -309,9 +309,9 @@
    "ncua_charter": 24694,
    "fom": {
     "summary": "Anyone who lives, works, worships, attends school, or volunteers in qualifying areas of Utah, Nevada, Arizona, Idaho, Oregon, New Mexico, and part of San Bernardino County, California, plus immediate family or household of existing members, the Utah food industry, and Select Employer Groups.",
-    "easy_path": "The geographic footprint is huge across the Mountain West \u2014 most residents of Utah and Nevada qualify outright.",
+    "easy_path": "The geographic footprint is huge across the Mountain West — most residents of Utah and Nevada qualify outright.",
     "anyone_can_join": false,
-    "join_cost": "$1 minimum deposit \u2014 one of the cheapest joins anywhere"
+    "join_cost": "$1 minimum deposit — one of the cheapest joins anywhere"
    },
    "products": {
     "checking": "Multiple free checking options with no monthly fees",
@@ -328,12 +328,12 @@
    ],
    "cons": [
     "No path to join from outside the six-state footprint",
-    "Base savings rate is low \u2014 yields live in certificates",
+    "Base savings rate is low — yields live in certificates",
     "Branch density drops quickly outside Utah/Nevada"
    ],
    "editorial": [
     "America First is the Mountain West's dominant credit union, with a footprint spanning six states and a $1 membership share that makes it one of the cheapest financial institutions in America to join. In Utah it is functionally a default banking choice, with branch density rivaling any bank.",
-    "Its most underrated products are its flexible certificates. Add-on certificates let you keep contributing after opening \u2014 rare in the industry and ideal for savers building toward a goal at a locked rate \u2014 while bump options hedge against rising rates. For disciplined savers this flexibility can beat a slightly higher headline APY elsewhere.",
+    "Its most underrated products are its flexible certificates. Add-on certificates let you keep contributing after opening — rare in the industry and ideal for savers building toward a goal at a locked rate — while bump options hedge against rising rates. For disciplined savers this flexibility can beat a slightly higher headline APY elsewhere.",
     "Auto lending is the other pillar, with pricing that consistently undercuts regional banks. The main limitation is simply geography: live outside the six-state zone with no qualifying family member, and America First is off the table."
    ],
    "website": "https://www.americafirst.com",
@@ -349,7 +349,7 @@
    "hq_city": "Chicago",
    "hq_state": "IL",
    "founded": 1935,
-   "members_approx": 900000,
+   "members_approx": 970000,
    "assets_b_approx": 20,
    "charter": "state",
    "ncua_charter": 67955,
@@ -367,19 +367,19 @@
    },
    "rates_note": "Alliant prices deposits against online banks, not branch banks; verify current APYs at alliantcreditunion.org.",
    "pros": [
-    "Effectively open to anyone in the US \u2014 Alliant even pays the qualifying association fee",
+    "Effectively open to anyone in the US — Alliant even pays the qualifying association fee",
     "High-yield savings and checking rates that compete with the best online banks",
     "No overdraft fees and generous ATM rebates",
     "Polished, genuinely good mobile app"
    ],
    "cons": [
-    "Fully digital \u2014 no branch network at all",
+    "Fully digital — no branch network at all",
     "Deposit-focused; lending menu is thinner than full-service rivals",
     "Phone support hours, while decent, aren't 24/7 for everything"
    ],
    "editorial": [
-    "Alliant is the credit union for people who would otherwise pick an online bank. It has no branches, a first-rate app, savings yields that track the national online-bank leaders, and a checking account that rebates ATM fees and refuses to charge overdrafts. The cooperative structure is almost invisible in daily use \u2014 in the best way.",
-    "Joining is deliberately frictionless: if you lack a geographic or employer connection, you select 'Other: Join Alliant Credit Union Foundation' during signup and the Foundation pays the one-time $5 membership fee. That makes it, alongside PenFed and Connexus, one of the truly national 'anyone can join' credit unions \u2014 and the most digitally polished of the group.",
+    "Alliant is the credit union for people who would otherwise pick an online bank. It has no branches, a first-rate app, savings yields that track the national online-bank leaders, and a checking account that rebates ATM fees and refuses to charge overdrafts. The cooperative structure is almost invisible in daily use — in the best way.",
+    "Joining is deliberately frictionless: if you lack a geographic or employer connection, you select 'Other: Join Alliant Credit Union Foundation' during signup and the Foundation pays the one-time $5 membership fee. That makes it, alongside PenFed and Connexus, one of the truly national 'anyone can join' credit unions — and the most digitally polished of the group.",
     "What Alliant is not is a lending powerhouse. Mortgages were discontinued, and the product shelf is intentionally narrow. The play here is simple: use Alliant as your high-yield hub for savings and fee-free checking, and shop loans wherever pricing is best."
    ],
    "website": "https://www.alliantcreditunion.org",
@@ -427,8 +427,8 @@
     "Fee schedule is longer than minimalist rivals like Alliant"
    ],
    "editorial": [
-    "Mountain America is the fastest-growing of the big Mountain West credit unions and the most commercially ambitious \u2014 it advertises heavily, opens branches aggressively, and runs a business-banking operation that rivals community banks. Members get a full-service institution that doesn't make you go elsewhere for any major product.",
-    "That ambition shows up in the member experience both ways. The technology and branch coverage are excellent, and its certificate specials are genuinely worth tracking. But the culture is more sales-oriented than the sleepy local CU stereotype \u2014 expect to be offered products. Eligibility is broad within Utah, Idaho, Montana, Arizona, Nevada, and New Mexico, including an association route, but it remains a regional institution by design."
+    "Mountain America is the fastest-growing of the big Mountain West credit unions and the most commercially ambitious — it advertises heavily, opens branches aggressively, and runs a business-banking operation that rivals community banks. Members get a full-service institution that doesn't make you go elsewhere for any major product.",
+    "That ambition shows up in the member experience both ways. The technology and branch coverage are excellent, and its certificate specials are genuinely worth tracking. But the culture is more sales-oriented than the sleepy local CU stereotype — expect to be offered products. Eligibility is broad within Utah, Idaho, Montana, Arizona, Nevada, and New Mexico, including an association route, but it remains a regional institution by design."
    ],
    "website": "https://www.macu.com",
    "best_for": "Mountain West households wanting one full-service institution",
@@ -451,7 +451,7 @@
    "ncua_charter": 8111,
    "fom": {
     "summary": "People who live, work, worship, attend school, or volunteer in qualifying Texas counties (covering San Antonio, Austin, Dallas-Fort Worth and beyond), employees of select groups, military connections, and family of members.",
-    "easy_path": "The county list covers most of urban Texas \u2014 check the map before assuming you're out.",
+    "easy_path": "The county list covers most of urban Texas — check the map before assuming you're out.",
     "anyone_can_join": false,
     "join_cost": "$1 minimum deposit"
    },
@@ -464,7 +464,7 @@
    "rates_note": "Auto pricing and the no-annual-fee cash-back card are the headline products; checking pays only a token APY. Verify rates at rbfcu.org.",
    "pros": [
     "Free checking with no minimum balance games",
-    "CashBack Rewards card pays a flat 2% with no annual fee \u2014 rare at any institution",
+    "CashBack Rewards card pays a flat 2% with no annual fee — rare at any institution",
     "Consistently low Texas auto loan pricing",
     "$1 membership share"
    ],
@@ -474,8 +474,8 @@
     "Savings base rates are middling"
    ],
    "editorial": [
-    "RBFCU is the strongest argument in Texas for ditching a megabank. Its free checking has no hoops (though it pays only a token rate), and its no-annual-fee credit card pays a flat 2% back \u2014 a combination that simply doesn't exist at Chase or Bank of America. Add auto loan pricing that consistently leads the Texas market and the everyday-banking case writes itself.",
-    "Eligibility looks restrictive on paper but covers most of urban Texas in practice \u2014 the qualifying county list spans San Antonio, Austin, and the DFW metroplex. Outside Texas, though, there's no association workaround, which keeps RBFCU a regional story. For Texans, it's arguably the best all-around value in the state."
+    "RBFCU is the strongest argument in Texas for ditching a megabank. Its free checking has no hoops (though it pays only a token rate), and its no-annual-fee credit card pays a flat 2% back — a combination that simply doesn't exist at Chase or Bank of America. Add auto loan pricing that consistently leads the Texas market and the everyday-banking case writes itself.",
+    "Eligibility looks restrictive on paper but covers most of urban Texas in practice — the qualifying county list spans San Antonio, Austin, and the DFW metroplex. Outside Texas, though, there's no association workaround, which keeps RBFCU a regional story. For Texans, it's arguably the best all-around value in the state."
    ],
    "website": "https://www.rbfcu.org",
    "best_for": "Texans who want free checking, sharp auto loans and a cash-back card",
@@ -519,7 +519,7 @@
     "Service volume strains during Florida hurricane events"
    ],
    "editorial": [
-    "Suncoast is Florida's hometown giant \u2014 the state's largest credit union, grown out of Tampa's teacher community into a 40-plus-county institution covering most of the peninsula. Its community identity is unusually concrete: every debit card swipe sends money to local education foundations, a program that has funneled tens of millions of dollars to Florida schools.",
+    "Suncoast is Florida's hometown giant — the state's largest credit union, grown out of Tampa's teacher community into a 40-plus-county institution covering most of the peninsula. Its community identity is unusually concrete: every debit card swipe sends money to local education foundations, a program that has funneled tens of millions of dollars to Florida schools.",
     "For members, the standout economics are on the borrowing side. Its auto pricing is consistently sharp, though its credit card APRs (now from 15.75%) no longer stand out. Deposit rates are unremarkable, so the optimal play for Floridians is Suncoast for checking and auto loans, with bulk savings wherever yields lead."
    ],
    "website": "https://www.suncoast.com",
@@ -540,7 +540,7 @@
    "charter": "federal",
    "ncua_charter": 23521,
    "fom": {
-    "summary": "Employees and family of 1,700+ partner companies (Microsoft, Amazon, HP, Intel and many more), residents of Lane County, Oregon \u2014 or anyone in the US via membership in the Computer History Museum or the Financial Fitness Association.",
+    "summary": "Employees and family of 1,700+ partner companies (Microsoft, Amazon, HP, Intel and many more), residents of Lane County, Oregon — or anyone in the US via membership in the Computer History Museum or the Financial Fitness Association.",
     "easy_path": "Anyone can join: add a Computer History Museum or Financial Fitness Association membership within the online application if you lack a tech-employer connection.",
     "anyone_can_join": true,
     "join_cost": "$5 minimum balance, plus a Computer History Museum or Financial Fitness Association membership if you lack an employer link (First Tech does not state that membership's cost)"
@@ -566,7 +566,7 @@
    ],
    "editorial": [
     "Merger update: First Tech and Digital Federal Credit Union (DCU) legally merged on January 1, 2026 into one credit union, First Technology Federal Credit Union (NCUA charter #23521, per First Tech's merger notice). First Tech and DCU still operate as separate divisions with their own websites, accounts and rates during integration, so this review covers the First Tech division; see our DCU review for the other. Because both are now one insured institution, NCUA coverage of $250,000 per ownership category applies to your First Tech and DCU deposits combined.",
-    "First Tech built its franchise inside the badge gates of Microsoft, Intel, and HP, and it remains the credit union that best understands technology compensation. If your income arrives as salary plus RSUs, First Tech's mortgage and personal-loan underwriting will read your pay stub correctly \u2014 something megabanks still fumble.",
+    "First Tech built its franchise inside the badge gates of Microsoft, Intel, and HP, and it remains the credit union that best understands technology compensation. If your income arrives as salary plus RSUs, First Tech's mortgage and personal-loan underwriting will read your pay stub correctly — something megabanks still fumble.",
     "What most people miss is that you don't need a tech employer to join: a one-time Computer History Museum or Financial Fitness Association membership, handled during the application, opens the door to anyone in the country. That puts First Tech on the short national list of effectively open credit unions, alongside PenFed, Alliant, and Connexus.",
     "Day to day it behaves like a competent digital-first institution with West Coast and (through DCU) New England branches. Its current Rewards Checking pays only a token rate, so don't choose it for checking yield. The reason to choose First Tech is lending sophistication, not deposit yield."
    ],
@@ -614,7 +614,7 @@
     "Rates are fair rather than market-leading"
    ],
    "editorial": [
-    "VyStar grew from Jacksonville's military base credit union into a million-member institution spanning 76 counties across two states. It pairs free everyday banking with one of the more serious business-lending operations among US credit unions \u2014 a genuine option for Southeast small businesses that feel unloved by regional banks.",
+    "VyStar grew from Jacksonville's military base credit union into a million-member institution spanning 76 counties across two states. It pairs free everyday banking with one of the more serious business-lending operations among US credit unions — a genuine option for Southeast small businesses that feel unloved by regional banks.",
     "Honesty requires mentioning the 2022 digital banking conversion, which locked members out of online access for days and drew regulatory attention. The systems have long since stabilized, but it remains a cautionary data point about fast-growing credit unions outrunning their infrastructure. Members today get a solid, fair-priced regional institution with deep community roots in north Florida."
    ],
    "website": "https://www.vystarcu.org",
@@ -631,7 +631,7 @@
    "hq_city": "San Antonio",
    "hq_state": "TX",
    "founded": 1956,
-   "members_approx": 800000,
+   "members_approx": 720000,
    "assets_b_approx": 15,
    "charter": "federal",
    "ncua_charter": 11065,
@@ -645,7 +645,7 @@
     "checking": "Free and rewards checking options",
     "savings": "Share savings and money markets",
     "cds": "Certificates with jumbo tiers and decent specials",
-    "loans": "Auto lending is the franchise \u2014 SSFCU is one of the largest CU auto lenders in the country"
+    "loans": "Auto lending is the franchise — SSFCU is one of the largest CU auto lenders in the country"
    },
    "rates_note": "Auto lending, much of it through dealer partnerships, is its core business, but its current new-auto rate is not a standout, so compare offers; verify at ssfcu.org.",
    "pros": [
@@ -660,8 +660,8 @@
     "Branch experience varies across its wide footprint"
    ],
    "editorial": [
-    "Security Service is, above all, an auto lender wearing a credit union charter. Born at Kelly Air Force Base, it now finances cars at scale across Texas, Colorado, and Utah, often directly through dealerships \u2014 there's a fair chance a Texan reading this has been offered SSFCU financing at a dealer without realizing it. Its dealer-channel pricing is consistently among the region's sharpest.",
-    "As a primary banking relationship it's competent but unspectacular: free checking, ordinary savings rates, decent certificates. The smart use case is targeted \u2014 join for the auto loan when you're in one of its metros, keep it if the everyday banking suits you."
+    "Security Service is, above all, an auto lender wearing a credit union charter. Born at Kelly Air Force Base, it now finances cars at scale across Texas, Colorado, and Utah, often directly through dealerships — there's a fair chance a Texan reading this has been offered SSFCU financing at a dealer without realizing it. Its dealer-channel pricing is consistently among the region's sharpest.",
+    "As a primary banking relationship it's competent but unspectacular: free checking, ordinary savings rates, decent certificates. The smart use case is targeted — join for the auto loan when you're in one of its metros, keep it if the everyday banking suits you."
    ],
    "website": "https://www.ssfcu.org",
    "best_for": "Auto buyers in Texas, Colorado, and Utah",
@@ -688,7 +688,7 @@
    },
    "products": {
     "checking": "Free checking with early payday",
-    "savings": "Primary Savings pays a very high APY on the first $1,000 \u2014 a famous perk",
+    "savings": "Primary Savings pays a very high APY on the first $1,000 — a famous perk",
     "cds": "Regular and jumbo certificates with fair rates",
     "loans": "Low auto rates nationwide, plus mortgages and personal loans"
    },
@@ -707,8 +707,8 @@
    ],
    "editorial": [
     "Merger update: DCU and First Tech Federal Credit Union legally merged on January 1, 2026 into one credit union, First Technology Federal Credit Union (NCUA charter #23521, per First Tech's merger notice). DCU still runs as a separate division with its own website, accounts and rates while the two integrate, so this review covers DCU's products as offered today; see our First Tech review for the other division. Because both divisions are now one insured institution, NCUA coverage of $250,000 per ownership category applies to your DCU and First Tech deposits combined, not separately.",
-    "DCU was 'digital-first' before the term existed \u2014 chartered in 1979 to serve Digital Equipment Corporation and now a nationwide, million-member institution that anyone can join with a small one-time charity donation. Its calling card is the Primary Savings rate: an APY on the first $1,000 that typically multiples the national average, making it a favorite first account for kids, students, and emergency-fund starters.",
-    "Beyond the headline perk, DCU is a workmanlike national lender \u2014 auto loans priced aggressively in all 50 states, fair mortgages, free checking. The technology is reliable but visibly older than Alliant's. The honest positioning: join for the first-$1,000 rate and the auto pricing, and judge the rest on your own needs."
+    "DCU was 'digital-first' before the term existed — chartered in 1979 to serve Digital Equipment Corporation and now a nationwide, million-member institution that anyone can join with a small one-time charity donation. Its calling card is the Primary Savings rate: an APY on the first $1,000 that typically multiples the national average, making it a favorite first account for kids, students, and emergency-fund starters.",
+    "Beyond the headline perk, DCU is a workmanlike national lender — auto loans priced aggressively in all 50 states, fair mortgages, free checking. The technology is reliable but visibly older than Alliant's. The honest positioning: join for the first-$1,000 rate and the auto pricing, and judge the rest on your own needs."
    ],
    "website": "https://www.dcu.org",
    "best_for": "Anyone in the US starting a savings habit or financing a car",
@@ -737,14 +737,14 @@
     "join_cost": "$1 savings deposit (plus $8 Financial Fitness Association fee if joining via the association)"
    },
    "products": {
-    "checking": "Free checking with no minimums and no direct-deposit requirement \u2014 a genuinely free account",
+    "checking": "Free checking with no minimums and no direct-deposit requirement — a genuinely free account",
     "savings": "Share savings and money markets",
     "cds": "Standard certificate menu",
     "loans": "Autos, mortgages including jumbo options for SoCal prices, and HELOCs"
    },
    "rates_note": "The unconditionally free checking is the hallmark; verify rates at sdccu.com.",
    "pros": [
-    "Free checking with truly no strings \u2014 no direct deposit or balance requirements",
+    "Free checking with truly no strings — no direct deposit or balance requirements",
     "30,000 fee-free ATMs through co-op networks",
     "Jumbo-friendly mortgage menu suited to Southern California prices",
     "$1 membership share"
@@ -755,8 +755,8 @@
     "Rewards programs are thin"
    ],
    "editorial": [
-    "SDCCU's pitch is refreshingly simple: checking that is free, period \u2014 no direct deposit requirement, no minimum balance, no monthly fee with conditions in fine print. In an era when even credit unions attach strings to 'free,' that unconditional structure is worth naming. Pair it with access to roughly 30,000 fee-free ATMs and the everyday banking case is strong.",
-    "Its lending menu is tuned to Southern California reality, with jumbo mortgages and HELOCs sized for seven-figure housing stock. Eligibility now covers nine Southern California counties, and anyone elsewhere can qualify through the $8 Financial Fitness Association path \u2014 though its branch network keeps SDCCU a regional choice. Within that footprint it's one of the cleanest no-fee banking setups available."
+    "SDCCU's pitch is refreshingly simple: checking that is free, period — no direct deposit requirement, no minimum balance, no monthly fee with conditions in fine print. In an era when even credit unions attach strings to 'free,' that unconditional structure is worth naming. Pair it with access to roughly 30,000 fee-free ATMs and the everyday banking case is strong.",
+    "Its lending menu is tuned to Southern California reality, with jumbo mortgages and HELOCs sized for seven-figure housing stock. Eligibility now covers nine Southern California counties, and anyone elsewhere can qualify through the $8 Financial Fitness Association path — though its branch network keeps SDCCU a regional choice. Within that footprint it's one of the cleanest no-fee banking setups available."
    ],
    "website": "https://www.sdccu.com",
    "best_for": "Southern Californians who want unconditionally free checking",
@@ -776,7 +776,7 @@
    "charter": "federal",
    "ncua_charter": 4735,
    "fom": {
-    "summary": "Open to everyone in the US \u2014 anyone can join by opening a $5 savings account. No donation, association, or geographic requirement.",
+    "summary": "Open to everyone in the US — anyone can join by opening a $5 savings account. No donation, association, or geographic requirement.",
     "easy_path": "Just open the $5 share account online from any state.",
     "anyone_can_join": true,
     "join_cost": "$5 minimum deposit"
@@ -795,13 +795,13 @@
     "Long Island branch network for locals"
    ],
    "cons": [
-    "Branches exist only on Long Island \u2014 everyone else is online-only",
+    "Branches exist only on Long Island — everyone else is online-only",
     "Rename from Bethpage to FourLeaf may confuse searchers",
     "Checking rate tiers require activity hoops"
    ],
    "editorial": [
-    "FourLeaf Federal Credit Union \u2014 the former Bethpage FCU, renamed \u2014 is Long Island's biggest credit union and one of the few large ones with a completely open national charter: $5 opens a share account from any state, no donation or association required. That simplicity has made it a national favorite, though today the competitive deposit rates are in its promotional certificate terms; standard certificates and the money market pay far less.",
-    "For non\u2013New Yorkers, treat it like an online bank with cooperative ownership: certificate specials worth checking, decent digital tools, no physical presence. For Long Islanders it's a full-service institution with a serious home-equity desk. Either way, it belongs on the 'anyone can join' shortlist whenever its rates are leading."
+    "FourLeaf Federal Credit Union — the former Bethpage FCU, renamed — is Long Island's biggest credit union and one of the few large ones with a completely open national charter: $5 opens a share account from any state, no donation or association required. That simplicity has made it a national favorite, though today the competitive deposit rates are in its promotional certificate terms; standard certificates and the money market pay far less.",
+    "For non–New Yorkers, treat it like an online bank with cooperative ownership: certificate specials worth checking, decent digital tools, no physical presence. For Long Islanders it's a full-service institution with a serious home-equity desk. Either way, it belongs on the 'anyone can join' shortlist whenever its rates are leading."
    ],
    "website": "https://www.fourleaffcu.com",
    "best_for": "Rate shoppers nationwide; Long Island households",
@@ -830,14 +830,14 @@
    },
    "products": {
     "checking": "Free checking with interest-bearing tiers",
-    "savings": "Savings and money markets with consistently above-average rates",
-    "cds": "Certificates that frequently lead Midwest rate tables",
+    "savings": "Share savings pays little; the Impact Money Market pays more from $2,500",
+    "cds": "Standard certificates pay very little; limited-time specials (some new-money only) are where the rates are",
     "loans": "Iowa's largest mortgage lender among CUs; strong autos and HELOCs"
    },
-   "rates_note": "GreenState habitually prices deposits above regional banks; verify at greenstate.org.",
+   "rates_note": "GreenState puts its best deposit rates into certificate specials and qualified checking; standard savings and certificates pay little. Verify at greenstate.org.",
    "pros": [
-    "Frequently the rate leader in the upper Midwest on CDs and money markets",
-    "Major mortgage operation \u2014 one of Iowa's largest home lenders",
+    "Certificate specials that frequently lead upper-Midwest rate tables",
+    "Major mortgage operation — one of Iowa's largest home lenders",
     "Multi-state county eligibility beyond Iowa",
     "Fast, modern digital experience"
    ],
@@ -847,7 +847,7 @@
     "Branch network thins outside eastern Iowa"
    ],
    "editorial": [
-    "GreenState has spent the past decade transforming from the University of Iowa's credit union into the Midwest's most rate-aggressive depository \u2014 its CDs and money markets routinely top regional tables and occasionally national ones. It is also one of Iowa's largest mortgage originators, a rare scale achievement for a credit union.",
+    "GreenState has spent the past decade transforming from the University of Iowa's credit union into the Midwest's most rate-aggressive depository — its certificate specials routinely top regional tables, though its standard certificates now pay well under 1%, so the specials are the ones to ask for. It is also one of Iowa's largest mortgage originators, a rare scale achievement for a credit union.",
     "The growth-at-speed story carries the usual caveats: service capacity has sometimes lagged the member influx, and eligibility, while broad across Iowa and bordering counties, has no national workaround. For upper-Midwest savers and homebuyers, though, GreenState is consistently the first rate quote worth getting."
    ],
    "website": "https://www.greenstate.org",
@@ -868,13 +868,13 @@
    "charter": "state",
    "ncua_charter": 62514,
    "fom": {
-    "summary": "Anyone who lives, works, or worships in Michigan's Lower Peninsula or select Florida counties \u2014 or anyone in the US via a one-time $5 donation to the ALS Foundation during the application.",
+    "summary": "Anyone who lives, works, or worships in Michigan's Lower Peninsula or select Florida counties — or anyone in the US via a one-time $5 donation to the ALS Foundation during the application.",
     "easy_path": "Anyone can join: a $5 ALS Foundation donation at signup qualifies you from any state.",
     "anyone_can_join": true,
     "join_cost": "$5 deposit + $5 one-time ALS donation if joining that way"
    },
    "products": {
-    "checking": "Max Checking pays a high APY on balances up to $15,000 \u2014 one of the largest rewards-checking caps anywhere",
+    "checking": "Max Checking pays a high APY on balances up to $15,000 — one of the largest rewards-checking caps anywhere",
     "savings": "Standard savings plus money markets",
     "cds": "Certificates with regular specials",
     "loans": "Top-3 credit union mortgage lender nationally; strong autos and HELOCs"
@@ -882,7 +882,7 @@
    "rates_note": "Max Checking's high rate on up to $15,000 (with activity requirements) is among the best rewards checking deals in the US; verify at lmcu.org.",
    "pros": [
     "Anyone in the US can join with a $5 charity donation",
-    "Max Checking pays a leading rate on up to $15,000 \u2014 far above typical rewards-checking caps",
+    "Max Checking pays a leading rate on up to $15,000 — far above typical rewards-checking caps",
     "One of the largest credit union mortgage operations in the country",
     "Dual Michigan/Florida branch footprint"
    ],
@@ -892,8 +892,8 @@
     "Base savings rate is forgettable"
    ],
    "editorial": [
-    "LMCU is home to what may be the single best rewards checking account in America: Max Checking, paying a top-tier APY on balances up to $15,000 \u2014 a cap five to ten times higher than the typical rewards-checking gimmick. Hit the monthly activity requirements (direct deposit, logins, ten debit swipes) and you're earning online-bank yields on real money in a checking account.",
-    "It's also quietly a mortgage giant, perennially among the top few credit union home lenders nationally, with a branch footprint spanning Michigan and, unusually, coastal Florida \u2014 a legacy of following its snowbird members south. And because a $5 ALS Foundation donation qualifies anyone nationwide, none of this is geographically locked. For optimizers, LMCU is one of the highest-value joins in the country."
+    "LMCU is home to what may be the single best rewards checking account in America: Max Checking, paying a top-tier APY on balances up to $15,000 — a cap five to ten times higher than the typical rewards-checking gimmick. Hit the monthly activity requirements (direct deposit, logins, ten debit swipes) and you're earning online-bank yields on real money in a checking account.",
+    "It's also quietly a mortgage giant, perennially among the top few credit union home lenders nationally, with a branch footprint spanning Michigan and, unusually, coastal Florida — a legacy of following its snowbird members south. And because a $5 ALS Foundation donation qualifies anyone nationwide, none of this is geographically locked. For optimizers, LMCU is one of the highest-value joins in the country."
    ],
    "website": "https://www.lmcu.org",
    "best_for": "Rewards-checking maximizers anywhere in the US",
@@ -939,7 +939,7 @@
    ],
    "editorial": [
     "Idaho Central is the rare credit union that utterly dominates its home state: the largest financial cooperative in Idaho, the leading local mortgage and auto lender, and a perennial entry on industry 'healthiest credit unions' lists. In Boise, Pocatello, or Idaho Falls, ICCU is the default rate to beat on any loan.",
-    "Its expansion into eastern Washington and Oregon is steady rather than splashy, and its product economics follow the classic CU script \u2014 win on loan pricing and fees, stay merely respectable on deposit yield. For anyone living in its footprint, the practical advice is simple: get an ICCU quote before signing any Idaho mortgage or car loan."
+    "Its expansion into eastern Washington and Oregon is steady rather than splashy, and its product economics follow the classic CU script — win on loan pricing and fees, stay merely respectable on deposit yield. For anyone living in its footprint, the practical advice is simple: get an ICCU quote before signing any Idaho mortgage or car loan."
    ],
    "website": "https://www.iccu.com",
    "best_for": "Idaho borrowers of every kind",
@@ -997,13 +997,13 @@
    "hq_city": "Beavercreek",
    "hq_state": "OH",
    "founded": 1932,
-   "members_approx": 480000,
-   "assets_b_approx": 9,
+   "members_approx": 530000,
+   "assets_b_approx": 9.5,
    "charter": "state",
    "ncua_charter": 66328,
    "fom": {
     "summary": "Anyone who lives, works, worships, or attends school in central or southwest Ohio (Dayton, Columbus, Cincinnati regions), Wright-Patterson AFB personnel, and family of members.",
-    "easy_path": "Regional residency covers most of the Dayton\u2013Columbus\u2013Cincinnati triangle.",
+    "easy_path": "Regional residency covers most of the Dayton–Columbus–Cincinnati triangle.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
@@ -1026,8 +1026,8 @@
     "Branch network centered on southwest/central Ohio"
    ],
    "editorial": [
-    "Wright-Patt is Ohio's largest credit union and one of the most quietly mission-faithful big CUs in the country, with savings-builder accounts and small-dollar loan programs explicitly designed to pull members away from payday lenders. Its annual member giveback \u2014 a profit-sharing style patronage dividend paid most years \u2014 is the cooperative model made visible.",
-    "Born alongside Wright-Patterson Air Force Base, it now covers the Dayton\u2013Columbus\u2013Cincinnati triangle for anyone who lives or works there. Rates are steady rather than spectacular; the institution's value shows up in fees you don't pay and the dividend check that arrives when the co-op has a good year."
+    "Wright-Patt is Ohio's largest credit union and one of the most quietly mission-faithful big CUs in the country, with savings-builder accounts and small-dollar loan programs explicitly designed to pull members away from payday lenders. Its annual member giveback — a profit-sharing style patronage dividend paid most years — is the cooperative model made visible.",
+    "Born alongside Wright-Patterson Air Force Base, it now covers the Dayton–Columbus–Cincinnati triangle for anyone who lives or works there. Rates are steady rather than spectacular; the institution's value shows up in fees you don't pay and the dividend check that arrives when the co-op has a good year."
    ],
    "website": "https://www.wpcu.coop",
    "best_for": "Central and southwest Ohio households",
@@ -1063,16 +1063,16 @@
     "Anyone can join through the Financial Fitness Association, with Patelco covering the first year's dues and the $1 share",
     "Broad Northern California eligibility across 16 counties",
     "HELOC and mortgage menu built for Bay Area home values",
-    "A 2024 ransomware incident was handled with full member remediation \u2014 and prompted major security investment"
+    "A 2024 ransomware incident was handled with full member remediation — and prompted major security investment"
    ],
    "cons": [
-    "Suffered a significant ransomware outage in 2024 (since remediated) \u2014 worth knowing the history",
+    "Suffered a significant ransomware outage in 2024 (since remediated) — worth knowing the history",
     "Regular savings pays a minimal APY at every balance",
     "Branches are Northern California only"
    ],
    "editorial": [
     "Patelco, born inside the Pacific Telephone company, is one of Northern California's anchor credit unions and one of the easier ones to join: beyond its 16-county footprint, anyone can qualify through the Financial Fitness Association, with Patelco covering the first year's dues. Its regular savings now pays a flat minimal rate, so the deposit value is in certificates rather than the small-saver tiers it was once known for.",
-    "Full transparency requires noting the 2024 ransomware attack that took systems offline for roughly two weeks \u2014 among the most disruptive cyber incidents ever at a US credit union. Patelco provided credit monitoring, restored accounts, and rebuilt its security stack; members today bank at an institution that learned that lesson expensively. The fundamentals \u2014 free membership, fair loans, a full Bay Area lending menu \u2014 remain genuinely strong."
+    "Full transparency requires noting the 2024 ransomware attack that took systems offline for roughly two weeks — among the most disruptive cyber incidents ever at a US credit union. Patelco provided credit monitoring, restored accounts, and rebuilt its security stack; members today bank at an institution that learned that lesson expensively. The fundamentals — free membership, fair loans, a full Bay Area lending menu — remain genuinely strong."
    ],
    "website": "https://www.patelco.org",
    "best_for": "Northern Californians, plus anyone who joins via the Financial Fitness Association",
@@ -1089,7 +1089,7 @@
    "hq_state": "AL",
    "founded": 1951,
    "members_approx": 540000,
-   "assets_b_approx": 8,
+   "assets_b_approx": 8.5,
    "charter": "federal",
    "ncua_charter": 7544,
    "fom": {
@@ -1117,7 +1117,7 @@
     "Fee schedule is longer than minimalist peers"
    ],
    "editorial": [
-    "Redstone grew up with Huntsville's rocket program \u2014 chartered in 1951 to serve Redstone Arsenal \u2014 and remains Alabama's largest credit union, deeply wired into the aerospace-and-defense economy of the Tennessee Valley. For the region's engineers, contractors, and military families it is the incumbent financial relationship, with branch density no bank matches locally.",
+    "Redstone grew up with Huntsville's rocket program — chartered in 1951 to serve Redstone Arsenal — and remains Alabama's largest credit union, deeply wired into the aerospace-and-defense economy of the Tennessee Valley. For the region's engineers, contractors, and military families it is the incumbent financial relationship, with branch density no bank matches locally.",
     "Its pricing rhythm favors the attentive: everyday rates are ordinary, but certificate promotions arrive regularly and are often regionally leading. Eligibility looks employer-based at first glance but in practice covers most of north Alabama geographically, with an association fallback. A solid, community-anchored institution rather than a national rate play."
    ],
    "website": "https://www.redfcu.org",
@@ -1139,7 +1139,7 @@
    "charter": "state",
    "ncua_charter": 66538,
    "fom": {
-    "summary": "Residents of select Wisconsin, Illinois, Minnesota, and Ohio communities, employees of partner groups \u2014 or anyone in the US via a one-time $5 contribution to the Connexus Association, handled during the online application.",
+    "summary": "Residents of select Wisconsin, Illinois, Minnesota, and Ohio communities, employees of partner groups — or anyone in the US via a one-time $5 contribution to the Connexus Association, handled during the online application.",
     "easy_path": "Anyone can join: the $5 Connexus Association contribution at signup opens membership nationwide.",
     "anyone_can_join": true,
     "join_cost": "$5 association contribution + $5 share deposit"
@@ -1153,7 +1153,7 @@
    "rates_note": "Connexus rewards checking (up to $25,000 cap) and its CDs are perennial national leaderboard entries; verify at connexuscu.org.",
    "pros": [
     "Anyone in the US can join for a one-time $5 association fee",
-    "Rewards checking pays a leading APY on up to $25,000 \u2014 the highest cap in the category",
+    "Rewards checking pays a leading APY on up to $25,000 — the highest cap in the category",
     "Certificates routinely rank among the best nationally",
     "Strong specialty lending (RVs, boats, powersports)"
    ],
@@ -1163,7 +1163,7 @@
     "Customer service is competent but stretched by national growth"
    ],
    "editorial": [
-    "Connexus is the rate-hunter's credit union. Its rewards checking pays a nationally leading APY on balances up to $25,000 \u2014 the most generous cap in the entire category \u2014 and its certificates show up on best-CD leaderboards so reliably that national personal-finance sites treat it as a fixture. A one-time $5 association contribution opens membership to anyone in the country.",
+    "Connexus is the rate-hunter's credit union. Its rewards checking pays a nationally leading APY on balances up to $25,000 — the most generous cap in the entire category — and its certificates show up on best-CD leaderboards so reliably that national personal-finance sites treat it as a fixture. A one-time $5 association contribution opens membership to anyone in the country.",
     "The institution behind the rates is a Wausau, Wisconsin cooperative with a long specialty in RV and powersports lending and a deliberately digital national strategy. Service is adequate rather than luxurious, and the checking APY demands monthly activity. But for maximizing yield on serious cash inside NCUA insurance, Connexus and Lake Michigan CU are the two names to check first."
    ],
    "website": "https://www.connexuscu.org",
@@ -1186,10 +1186,10 @@
    "charter": "state",
    "ncua_charter": 68588,
    "fom": {
-    "summary": "Open to everyone in the US \u2014 pay a one-time $5 membership fee to the Consumers Cooperative Association (handled in the application) and you're in from any state.",
+    "summary": "Open to everyone in the US — pay a one-time $5 membership fee to the Consumers Cooperative Association (handled in the application) and you're in from any state.",
     "easy_path": "Anyone can join: the $5 one-time association fee is built into the online signup.",
     "anyone_can_join": true,
-    "join_cost": "$5 one-time association fee + $5 share deposit"
+    "join_cost": "$5 one-time membership fee (Consumers reimburses it for most new members) + $5 share deposit"
    },
    "products": {
     "checking": "Rewards Checking with one of the highest APYs in the country on balances up to $10,000, tiered by activity",
@@ -1210,8 +1210,8 @@
     "Branches are Chicagoland-only; everyone else is digital"
    ],
    "editorial": [
-    "Consumers Credit Union of Illinois (not to be confused with the unrelated Michigan CU of the same name) runs what is frequently the highest-yield checking account in the United States. The Rewards Checking APY on up to $10,000 \u2014 unlocked by direct deposit and card-spend requirements \u2014 has topped national checking leaderboards for years, and unlimited ATM rebates sweeten the qualifying tiers.",
-    "Membership is as open as it gets: a one-time $5 association fee during the online application, available in all 50 states. The realistic picture is an optimizer's account \u2014 meet the monthly hoops and it's unbeatable on the first $10,000; miss them and the rate collapses to ordinary. For people who automate their finances, the hoops are set-and-forget."
+    "Consumers Credit Union of Illinois (not to be confused with the unrelated Michigan CU of the same name) runs what is frequently the highest-yield checking account in the United States. The Rewards Checking APY on up to $10,000 — unlocked by direct deposit and card-spend requirements — has topped national checking leaderboards for years, and unlimited ATM rebates sweeten the qualifying tiers.",
+    "Membership is as open as it gets: a one-time $5 association fee during the online application, available in all 50 states. The realistic picture is an optimizer's account — meet the monthly hoops and it's unbeatable on the first $10,000; miss them and the rate collapses to ordinary. For people who automate their finances, the hoops are set-and-forget."
    ],
    "website": "https://www.myconsumers.org",
    "best_for": "Checking-rate optimizers nationwide",
@@ -1273,7 +1273,7 @@
     "Multi-state eligibility including all of Washington"
    ],
    "cons": [
-    "Rates are average \u2014 convenience is the product",
+    "Rates are average — convenience is the product",
     "Rebrand has confused longtime members"
    ],
    "website": "https://www.globalcu.org",
@@ -1322,12 +1322,12 @@
    "ncua_charter": 10920,
    "fom": {
     "summary": "Anyone who lives or works in Arkansas, plus family of members.",
-    "easy_path": "Statewide Arkansas eligibility \u2014 anyone in the state can join.",
+    "easy_path": "Statewide Arkansas eligibility — anyone in the state can join.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "Statewide eligibility, free checking, competitive auto loans, and growing digital tools.",
-   "blurb": "Arkansas Federal is the state's largest credit union and one of the simplest to join \u2014 any Arkansas resident qualifies. It competes hard on auto lending and keeps checking free, making it the natural first comparison against Arkansas banks.",
+   "blurb": "Arkansas Federal is the state's largest credit union and one of the simplest to join — any Arkansas resident qualifies. It competes hard on auto lending and keeps checking free, making it the natural first comparison against Arkansas banks.",
    "pros": [
     "Open to all Arkansans",
     "Sharp auto loan pricing in-state"
@@ -1393,7 +1393,7 @@
     "Strong community/disaster support record"
    ],
    "cons": [
-    "North Bay\u2013centric branches",
+    "North Bay–centric branches",
     "Deposit yields are fair, not leading"
    ],
    "website": "https://www.redwoodcu.org",
@@ -1441,7 +1441,7 @@
    "hq_city": "Greenwood Village",
    "hq_state": "CO",
    "members_approx": 380000,
-   "assets_b_approx": 8,
+   "assets_b_approx": 8.6,
    "charter": "state",
    "ncua_charter": 68437,
    "fom": {
@@ -1470,8 +1470,8 @@
    "tier": "regional",
    "hq_city": "East Hartford",
    "hq_state": "CT",
-   "members_approx": 180000,
-   "assets_b_approx": 2.5,
+   "members_approx": 170000,
+   "assets_b_approx": 2.7,
    "charter": "state",
    "ncua_charter": 68659,
    "fom": {
@@ -1511,7 +1511,7 @@
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "Delaware's statewide credit union with free checking and community-bank feel.",
-   "blurb": "Del-One is open to any Delawarean (and residents of bordering Maryland and Pennsylvania counties) \u2014 directly in its core towns, or through a Del-One Foundation contribution \u2014 and offers the classic small-CU package: free checking, fair loans, and branch staff who know your name. The leading credit union option in a bank-dominated state.",
+   "blurb": "Del-One is open to any Delawarean (and residents of bordering Maryland and Pennsylvania counties) — directly in its core towns, or through a Del-One Foundation contribution — and offers the classic small-CU package: free checking, fair loans, and branch staff who know your name. The leading credit union option in a bank-dominated state.",
    "pros": [
     "Open to every Delaware resident",
     "Genuine community-scale service"
@@ -1531,7 +1531,7 @@
    "hq_city": "Orlando",
    "hq_state": "FL",
    "members_approx": 270000,
-   "assets_b_approx": 5,
+   "assets_b_approx": 5.4,
    "charter": "state",
    "ncua_charter": 68417,
    "fom": {
@@ -1590,15 +1590,15 @@
    "tier": "regional",
    "hq_city": "Warner Robins",
    "hq_state": "GA",
-   "members_approx": 260000,
+   "members_approx": 270000,
    "assets_b_approx": 5.0,
    "charter": "state",
    "ncua_charter": 68670,
    "fom": {
-    "summary": "Anyone who lives or works in most middle-Georgia counties, Robins AFB personnel, and family of members.",
-    "easy_path": "Middle Georgia residency qualifies you.",
+    "summary": "Anyone who lives or works in 45 Georgia counties (from middle Georgia to metro-Atlanta counties such as DeKalb, Gwinnett and Clayton), employees of partner employers and associations, and family of current members.",
+    "easy_path": "Living or working in any of 45 Georgia counties qualifies you.",
     "anyone_can_join": false,
-    "join_cost": "$5 minimum deposit"
+    "join_cost": "$25 initial deposit ($100 balance needed to earn the stated APY and avoid a below-minimum fee)"
    },
    "products_brief": "Middle Georgia's leading CU with annual member rebates and very low fees.",
    "blurb": "Robins Financial pairs Air Force heritage with one of Georgia's most member-friendly economics: it has paid an annual loan-interest rebate and deposit bonus for decades. For middle Georgia it's the clear cooperative choice.",
@@ -1620,8 +1620,8 @@
    "tier": "regional",
    "hq_city": "Atlanta",
    "hq_state": "GA",
-   "members_approx": 250000,
-   "assets_b_approx": 4.5,
+   "members_approx": 240000,
+   "assets_b_approx": 4.2,
    "charter": "state",
    "ncua_charter": 67390,
    "fom": {
@@ -1631,7 +1631,7 @@
     "join_cost": "$5 minimum primary savings deposit; Credit Union Impact Foundation path available (fee not stated on CU site)"
    },
    "products_brief": "Statewide-reach Georgia CU with rewards checking and a broad lending menu.",
-   "blurb": "Georgia's Own stretches credit union access across the state \u2014 metro Atlantans qualify by geography and other Georgians through a low-cost association. Rewards checking and competitive HELOCs lead the lineup.",
+   "blurb": "Georgia's Own stretches credit union access across the state — metro Atlantans qualify by geography and other Georgians through a low-cost association. Rewards checking and competitive HELOCs lead the lineup.",
    "pros": [
     "Near-statewide eligibility path",
     "Solid rewards checking"
@@ -1691,7 +1691,7 @@
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "Indiana's largest CU, open to nearly all Hoosiers, with full lending and a wide branch network.",
-   "blurb": "Indiana's largest credit union, renamed Everwise in 2023, long ago opened beyond educators \u2014 nearly any Hoosier can join (in Marion County, only certain townships qualify). Its statewide branch network and full lending menu make it Indiana's broadest cooperative answer to regional banks.",
+   "blurb": "Indiana's largest credit union, renamed Everwise in 2023, long ago opened beyond educators — nearly any Hoosier can join (in Marion County, only certain townships qualify). Its statewide branch network and full lending menu make it Indiana's broadest cooperative answer to regional banks.",
    "pros": [
     "Open to nearly all Indiana residents",
     "Largest CU branch network in the state"
@@ -1715,13 +1715,13 @@
    "charter": "federal",
    "ncua_charter": 22468,
    "fom": {
-    "summary": "Employees of Eli Lilly and 200+ partner organizations \u2014 or anyone in the US via free membership in TruDirection, a financial-wellness association Elements sponsors.",
+    "summary": "Employees of Eli Lilly and 200+ partner organizations — or anyone in the US via free membership in TruDirection, a financial-wellness association Elements sponsors.",
     "easy_path": "Anyone can join: select the TruDirection association during the online application at no cost.",
     "anyone_can_join": true,
     "join_cost": "$5 share deposit; association membership free"
    },
    "products_brief": "Lilly-born CU with nationwide open membership, high-yield checking, and HSA expertise.",
-   "blurb": "Elements began as Eli Lilly's credit union and quietly became one of the easiest CUs in America to join \u2014 its sponsored TruDirection association is free and open nationwide. Health savings accounts and high-rate checking are its specialties.",
+   "blurb": "Elements began as Eli Lilly's credit union and quietly became one of the easiest CUs in America to join — its sponsored TruDirection association is free and open nationwide. Health savings accounts and high-rate checking are its specialties.",
    "pros": [
     "Free association path open to anyone in the US",
     "Strong HSA and benefits-adjacent products"
@@ -1748,10 +1748,10 @@
     "summary": "Anyone who lives or works in 32 qualifying central Illinois counties, or lives, works or worships in Alameda, Contra Costa or Santa Clara County, California; Caterpillar and CEFCU partner-company employees and retirees; ISU Alumni Association or ISU Athletic Boosters members; plus immediate family and household members.",
     "easy_path": "Central Illinois residency qualifies you.",
     "anyone_can_join": false,
-    "join_cost": "$5 minimum deposit"
+    "join_cost": "$1 minimum deposit"
    },
    "products_brief": "Caterpillar-born CU with excellent loan pricing and an odd-couple Illinois/Silicon Valley footprint.",
-   "blurb": "CEFCU grew up with Caterpillar in Peoria and remains downstate Illinois' dominant cooperative, with a quirky second home in San Jose from Cat's old plant. Loan pricing \u2014 autos and mortgages \u2014 is consistently among Illinois' best.",
+   "blurb": "CEFCU grew up with Caterpillar in Peoria and remains downstate Illinois' dominant cooperative, with a quirky second home in San Jose from Cat's old plant. Loan pricing — autos and mortgages — is consistently among Illinois' best.",
    "pros": [
     "Consistently sharp loan rates",
     "Strong capital position and stability"
@@ -1780,7 +1780,7 @@
     "anyone_can_join": true,
     "join_cost": "$5 membership savings deposit; partner association membership complimentary"
    },
-   "products_brief": "Kansas\u2013Colorado CU with an open association path, free checking, and aircraft-industry roots.",
+   "products_brief": "Kansas–Colorado CU with an open association path, free checking, and aircraft-industry roots.",
    "blurb": "Born among Wichita's aircraft workers, Meritrust now serves the Wichita and Lawrence areas of Kansas and 20 Colorado counties after combining with Premier Members, and anyone can join through a complimentary partner-association membership. Free checking and competitive auto loans anchor a straightforward lineup.",
    "pros": [
     "Anyone can join through a free partner-association membership",
@@ -1811,7 +1811,7 @@
     "join_cost": "$1 minimum deposit"
    },
    "products_brief": "Kansas City's hometown CU with profit-sharing payouts and Chiefs-partnership visibility.",
-   "blurb": "CommunityAmerica is Kansas City's cooperative flagship, famous locally for annual profit-sharing checks to members and its Patrick Mahomes ad campaigns. Kansas City\u2013area residents on both sides of the state line qualify, and anyone else can join through free Friends of Hobbs registration.",
+   "blurb": "CommunityAmerica is Kansas City's cooperative flagship, famous locally for annual profit-sharing checks to members and its Patrick Mahomes ad campaigns. Kansas City–area residents on both sides of the state line qualify, and anyone else can join through free Friends of Hobbs registration.",
    "pros": [
     "Annual profit-sharing payout to members",
     "Strong KC-metro branch coverage"
@@ -1835,7 +1835,7 @@
    "charter": "federal",
    "ncua_charter": 7000,
    "fom": {
-    "summary": "Anyone who lives, works, or attends school in dozens of central Kentucky counties, Fort Knox personnel, and family of members.",
+    "summary": "Anyone who lives, works, worships, attends school or does regular business in designated Kentucky areas; employees of partner employers; active-duty, Reserve, National Guard, retired military and civil service personnel; and Fort Knox contractors.",
     "easy_path": "Central Kentucky residency qualifies most in the region.",
     "anyone_can_join": false,
     "join_cost": "$5 share deposit + $10 non-refundable membership fee"
@@ -1871,7 +1871,7 @@
     "join_cost": "$15 to open, including a $10 membership fee and a $5 minimum balance"
    },
    "products_brief": "Louisiana's broadest CU with credit-building products and in-house financial counselors.",
-   "blurb": "Pelican State covers most Louisiana parishes and distinguishes itself with certified financial counselors on staff and genuine credit-rebuilder products \u2014 a consumer-advocate institution in a state that needs them.",
+   "blurb": "Pelican State covers most Louisiana parishes and distinguishes itself with certified financial counselors on staff and genuine credit-rebuilder products — a consumer-advocate institution in a state that needs them.",
    "pros": [
     "On-staff financial counselors free to members",
     "Strong credit-builder lineup"
@@ -1931,7 +1931,7 @@
     "join_cost": "$10 minimum share balance; $10+ one-time SECU MD Foundation donation if no other connection"
    },
    "products_brief": "Maryland's largest state-chartered CU serving public employees and university communities.",
-   "blurb": "SECU of Maryland anchors the state's public workforce and university communities \u2014 Terps alumni qualify, which captures a huge population. Free checking and fair mortgage pricing lead the menu.",
+   "blurb": "SECU of Maryland anchors the state's public workforce and university communities — Terps alumni qualify, which captures a huge population. Free checking and fair mortgage pricing lead the menu.",
    "pros": [
     "University alumni/student eligibility is broad",
     "Statewide branch presence"
@@ -1951,17 +1951,17 @@
    "hq_city": "Suitland",
    "hq_state": "MD",
    "members_approx": 170000,
-   "assets_b_approx": 2.5,
+   "assets_b_approx": 2.7,
    "charter": "federal",
    "ncua_charter": 5754,
    "fom": {
-    "summary": "Military and civilian personnel at supported installations, DC residents, employees of partner groups \u2014 or anyone in the US via free membership in the American Consumer Council during the application.",
+    "summary": "Military and civilian personnel at supported installations, DC residents, employees of partner groups — or anyone in the US via free membership in the American Consumer Council during the application.",
     "easy_path": "Anyone can join: select American Consumer Council membership (free) when applying online.",
     "anyone_can_join": true,
     "join_cost": "$5 share deposit; ACC membership free"
    },
    "products_brief": "Military-rooted CU open to everyone via ACC, with nationally competitive certificate specials.",
-   "blurb": "Andrews Federal serves joint-base communities from DC to Germany, but its certificates regularly hit national best-of lists \u2014 and anyone in the US can join through a free American Consumer Council membership baked into the application.",
+   "blurb": "Andrews Federal serves joint-base communities from DC to Germany, but its certificates regularly hit national best-of lists — and anyone in the US can join through a free American Consumer Council membership baked into the application.",
    "pros": [
     "Free ACC path opens membership nationwide",
     "Certificate specials frequently chart nationally"
@@ -2055,13 +2055,13 @@
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "Ford-born CU famous for one of the largest annual cash-back dividends in the industry.",
-   "blurb": "DFCU Financial, born at Ford, pays members a special patronage dividend \u2014 a cash payout that has totaled over half a billion dollars since 2006, among the industry's most generous. Any Lower Peninsula Michigander can join.",
+   "blurb": "DFCU Financial, born at Ford, pays members a special patronage dividend — a cash payout that has totaled over half a billion dollars since 2006, among the industry's most generous. Any Lower Peninsula Michigander can join.",
    "pros": [
     "Long-running annual cash dividend to members",
     "Open to all Lower Peninsula residents"
    ],
    "cons": [
-    "Everyday rates are ordinary \u2014 the dividend is the deal",
+    "Everyday rates are ordinary — the dividend is the deal",
     "Detroit-area branch concentration"
    ],
    "website": "https://www.dfcufinancial.com",
@@ -2109,7 +2109,7 @@
    "charter": "federal",
    "ncua_charter": 24362,
    "fom": {
-    "summary": "Minnesota state employees, U of M community, residents of many Minnesota communities \u2014 or anyone via a one-time $25 donation to the Affinity Plus Foundation.",
+    "summary": "Minnesota state employees, U of M community, residents of many Minnesota communities — or anyone via a one-time $25 donation to the Affinity Plus Foundation.",
     "easy_path": "Anyone can join: the $25 foundation donation option in the application covers all comers.",
     "anyone_can_join": true,
     "join_cost": "$10 share + $25 one-time Affinity Plus Foundation dues if joining via the foundation"
@@ -2135,14 +2135,14 @@
    "hq_city": "Biloxi",
    "hq_state": "MS",
    "members_approx": 400000,
-   "assets_b_approx": 5,
+   "assets_b_approx": 5.3,
    "charter": "federal",
    "ncua_charter": 5561,
    "fom": {
-    "summary": "Anyone who lives, works, worships, or attends school in qualifying Mississippi Gulf Coast counties and Louisiana/Alabama border areas, Keesler AFB personnel, and family of members.",
+    "summary": "Anyone who lives, works, worships, or attends school in qualifying Mississippi counties (Harrison, Hancock, Forrest, Pearl River, Hinds and others, plus census tracts in several more), select census tracts in nine Louisiana parishes and Mobile County, Alabama; employees of 300+ partner groups; military who can use Keesler AFB or UK RAF bases; and family of members.",
     "easy_path": "Gulf Coast residency covers most of south Mississippi.",
     "anyone_can_join": false,
-    "join_cost": "$5 minimum deposit"
+    "join_cost": "$1 minimum deposit"
    },
    "products_brief": "Mississippi's largest CU with Gulf Coast dominance and frequent CD specials.",
    "blurb": "Keesler Federal, rooted at the Biloxi air base, is Mississippi's largest credit union and the Gulf Coast's financial cooperative anchor, known for aggressive certificate specials and military-grade service culture.",
@@ -2175,7 +2175,7 @@
     "join_cost": "$10 membership fee ($5 of it goes to Hope Enterprise Corporation) + initial deposit"
    },
    "products_brief": "Mission-driven CDFI credit union financing underserved Deep South communities; deposits open nationwide.",
-   "blurb": "Hope is a community-development credit union channeling deposits into Black-majority and underbanked Deep South towns that banks abandoned. Anyone nationwide can join and hold insured savings that funds that mission \u2014 impact banking with NCUA protection.",
+   "blurb": "Hope is a community-development credit union channeling deposits into Black-majority and underbanked Deep South towns that banks abandoned. Anyone nationwide can join and hold insured savings that funds that mission — impact banking with NCUA protection.",
    "pros": [
     "Deposits directly fund underserved communities",
     "Open nationwide via small association fee"
@@ -2195,7 +2195,7 @@
    "hq_city": "St. Louis",
    "hq_state": "MO",
    "members_approx": 150000,
-   "assets_b_approx": 2.5,
+   "assets_b_approx": 2.7,
    "charter": "state",
    "ncua_charter": 62715,
    "fom": {
@@ -2225,7 +2225,7 @@
    "hq_city": "Whitefish",
    "hq_state": "MT",
    "members_approx": 66000,
-   "assets_b_approx": 1.9,
+   "assets_b_approx": 2.1,
    "charter": "state",
    "ncua_charter": 61949,
    "fom": {
@@ -2235,7 +2235,7 @@
     "join_cost": "$25 share deposit"
    },
    "products_brief": "Montana's largest credit union: broad western and central Montana eligibility, land-loan expertise, no-fee culture.",
-   "blurb": "Whitefish CU is Montana's biggest cooperative and one of its most distinctive lenders \u2014 it understands raw land, ranch, and rural property loans that coastal banks won't touch. Eligibility covers much of western and central Montana.",
+   "blurb": "Whitefish CU is Montana's biggest cooperative and one of its most distinctive lenders — it understands raw land, ranch, and rural property loans that coastal banks won't touch. Eligibility covers much of western and central Montana.",
    "pros": [
     "Eligibility across much of western and central Montana",
     "Rare expertise in land and rural lending"
@@ -2327,7 +2327,7 @@
     "join_cost": "$5 share deposit; ACC membership free"
    },
    "products_brief": "Military-focused CU with branches in Germany, 10% deposit-rate match perks, open to all via ACC.",
-   "blurb": "Service CU pairs deep military focus \u2014 including branches on bases in Germany \u2014 with one of the easiest open-membership paths anywhere: a free American Consumer Council membership. Its dividend-boosting direct-deposit perks reward primary banking.",
+   "blurb": "Service CU pairs deep military focus — including branches on bases in Germany — with one of the easiest open-membership paths anywhere: a free American Consumer Council membership. Its dividend-boosting direct-deposit perks reward primary banking.",
    "pros": [
     "Free nationwide membership path via ACC",
     "Direct-deposit rate boosts and early pay"
@@ -2347,7 +2347,7 @@
    "hq_city": "Manchester",
    "hq_state": "NH",
    "members_approx": 110000,
-   "assets_b_approx": 1.7,
+   "assets_b_approx": 1.9,
    "charter": "state",
    "ncua_charter": 63829,
    "fom": {
@@ -2357,7 +2357,7 @@
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "America's first credit union (1908), still serving New Hampshire with full-service banking.",
-   "blurb": "St. Mary's Bank is, despite the name, a credit union \u2014 the very first one chartered in the United States, founded 1908 by Manchester millworkers. Today it's a full-service New Hampshire cooperative with a museum's worth of history and a modern product shelf. Membership is open to anyone with a $5 membership share.",
+   "blurb": "St. Mary's Bank is, despite the name, a credit union — the very first one chartered in the United States, founded 1908 by Manchester millworkers. Today it's a full-service New Hampshire cooperative with a museum's worth of history and a modern product shelf. Membership is open to anyone with a $5 membership share.",
    "pros": [
     "Historic institution with deep NH roots",
     "Full-service lineup including business banking"
@@ -2377,7 +2377,7 @@
    "hq_city": "Basking Ridge",
    "hq_state": "NJ",
    "members_approx": 250000,
-   "assets_b_approx": 4,
+   "assets_b_approx": 4.3,
    "charter": "federal",
    "ncua_charter": 857,
    "fom": {
@@ -2387,7 +2387,7 @@
     "join_cost": "$5 share + $5 one-time donation to the Affinity Foundation if joining that way"
    },
    "products_brief": "New Jersey's largest CU with open nonprofit join path, solid CDs, and full lending.",
-   "blurb": "Affinity is New Jersey's biggest credit union and quietly one of the open-membership crowd \u2014 a small nonprofit donation at signup admits anyone. Garden State members get a dense branch network; everyone else gets competitive certificates online.",
+   "blurb": "Affinity is New Jersey's biggest credit union and quietly one of the open-membership crowd — a small nonprofit donation at signup admits anyone. Garden State members get a dense branch network; everyone else gets competitive certificates online.",
    "pros": [
     "Small-donation path open to all",
     "NJ's largest CU branch network"
@@ -2441,13 +2441,13 @@
    "charter": "federal",
    "ncua_charter": 5588,
    "fom": {
-    "summary": "UN system employees, retirees, NGOs affiliated with the UN, and their families \u2014 a genuinely international field of membership.",
+    "summary": "UN system employees, retirees, NGOs affiliated with the UN, and their families — a genuinely international field of membership.",
     "easy_path": null,
     "anyone_can_join": false,
     "join_cost": "$25 share deposit"
    },
    "products_brief": "Banking for the UN community worldwide: multi-currency fluency, international wires, expat-aware service.",
-   "blurb": "UNFCU exists for the UN's global workforce \u2014 people whose financial lives span duty stations and currencies. For members it handles international realities (wires, expat credit, overseas service) that US banks fumble; for everyone else it's admire-from-afar.",
+   "blurb": "UNFCU exists for the UN's global workforce — people whose financial lives span duty stations and currencies. For members it handles international realities (wires, expat credit, overseas service) that US banks fumble; for everyone else it's admire-from-afar.",
    "pros": [
     "Expat and international banking fluency",
     "Serves members in 200+ countries"
@@ -2477,14 +2477,14 @@
     "join_cost": "$1 minimum deposit (Daily Dividend savings, opened with every membership)"
    },
    "products_brief": "Rochester's dominant financial institution, born at Eastman Kodak, with annual owner dividends.",
-   "blurb": "ESL \u2014 George Eastman's creation for Kodak workers \u2014 is now greater Rochester's leading financial institution of any kind, bank or credit union. Its annual Owners' Dividend has returned well over a hundred million dollars to members in good years.",
+   "blurb": "ESL — George Eastman's creation for Kodak workers — is now greater Rochester's leading financial institution of any kind, bank or credit union. Its annual Owners' Dividend has returned well over a hundred million dollars to members in good years.",
    "pros": [
     "Substantial annual member dividend",
     "Dominant Rochester branch presence"
    ],
    "cons": [
     "Rochester region only",
-    "Everyday rates are average \u2014 the dividend is the kicker"
+    "Everyday rates are average — the dividend is the kicker"
    ],
    "website": "https://www.esl.org",
    "best_for": "Greater Rochester households",
@@ -2526,7 +2526,7 @@
    "tier": "regional",
    "hq_city": "Raleigh",
    "hq_state": "NC",
-   "members_approx": 330000,
+   "members_approx": 300000,
    "assets_b_approx": 6.3,
    "charter": "federal",
    "ncua_charter": 18297,
@@ -2557,7 +2557,7 @@
    "hq_city": "Winston-Salem",
    "hq_state": "NC",
    "members_approx": 340000,
-   "assets_b_approx": 5.5,
+   "assets_b_approx": 5.9,
    "charter": "federal",
    "ncua_charter": 7840,
    "fom": {
@@ -2627,7 +2627,7 @@
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "Cincinnati-region CU with nationally competitive deposit rates and a strong rewards card.",
-   "blurb": "GECU (the Cincinnati one) consistently posts certificate and money-market rates that make national comparison tables \u2014 unusual for a regional institution \u2014 plus free checking and a genuinely competitive rewards credit card.",
+   "blurb": "GECU (the Cincinnati one) consistently posts certificate and money-market rates that make national comparison tables — unusual for a regional institution — plus free checking and a genuinely competitive rewards credit card.",
    "pros": [
     "Deposit rates that frequently chart nationally",
     "Strong rewards credit card"
@@ -2681,7 +2681,7 @@
    "charter": "federal",
    "ncua_charter": 24524,
    "fom": {
-    "summary": "Tinker AFB and military personnel, employees of hundreds of partner groups, anyone who lives or works in qualifying central Oklahoma areas, and family of members.",
+    "summary": "Tinker AFB, Vance AFB, National Guard and reserve personnel, employees of thousands of partner groups, anyone who lives or works in qualifying central Oklahoma areas, and family of members. Oklahoma residents can also join through a $10 Oklahoma Jump$tart Coalition membership, and Texas residents through a $15 Cornerstone Foundation membership.",
     "easy_path": "Central Oklahoma residency or employer lists cover most OKC-area residents.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
@@ -2903,7 +2903,7 @@
    "charter": "federal",
    "ncua_charter": 5621,
    "fom": {
-    "summary": "Employees of 800+ workplace partners, residents of certain Philadelphia-area communities \u2014 or anyone who joins the Kids-N-Hope Foundation.",
+    "summary": "Employees of 800+ workplace partners, residents of certain Philadelphia-area communities — or anyone who joins the Kids-N-Hope Foundation.",
     "easy_path": "Make a one-time minimum $5 donation to the Kids-N-Hope Foundation.",
     "anyone_can_join": true,
     "join_cost": "$5 minimum one-time Kids-N-Hope Foundation donation (share deposit not stated)"
@@ -3040,7 +3040,7 @@
     "join_cost": "$5 share deposit"
    },
    "products_brief": "Famous for paying large annual member dividends, plus low loan rates, free checking, and strong CDs.",
-   "blurb": "Eastman CU routinely returns extraordinary annual bonus dividends to members \u2014 frequently among the largest payouts of any US credit union \u2014 on top of already competitive rates.",
+   "blurb": "Eastman CU routinely returns extraordinary annual bonus dividends to members — frequently among the largest payouts of any US credit union — on top of already competitive rates.",
    "pros": [
     "Annual bonus dividend payouts",
     "Excellent loan rates",
@@ -3094,7 +3094,7 @@
    "hq_city": "Austin",
    "hq_state": "TX",
    "members_approx": "430,000+",
-   "assets_b_approx": 4.5,
+   "assets_b_approx": 4.2,
    "charter": "federal",
    "ncua_charter": 1367,
    "fom": {
@@ -3129,7 +3129,7 @@
    "hq_city": "San Antonio",
    "hq_state": "TX",
    "members_approx": "250,000+",
-   "assets_b_approx": 4.0,
+   "assets_b_approx": 4.2,
    "charter": "federal",
    "ncua_charter": 24382,
    "fom": {
@@ -3168,7 +3168,7 @@
    "ncua_charter": 23957,
    "fom": {
     "summary": "Employees and retirees of the air transportation industry and their family members.",
-    "easy_path": "Any air-transport-industry connection \u2014 airlines, airports, aviation contractors \u2014 qualifies.",
+    "easy_path": "Any air-transport-industry connection — airlines, airports, aviation contractors — qualifies.",
     "anyone_can_join": false,
     "join_cost": "$5 share deposit + one-time $1 membership fee"
    },
@@ -3224,8 +3224,8 @@
    "tier": "regional",
    "hq_city": "Williston",
    "hq_state": "VT",
-   "members_approx": "170,000+",
-   "assets_b_approx": 3.5,
+   "members_approx": "180,000+",
+   "assets_b_approx": 3.2,
    "charter": "federal",
    "ncua_charter": 19263,
    "fom": {
@@ -3235,7 +3235,7 @@
     "join_cost": "$5 share deposit"
    },
    "products_brief": "Vermont's dominant mortgage lender among CUs, plus checking, savings, and auto loans.",
-   "blurb": "EastRise \u2014 the combined NEFCU and VSECU under a new name \u2014 is Vermont's largest credit union and a leading mortgage lender in the state. Anyone can join through a complimentary American Consumer Council membership.",
+   "blurb": "EastRise — the combined NEFCU and VSECU under a new name — is Vermont's largest credit union and a leading mortgage lender in the state. Anyone can join through a complimentary American Consumer Council membership.",
    "pros": [
     "Vermont's largest CU",
     "Mortgage lending strength",
@@ -3323,15 +3323,15 @@
    "tier": "regional",
    "hq_city": "Olympia",
    "hq_state": "WA",
-   "members_approx": "300,000+",
-   "assets_b_approx": 5.5,
+   "members_approx": "320,000+",
+   "assets_b_approx": 5.1,
    "charter": "state",
    "ncua_charter": 60042,
    "fom": {
     "summary": "Anyone who lives, works, or worships in Washington state, plus relatives of eligible people and students at CWU, Evergreen, UW, or WSU.",
     "easy_path": "Statewide Washington eligibility.",
     "anyone_can_join": false,
-    "join_cost": "$5 share deposit"
+    "join_cost": "$1 share deposit"
    },
    "products_brief": "Free checking, competitive credit cards, mortgages, and branches across Washington.",
    "blurb": "Washington State Employees Credit Union long ago opened to all Washingtonians and is now one of the state's most accessible full-service CUs.",
@@ -3357,7 +3357,7 @@
    "hq_city": "Liberty Lake",
    "hq_state": "WA",
    "members_approx": "310,000+",
-   "assets_b_approx": 6.0,
+   "assets_b_approx": 6.5,
    "charter": "state",
    "ncua_charter": 68203,
    "fom": {
@@ -3418,7 +3418,7 @@
    "tier": "regional",
    "hq_city": "Brookfield",
    "hq_state": "WI",
-   "members_approx": "380,000+",
+   "members_approx": "400,000+",
    "assets_b_approx": 8.2,
    "charter": "state",
    "ncua_charter": 66751,
@@ -3426,7 +3426,7 @@
     "summary": "Live or work in Southern and Northeastern Wisconsin, or Lake and McHenry Counties in Illinois; immediate family of eligible people; businesses located in those areas.",
     "easy_path": "Broad two-state regional eligibility.",
     "anyone_can_join": false,
-    "join_cost": "$5 share deposit"
+    "join_cost": "$1 share deposit"
    },
    "products_brief": "Wisconsin's largest CU: premium checking with high-yield tiers, mortgages, auto loans, and 35+ branches.",
    "blurb": "Landmark is Wisconsin's largest credit union, known for a high-yield premium checking account and a dense Milwaukee-area branch network.",
@@ -3490,7 +3490,7 @@
    "charter": "federal",
    "ncua_charter": 7361,
    "fom": {
-    "summary": "Military/civilian personnel of partner organizations, residents of Wyoming and Colorado communities \u2014 or anyone who joins the Blue Foundation.",
+    "summary": "Military/civilian personnel of partner organizations, residents of Wyoming and Colorado communities — or anyone who joins the Blue Foundation.",
     "easy_path": "A one-time $5 donation to the Blue Foundation makes anyone in the US eligible.",
     "anyone_can_join": true,
     "join_cost": "$5 one-time foundation donation + $5 share deposit"

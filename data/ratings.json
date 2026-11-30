@@ -33,14 +33,14 @@
    "products": 4.2
   },
   "penfed": {
-   "rates": 4.7,
+   "rates": 4.4,
    "fees": 4.2,
    "access": 5.0,
    "digital": 4.5,
    "products": 4.6
   },
   "schoolsfirst": {
-   "rates": 4.3,
+   "rates": 4.4,
    "fees": 4.4,
    "access": 2.4,
    "digital": 4.0,
@@ -61,7 +61,7 @@
    "products": 4.1
   },
   "america-first": {
-   "rates": 4.1,
+   "rates": 4.2,
    "fees": 4.2,
    "access": 3.0,
    "digital": 4.0,
@@ -89,7 +89,7 @@
    "products": 4.2
   },
   "suncoast": {
-   "rates": 4.0,
+   "rates": 3.8,
    "fees": 4.5,
    "access": 3.3,
    "digital": 3.8,
@@ -138,7 +138,7 @@
    "products": 4.2
   },
   "greenstate": {
-   "rates": 4.2,
+   "rates": 3.7,
    "fees": 4.1,
    "access": 3.3,
    "digital": 4.0,

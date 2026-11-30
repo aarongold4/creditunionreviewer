@@ -30,8 +30,8 @@
   },
   {
    "id": "rewards-checking-2026",
-   "title": "Best Credit Union Rewards Checking Right Now (Connexus 4.50%, Consumers up to 5.00%)",
-   "why_now": "Verified rate pages show rewards checking still paying 3-5% with conditions while regular savings sits near 0.05-0.25%; a requirements-by-requirements comparison is high-intent search content.",
+   "title": "Credit Union Rewards Checking: Who Pays the Most, and What You Have to Do",
+   "why_now": "The 2026-11-30 audit confirmed qualified checking rates of 3.00%-4.50% at Connexus, Consumers and GreenState (GreenState's new GrowGreen Checking replaced its closed Rewards accounts), while most big credit unions pay 0.01%-0.35% on checking. Drafted this week; the table is generated from rates.json.",
    "status": "idea",
    "added": "2026-11-21"
   },
@@ -86,7 +86,7 @@
   {
    "id": "cu-merger-watch-2027",
    "title": "Credit Union Mergers to Watch in 2027: UFCU + MSUFCU and More",
-   "why_now": "University Federal Credit Union (Austin) and MSU Federal Credit Union announced in mid-October 2026 an agreement to combine, expected to close in 2027 pending approval; Ent's rename to Wings and Greater Nevada's move into America First are already live. Re-confirm the UFCU/MSUFCU status before drafting.",
+   "why_now": "University Federal Credit Union (Austin) and MSU Federal Credit Union announced in mid-October 2026 an agreement to combine, expected to close in 2027 pending approval; Ent's rename to Wings and Greater Nevada's move into America First are already live. Re-confirm the UFCU/MSUFCU status before drafting. Update 2026-11-30: Metro Credit Union and Members Plus CU announced an intent to merge (Metro continuing, expected end of 2026, per metrocu.org); MSUFCU finished converting American Eagle Bank accounts on Nov 7, 2026; UFCU still says Legal Day One is expected summer 2027.",
    "status": "idea",
    "added": "2026-11-23"
   },
@@ -96,6 +96,27 @@
    "why_now": "GreenState's money market page advertises a 6-month promotional rate on all tiers well above its standard rate; a guide on teaser money markets vs certificates fits our standard-vs-promo series. Confirm the current promo on greenstate.org before drafting.",
    "status": "idea",
    "added": "2026-11-23"
+  },
+  {
+   "id": "penfed-rate-cuts-2026",
+   "title": "PenFed Lowered Its Savings and Certificate Rates: Where Open-Membership Savers Can Look Now",
+   "why_now": "PenFed's rate sheet effective Nov 6, 2026 shows Premium Online Savings at 2.70% APY (we had 3.00%), certificates at 3.60%-3.80%, and its money market at 0.05% on every tier. Readers who picked PenFed as the default anyone-can-join option should compare.",
+   "status": "idea",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "join-for-one-dollar",
+   "title": "Credit Unions You Can Join for $1",
+   "why_now": "This audit found four more $1 joins (Landmark, WSECU, CEFCU, Keesler) on the credit unions' own savings pages, alongside America First, Golden 1 and others; a data-driven list from creditunions.json can't drift from the review pages.",
+   "status": "idea",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "why-lowest-rate-tier",
+   "title": "Why We Show the Lowest Rate Tier (and What the Headline Rate Hides)",
+   "why_now": "Since 2026-11-23 the site shows the lowest balance tier that pays a rate. This week's sheets show why: Navy Federal's money market pays 0.00% under $2,500, BECU's lowest paying money market tier starts at $10,000, and Suncoast's money market runs from 1.25% to 3.50% by balance.",
+   "status": "idea",
+   "added": "2026-11-30"
   }
  ]
 }

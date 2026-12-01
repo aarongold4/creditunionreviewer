@@ -786,6 +786,22 @@ def main():
         )
 
     # ---------- Simple pages ----------
+    # ---------- Data-driven table for the rewards-checking guide ----------
+    _rc = sorted((c for c in RATED if c.get("status") != "closed"
+                  and c["rates"].get("checking_apy") is not None
+                  and c["rates"]["checking_apy"] >= 1.0
+                  and "checking_apy" not in (c["rates"].get("unverified_fields") or [])),
+                 key=lambda c: -c["rates"]["checking_apy"])
+    _rc_rows = "".join(
+        f'<tr><td><a href="../reviews/{_c["slug"]}/index.html">{_c["name"]}</a></td>'
+        f'<td>{_c["rates"]["checking_apy"]:.2f}%</td><td>{_c["rates"].get("checking_note") or ""}</td>'
+        f'<td>{"Yes" if _c["fom"].get("anyone_can_join") else "No"}</td></tr>' for _c in _rc)
+    RC_TABLE = ('<div class="table-wrap"><table><thead><tr><th>Credit union</th><th>Checking APY (qualified)</th>'
+                '<th>What it takes</th><th>Anyone can join?</th></tr></thead><tbody>' + _rc_rows + "</tbody></table></div>")
+    _rc_count = len(_rc)
+    _rc_low = sum(1 for c in RATED if c.get("status") != "closed" and c["rates"].get("checking_apy") is not None
+                  and c["rates"]["checking_apy"] <= 0.10)
+
     # ---------- Data-driven table for the cost-to-join guide ----------
     _join_rows = "".join(
         f'<tr><td><a href="../reviews/{_c["slug"]}/index.html">{_c["name"]}</a></td>'
@@ -834,6 +850,23 @@ def main():
 <p>Yes, at a federally insured credit union. Share accounts are covered by the NCUA's National Credit Union Share Insurance Fund up to $250,000 per share owner, per insured credit union, per ownership category. Fees and donations are payments, not deposits, so they are not insured. See our <a href="../ncua-insurance/index.html">NCUA insurance guide</a>.</p>
 <h2>The bottom line</h2>
 <p>Wherever the table above gives the full amount, the up-front cost is under $50, and much of it is a deposit you keep. A few credit unions don't state every piece (some leave out the share deposit or the membership cost), so check their join pages before you apply. Read the join page for which piece is a fee, which is a donation, and which is your own money. For the full list of open-membership options, see <a href="../anyone-can-join/index.html">credit unions anyone can join</a>.</p>"""),
+        "credit-union-rewards-checking": ("Credit Union Rewards Checking: Who Pays the Most, and What You Have to Do", True, f"""<p class="lede">Most big credit unions pay next to nothing on checking. A handful run rewards checking accounts that pay several percent, but only on a capped balance and only in months when you meet the requirements. Here is who pays the most among the credit unions we track, and what each one asks of you.</p>
+<h2>The rewards checking leaders</h2>
+<p>We read the checking rates on each fully reviewed credit union's own website (rates as of {RATES_AS_OF}). These {_rc_count} pay 1.00% APY or more on checking when you qualify:</p>
+{RC_TABLE}
+<p>By contrast, {_rc_low} of the 26 credit unions we track pay 0.10% APY or less at the lowest checking tier that earns anything. That is not a knock on them: many have no monthly fees, which can be worth more to you than the interest.</p>
+<h2>How rewards checking works</h2>
+<ul>
+<li><strong>Monthly requirements.</strong> You usually need a set number of debit card purchases, a direct deposit, e-statements, or some mix of these. Miss one in a month and that month's rate drops to a token amount, or to nothing at some credit unions.</li>
+<li><strong>A balance cap.</strong> The top rate applies only up to a limit. Money above the cap earns much less (or nothing), so a big balance is better off in savings or a certificate.</li>
+<li><strong>Variable rates.</strong> The credit union can change the rate at any time. Check the rate page before you open the account, and again every few months.</li>
+</ul>
+<h2>Is it worth it?</h2>
+<p>Do the arithmetic for your own balance. Say you keep $5,000 in a rewards account that pays 3.00% APY: that is roughly $150 a year, but only if you meet the requirements every month. Compare that with what the same money would earn in a high-yield savings account or a certificate, and with any fee you would pay in a month you miss. If you already use your debit card often and have pay deposited directly, rewards checking can be easy money. If you would have to change your habits, it may not be.</p>
+<h2>Can you join?</h2>
+<p>Some of these credit unions have a path that anyone in the US can use, often through a small association fee or donation. See <a href="../anyone-can-join/index.html">credit unions anyone can join</a> and our guide to <a href="../cost-to-join-credit-union/index.html">what it costs to join a credit union</a>.</p>
+<h2>Is the money insured?</h2>
+<p>Yes, at a federally insured credit union. Checking and other share accounts are covered by the NCUA's National Credit Union Share Insurance Fund up to $250,000 per share owner, per insured credit union, per ownership category. See our <a href="../ncua-insurance/index.html">NCUA insurance guide</a>.</p>"""),
         "standard-vs-promo-certificates": ("Standard vs. Promotional Certificates: Why Your Credit Union's 'Regular' CD Can Pay So Little", True, f"""<p class="lede">Many credit unions run two certificate menus side by side: a standard rate sheet that rarely changes and a short list of specials that pay far more. If you open a certificate without asking for the special, you can lock in a rate well below what the same credit union advertises on its home page.</p>
 <h2>What we found on the rate sheets</h2>
 <p>We read the certificate rates on each fully reviewed credit union's own website (rates as of {RATES_AS_OF}). Among the 26 we track, the standard 12-month certificate pays under 2.50% APY at: {_low_list}. Several of those same credit unions advertise specials well above that.</p>
@@ -1029,6 +1062,7 @@ def main():
             "cookies": "Cookie Policy for CreditUnionReviewer.com: the essential, analytics, and advertising cookies we use and how to control them.",
             "disclaimer": "Disclaimer for CreditUnionReviewer.com: not financial advice, rate accuracy, advertiser disclosure, and NCUA insurance notes.",
             "cost-to-join-credit-union": "What it actually costs to join a credit union: share deposits, one-time membership fees, and the donations or association dues behind anyone-can-join paths, with a table for every open-membership credit union we cover.",
+            "credit-union-rewards-checking": "Which credit unions pay the most on rewards checking, the monthly requirements and balance caps behind each rate, and how to tell whether it is worth it for you.",
             "standard-vs-promo-certificates": "Why the standard certificate at many credit unions pays a fraction of the advertised special, which credit unions we found doing it, and the conditions to check first.",
             "credit-union-mergers": "First Tech + DCU, Ent + Wings, Greater Nevada + America First, Bethpage to FourLeaf and more: recent credit union mergers and renames, and what they mean for your accounts and NCUA coverage.",
             "disclosure": "Advertiser disclosure for CreditUnionReviewer.com: how the site earns money through ads and affiliate links, and why that never changes our ratings or rankings.",

@@ -62,10 +62,11 @@
   {
    "id": "cu-auto-loan-rates-now",
    "title": "Credit Union New-Car Loan Rates Right Now: What the Big Names Charge",
-   "why_now": "The 2026-11-23 audit re-read new-auto APRs on the credit unions' own rate sheets: Wright-Patt now starts at 5.49% (2023-or-newer, up to 63 months) and Security Service at 6.15% (2026 models, San Antonio pricing), while First Tech stays at 4.99%; year-end car-buying is high-intent. Build the table from rates.json so it never goes stale.",
-   "status": "idea",
+   "why_now": "The 2026-12-07 audit re-read new-auto APRs on 24 credit unions' own rate sheets: floors run from 3.75% (SECU NC) to 6.34% (Alliant, which raised its 60-month new-vehicle floor from 5.39%). On $30,000 over 60 months that gap is about $2,100 in total payments. Year-end car buying is high-intent. Drafted with the table generated from rates.json.",
+   "status": "drafted",
    "added": "2026-11-22",
-   "updated": "2026-11-23"
+   "updated": "2026-12-07",
+   "draft_branch": "draft/cu-auto-loan-rates"
   },
   {
    "id": "cost-to-join-credit-union",
@@ -89,9 +90,10 @@
   {
    "id": "cu-merger-watch-2027",
    "title": "Credit Union Mergers to Watch in 2027: UFCU + MSUFCU and More",
-   "why_now": "University Federal Credit Union (Austin) and MSU Federal Credit Union announced in mid-October 2026 an agreement to combine, expected to close in 2027 pending approval; Ent's rename to Wings and Greater Nevada's move into America First are already live. Re-confirm the UFCU/MSUFCU status before drafting. Update 2026-11-30: Metro Credit Union and Members Plus CU announced an intent to merge (Metro continuing, expected end of 2026, per metrocu.org); MSUFCU finished converting American Eagle Bank accounts on Nov 7, 2026; UFCU still says Legal Day One is expected summer 2027.",
+   "why_now": "University Federal Credit Union (Austin) and MSU Federal Credit Union announced in mid-October 2026 an agreement to combine, expected to close in 2027 pending approval; Ent's rename to Wings and Greater Nevada's move into America First are already live. Re-confirm the UFCU/MSUFCU status before drafting. Update 2026-11-30: Metro Credit Union and Members Plus CU announced an intent to merge (Metro continuing, expected end of 2026, per metrocu.org); MSUFCU finished converting American Eagle Bank accounts on Nov 7, 2026; UFCU still says Legal Day One is expected summer 2027. 2026-12-07: Truliant says Piedmont Advantage members approved their merger (joining in 2027); Metro + Members Plus still pending; UFCU + MSUFCU unchanged.",
    "status": "idea",
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "updated": "2026-12-07"
   },
   {
    "id": "promo-money-market",
@@ -120,6 +122,30 @@
    "why_now": "Since 2026-11-23 the site shows the lowest balance tier that pays a rate. This week's sheets show why: Navy Federal's money market pays 0.00% under $2,500, BECU's lowest paying money market tier starts at $10,000, and Suncoast's money market runs from 1.25% to 3.50% by balance.",
    "status": "idea",
    "added": "2026-11-30"
+  },
+  {
+   "id": "mortgage-points-apr",
+   "title": "Why One Credit Union Mortgage Shows Three Different APRs: Points, Explained",
+   "why_now": "SchoolsFirst's 12/6/2026 rate sheet lists a 30-year fixed at 7.19% APR with 0 points, 7.04% with 1 point and 7.45% with a -1 point credit; Navy Federal, Golden 1 and America First quote APRs with 0.125-0.75 points. Readers comparing our mortgage column need the explainer.",
+   "status": "idea",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "alliant-vs-penfed-certificates-2026",
+   "title": "Alliant Now Out-Pays PenFed on Certificates: Where Open-Membership Savers Stand",
+   "why_now": "Alliant's standard certificates rose to 4.45% (12-month), 4.65% (36) and 4.75% (60) as of its 11/18/2026 rates, while PenFed's sheet (effective Nov 6, 2026) pays 3.60%-3.80%. Both are open to anyone; high search demand for 'PenFed vs Alliant'.",
+   "status": "idea",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "new-money-certificates",
+   "title": "New-Money-Only Certificate Specials: What Counts as 'New Money' at Golden 1, Connexus, Patelco and More",
+   "why_now": "This week's best specials mostly require funds not already on deposit: Golden 1's 11-month 4.35%, Connexus's 15-month 4.90% ($5,000 new money) and Patelco's 7-month 4.25%. Each defines 'new money' differently (Golden 1: not on deposit in the prior 30 days).",
+   "status": "idea",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
   }
  ]
 }

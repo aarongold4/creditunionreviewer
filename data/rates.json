@@ -1,6 +1,6 @@
 {
  "meta": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "disclaimer": "Rates checked against each credit union's own rate pages on the as-of date (fields we could not re-confirm are flagged on each review). Rates are APY for deposits, APR for loans, and change frequently. Verify current rates directly with each credit union before opening an account or applying.",
   "fields": {
    "savings_apy": "APY %",
@@ -25,7 +25,7 @@
    "cd_60": 3.85,
    "auto_new_apr": 4.19,
    "card_apr_low": 10.49,
-   "mortgage_30_apr": 6.772,
+   "mortgage_30_apr": 6.924,
    "checking_note": "Flagship Checking pays 0.35% APY from $1,500, rising with balance.",
    "unverified_fields": [],
    "cd_special": {
@@ -34,7 +34,7 @@
     "min_deposit": "$50",
     "condition": "needs Navy Federal checking and direct deposit; $3,000 max",
     "source_url": "https://www.navyfederal.org/checking-savings/savings/certificates.html",
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-07"
    }
   },
   "secu-north-carolina": {
@@ -62,12 +62,11 @@
    "cd_60": 3.8,
    "auto_new_apr": 5.49,
    "card_apr_low": 17.99,
-   "mortgage_30_apr": 6.5,
+   "mortgage_30_apr": 6.813,
    "checking_note": "Access America Checking pays 0.05% APY on balances under $20,000.",
    "unverified_fields": [
     "auto_new_apr",
-    "card_apr_low",
-    "mortgage_30_apr"
+    "card_apr_low"
    ],
    "cd_special": null
   },
@@ -80,7 +79,7 @@
    "cd_60": 4.3,
    "auto_new_apr": 4.69,
    "card_apr_low": 10.25,
-   "mortgage_30_apr": 7.32,
+   "mortgage_30_apr": 7.19,
    "checking_note": "Tiered-rate checking; higher balances earn more.",
    "unverified_fields": [],
    "cd_special": {
@@ -89,7 +88,7 @@
     "min_deposit": "$500",
     "condition": "limited-time promo; promo rate for the initial term only",
     "source_url": "https://www.schoolsfirstfcu.org/rates/dividend/",
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-07"
    }
   },
   "becu": {
@@ -101,7 +100,7 @@
    "cd_60": 3.45,
    "auto_new_apr": 5.89,
    "card_apr_low": 12.74,
-   "mortgage_30_apr": 7.219,
+   "mortgage_30_apr": 7.332,
    "checking_note": "Free checking with no monthly fee; minimal APY.",
    "unverified_fields": [
     "cd_60"
@@ -110,9 +109,9 @@
     "apy": 4.0,
     "term": "12- to 17-month",
     "min_deposit": "$500",
-    "condition": "BECU \"CD Special Term\"; needs Member Advantage; $500 to $99,999.99",
-    "source_url": "https://www.becu.org/rates/deposit-rates",
-    "as_of": "2026-11-30"
+    "condition": "needs Member Advantage; $500 to $99,999.99 (4.25% from $100,000)",
+    "source_url": "https://www.becu.org/everyday-banking/cds",
+    "as_of": "2026-12-07"
    }
   },
   "golden-1": {
@@ -124,16 +123,16 @@
    "cd_60": 3.55,
    "auto_new_apr": 5.24,
    "card_apr_low": 11.49,
-   "mortgage_30_apr": 6.75,
+   "mortgage_30_apr": 6.762,
    "checking_note": "Premium Checking pays 0.05% APY at its lowest tier, rising with balance.",
    "unverified_fields": [],
    "cd_special": {
-    "apy": 4.3,
-    "term": "9-month",
+    "apy": 4.35,
+    "term": "11-month",
     "min_deposit": "$500",
-    "condition": "new money only; open in a branch or by phone",
+    "condition": "New Money Term Certificate; new money only (not on deposit at Golden 1 in the prior 30 days); open in a branch or by phone",
     "source_url": "https://www.golden1.com/manage-accounts/all-rates",
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-07"
    }
   },
   "america-first": {
@@ -145,7 +144,7 @@
    "cd_60": 4.6,
    "auto_new_apr": 5.24,
    "card_apr_low": 11.49,
-   "mortgage_30_apr": 7.034,
+   "mortgage_30_apr": 7.148,
    "checking_note": "Premium checking tiers available.",
    "unverified_fields": [],
    "cd_special": null
@@ -154,16 +153,15 @@
    "savings_apy": 3.01,
    "checking_apy": 0.25,
    "mm_apy": 3.1,
-   "cd_12": 3.75,
-   "cd_36": 3.6,
-   "cd_60": 3.65,
-   "auto_new_apr": 5.39,
-   "card_apr_low": 13.49,
+   "cd_12": 4.45,
+   "cd_36": 4.65,
+   "cd_60": 4.75,
+   "auto_new_apr": 6.34,
+   "card_apr_low": 13.99,
    "mortgage_30_apr": 7.28,
    "checking_note": "High-Rate Checking pays a small APY with e-statements + one monthly deposit.",
    "unverified_fields": [
-    "mm_apy",
-    "card_apr_low"
+    "mm_apy"
    ],
    "cd_special": null
   },
@@ -196,7 +194,7 @@
    "cd_36": 3.6,
    "cd_60": 3.51,
    "auto_new_apr": 4.49,
-   "card_apr_low": 11.2,
+   "card_apr_low": 11.45,
    "mortgage_30_apr": 7.482,
    "checking_note": "Checking pays a token APY; no activity-based higher tier is listed.",
    "unverified_fields": [],
@@ -220,7 +218,7 @@
    "savings_apy": 0.01,
    "checking_apy": 0.01,
    "mm_apy": 2.25,
-   "cd_12": 3.5,
+   "cd_12": 4.0,
    "cd_36": 3.25,
    "cd_60": 3.25,
    "auto_new_apr": 5.24,
@@ -241,7 +239,7 @@
    "cd_60": 4.1,
    "auto_new_apr": 5.99,
    "card_apr_low": 13.2,
-   "mortgage_30_apr": 7.035,
+   "mortgage_30_apr": 7.048,
    "checking_note": "Free checking, minimal APY.",
    "unverified_fields": [],
    "cd_special": {
@@ -250,7 +248,7 @@
     "min_deposit": "$50,000",
     "condition": "limited-time special",
     "source_url": "https://vystarcu.org/who-we-are/promotions/cd-promo-0626",
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-07"
    }
   },
   "security-service": {
@@ -278,12 +276,12 @@
    "savings_apy": 5.0,
    "checking_apy": 0.0,
    "mm_apy": 1.71,
-   "cd_12": 3.5,
+   "cd_12": 4.0,
    "cd_36": 3.25,
    "cd_60": 3.25,
    "auto_new_apr": 5.24,
    "card_apr_low": 12.25,
-   "mortgage_30_apr": 7.622,
+   "mortgage_30_apr": 7.748,
    "checking_note": "FREE Checking; Primary Savings pays a high APY on the first ~$1,000 only.",
    "unverified_fields": [],
    "cd_special": null
@@ -299,14 +297,16 @@
    "card_apr_low": 14.49,
    "mortgage_30_apr": 7.312,
    "checking_note": "FREE Checking with eStatements — no monthly fee, no minimums; pays no interest.",
-   "unverified_fields": [],
+   "unverified_fields": [
+    "mortgage_30_apr"
+   ],
    "cd_special": {
     "apy": 3.25,
     "term": "15-month",
     "min_deposit": "$2,000",
     "condition": "promo; renews into a regular 12-month certificate",
     "source_url": "https://www.sdccu.com/rates/consumer-deposit-rates",
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-07"
    }
   },
   "bethpage": {
@@ -318,7 +318,7 @@
    "cd_60": 4.15,
    "auto_new_apr": 5.68,
    "card_apr_low": 13.9,
-   "mortgage_30_apr": 7.095,
+   "mortgage_30_apr": 7.22,
    "checking_note": "Bonus Checking pays an APY with monthly debit activity.",
    "unverified_fields": [],
    "cd_special": {
@@ -327,7 +327,7 @@
     "min_deposit": "$50",
     "condition": "featured rate",
     "source_url": "https://www.fourleaffcu.com/personal/certificate-of-deposit/",
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-07"
    }
   },
   "greenstate": {
@@ -398,14 +398,14 @@
     "min_deposit": "$500",
     "condition": "promo certificate",
     "source_url": "https://www.iccu.com/rates/accounts/",
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-07"
    }
   },
   "delta-community": {
    "savings_apy": 0.25,
    "checking_apy": 0.1,
    "mm_apy": 0.3,
-   "cd_12": 4.0,
+   "cd_12": 4.25,
    "cd_36": 3.1,
    "cd_60": 3.15,
    "auto_new_apr": 4.29,
@@ -442,7 +442,7 @@
    "cd_60": 3.5,
    "auto_new_apr": 5.19,
    "card_apr_low": 10.25,
-   "mortgage_30_apr": 7.09,
+   "mortgage_30_apr": 7.217,
    "checking_note": "Free Checking has no monthly fee; Interest Checking pays 0.05% APY and has a $5 monthly fee waived with a $500 minimum daily balance.",
    "unverified_fields": [],
    "cd_special": {
@@ -451,7 +451,7 @@
     "min_deposit": "$250",
     "condition": "new money only; limited time",
     "source_url": "https://www.patelco.org/checking-and-savings/savings-accounts/share-certificates",
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-07"
    }
   },
   "redstone": {
@@ -486,12 +486,12 @@
     "card_apr_low"
    ],
    "cd_special": {
-    "apy": 4.6,
+    "apy": 4.9,
     "term": "15-month",
     "min_deposit": "$5,000",
     "condition": "limited-time special; at least $5,000 must be new money (funds not already at Connexus)",
-    "source_url": "https://www.connexuscu.org/special-certificate",
-    "as_of": "2026-11-30"
+    "source_url": "https://www.connexuscu.org/accounts/share-certificates",
+    "as_of": "2026-12-07"
    }
   },
   "consumers": {
@@ -512,7 +512,7 @@
     "min_deposit": "$250",
     "condition": "limited-time promo term",
     "source_url": "https://www.myconsumers.org/rates",
-    "as_of": "2026-11-21"
+    "as_of": "2026-12-07"
    }
   }
  }

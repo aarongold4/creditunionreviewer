@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-07",
   "schema_version": "1.1",
   "count": 100,
   "sources": "Credit union websites (membership and rate pages) and NCUA Credit Union Locator records (charter, HQ, status, members, assets); ncua_charter holds each NCUA charter number.",
@@ -354,10 +354,10 @@
    "charter": "state",
    "ncua_charter": 67955,
    "fom": {
-    "summary": "Employees/retirees of partner businesses, immediate family or domestic partners of members, people who live or work in eligible communities near Chicago HQ; anyone else can select 'Other: Join Alliant Credit Union Foundation' and the Foundation pays the one-time $5 membership fee.",
-    "easy_path": "Anyone can join: select 'Other: Join Alliant Credit Union Foundation' during the application; the Foundation pays the one-time $5 membership fee.",
+    "summary": "Employees/retirees of partner businesses, immediate family or domestic partners of members, people who live or work in eligible communities near Chicago HQ; anyone else can select 'Other: Join Alliant Credit Union Foundation' and Alliant pays the one-time $5 Foundation membership fee.",
+    "easy_path": "Anyone can join: select 'Other: Join Alliant Credit Union Foundation' during the application; Alliant pays the one-time $5 Foundation membership fee for you.",
     "anyone_can_join": true,
-    "join_cost": "$5 minimum deposit (association fee paid by Alliant)"
+    "join_cost": "No membership fee: Alliant pays the one-time $5 Foundation fee (savings earns its rate from a $100 balance)"
    },
    "products": {
     "checking": "High-rate checking with no monthly fees, no overdraft fees, and $20/month in ATM rebates",
@@ -379,8 +379,8 @@
    ],
    "editorial": [
     "Alliant is the credit union for people who would otherwise pick an online bank. It has no branches, a first-rate app, savings yields that track the national online-bank leaders, and a checking account that rebates ATM fees and refuses to charge overdrafts. The cooperative structure is almost invisible in daily use — in the best way.",
-    "Joining is deliberately frictionless: if you lack a geographic or employer connection, you select 'Other: Join Alliant Credit Union Foundation' during signup and the Foundation pays the one-time $5 membership fee. That makes it, alongside PenFed and Connexus, one of the truly national 'anyone can join' credit unions — and the most digitally polished of the group.",
-    "What Alliant is not is a lending powerhouse. Mortgages were discontinued, and the product shelf is intentionally narrow. The play here is simple: use Alliant as your high-yield hub for savings and fee-free checking, and shop loans wherever pricing is best."
+    "Joining is deliberately frictionless: if you lack a geographic or employer connection, you select 'Other: Join Alliant Credit Union Foundation' during signup and Alliant pays the one-time $5 Foundation membership fee. That makes it, alongside PenFed and Connexus, one of the truly national 'anyone can join' credit unions — and the most digitally polished of the group.",
+    "What Alliant is not is a lending powerhouse. The product shelf is intentionally narrow. The play here is simple: use Alliant as your high-yield hub for savings and fee-free checking, and shop loans wherever pricing is best."
    ],
    "website": "https://www.alliantcreditunion.org",
    "best_for": "Digital-first savers anywhere in the US",
@@ -590,8 +590,8 @@
    "charter": "state",
    "ncua_charter": 68490,
    "fom": {
-    "summary": "Anyone who lives or works in 49 Florida counties or 27 Georgia counties, plus family and household members of current members; past or present military served as its original base.",
-    "easy_path": "Broad two-state county coverage across north/central Florida and south Georgia.",
+    "summary": "Anyone who lives or works in 49 Florida counties or 29 Georgia counties (including metro Atlanta); members of the U.S. Armed Forces, civilian employees, veterans and dependents; current Brightway Insurance employees and clients; people who donate at least $5 to the VyStar Foundation; plus people related to an eligible person or member.",
+    "easy_path": "Broad two-state county coverage across Florida and Georgia, including metro Atlanta; military, Brightway Insurance and VyStar Foundation paths too.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
@@ -603,22 +603,22 @@
    },
    "rates_note": "Watch certificate specials; everyday deposit rates are mid-pack; verify at vystarcu.org.",
    "pros": [
-    "Covers a huge swath of north Florida and south Georgia",
+    "Covers 49 Florida and 29 Georgia counties, including metro Atlanta",
     "Free checking with no minimums",
     "Significant business and commercial lending capability",
     "Military-rooted culture with veteran-friendly service"
    ],
    "cons": [
     "A 2022 online-banking conversion outage damaged trust and is worth knowing about",
-    "No eligibility path outside its FL/GA counties",
+    "Most eligibility paths are tied to its Florida and Georgia counties",
     "Rates are fair rather than market-leading"
    ],
    "editorial": [
-    "VyStar grew from Jacksonville's military base credit union into a million-member institution spanning 76 counties across two states. It pairs free everyday banking with one of the more serious business-lending operations among US credit unions — a genuine option for Southeast small businesses that feel unloved by regional banks.",
+    "VyStar grew from Jacksonville's military base credit union into a million-member institution spanning 78 counties across two states. It pairs free everyday banking with one of the more serious business-lending operations among US credit unions — a genuine option for Southeast small businesses that feel unloved by regional banks.",
     "Honesty requires mentioning the 2022 digital banking conversion, which locked members out of online access for days and drew regulatory attention. The systems have long since stabilized, but it remains a cautionary data point about fast-growing credit unions outrunning their infrastructure. Members today get a solid, fair-priced regional institution with deep community roots in north Florida."
    ],
    "website": "https://www.vystarcu.org",
-   "best_for": "North Florida and south Georgia households and small businesses",
+   "best_for": "Florida and Georgia households and small businesses",
    "categories": [
     "mortgages",
     "small-business"
@@ -1231,23 +1231,23 @@
    "charter": "state",
    "ncua_charter": 62728,
    "fom": {
-    "summary": "Employees of Alabama Power and affiliated Southern Company entities, select partner groups, and family of members.",
+    "summary": "Employees and retirees of Alabama Power, Georgia Power, Mississippi Power, Southern Company Services, Southern Nuclear and other Southern Company affiliates, employees of designated partner groups, and family of members.",
     "easy_path": null,
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "Famous for consistently high savings dividends and rock-bottom loan rates; minimal fee schedule.",
-   "blurb": "Southern Energy Credit Union (APCO Employees Credit Union until its 2025 rebrand) is a small-membership, big-asset cooperative serving Alabama Power's workforce, and it routinely posts some of the highest regular-savings dividends of any US credit union. Eligibility is genuinely tight, but qualifying employees get one of the best pure-savings deals in the Southeast.",
+   "blurb": "Southern Energy Credit Union (APCO Employees Credit Union until its 2025 rebrand) serves about 90,000 members through 28 branches in Alabama, Georgia and Mississippi, built around Southern Company's workforce, and it routinely posts some of the highest regular-savings dividends of any US credit union. Eligibility is genuinely tight, but qualifying employees get one of the best pure-savings deals in the Southeast.",
    "pros": [
     "Regular savings dividends regularly among the nation's highest",
     "Extremely low operating costs passed to members"
    ],
    "cons": [
     "Strict utility-employee eligibility",
-    "Limited branch and digital footprint"
+    "Branches only in Alabama, Georgia and Mississippi"
    ],
    "website": "https://www.southernenergycu.org",
-   "best_for": "Alabama Power families",
+   "best_for": "Southern Company employee families",
    "categories": []
   },
   {
@@ -1356,8 +1356,8 @@
     "anyone_can_join": false,
     "join_cost": "$1 minimum deposit"
    },
-   "products_brief": "SoCal community CU and official UCLA partner; free checking and solid HELOC menu.",
-   "blurb": "Wescom is greater LA's community credit union and UCLA's official banking partner, with branches across the Southland. It's a fee-light alternative to the big California banks with a particular strength in home equity lending.",
+   "products_brief": "SoCal community CU and official banking partner of UCLA Athletics; free checking and solid HELOC menu.",
+   "blurb": "Wescom is greater LA's community credit union and the official banking partner of UCLA Athletics, with branches across the Southland. It's a fee-light alternative to the big California banks with a particular strength in home equity lending.",
    "pros": [
     "Broad LA-area eligibility",
     "UCLA partnership perks for Bruins"
@@ -1570,10 +1570,10 @@
     "anyone_can_join": false,
     "join_cost": "$1 membership share ($50 minimum to open Regular Savings)"
    },
-   "products_brief": "Fast-growing central Florida CU: free checking with rate tiers, big branch buildout, full lending.",
-   "blurb": "MIDFLORIDA has expanded aggressively along the I-4 corridor and down the Gulf coast, pairing free interest checking with one of Florida's larger CU branch networks. A pragmatic full-service pick between Tampa and Orlando.",
+   "products_brief": "Fast-growing central Florida CU: free checking, plus interest checking with waivable monthly fees, big branch buildout, full lending.",
+   "blurb": "MIDFLORIDA has expanded aggressively along the I-4 corridor and down the Gulf coast, pairing free checking with one of Florida's larger CU branch networks. A pragmatic full-service pick between Tampa and Orlando.",
    "pros": [
-    "Free checking that pays interest",
+    "Free checking (interest-paying accounts carry waivable fees)",
     "Expanding branch footprint"
    ],
    "cons": [
@@ -1718,7 +1718,7 @@
     "summary": "Employees of Eli Lilly and 200+ partner organizations — or anyone in the US via free membership in TruDirection, a financial-wellness association Elements sponsors.",
     "easy_path": "Anyone can join: select the TruDirection association during the online application at no cost.",
     "anyone_can_join": true,
-    "join_cost": "$5 share deposit; association membership free"
+    "join_cost": "$5 minimum to open Member Savings, which Elements deposits for you"
    },
    "products_brief": "Lilly-born CU with nationwide open membership, high-yield checking, and HSA expertise.",
    "blurb": "Elements began as Eli Lilly's credit union and quietly became one of the easiest CUs in America to join — its sponsored TruDirection association is free and open nationwide. Health savings accounts and high-rate checking are its specialties.",
@@ -1817,7 +1817,7 @@
     "Strong KC-metro branch coverage"
    ],
    "cons": [
-    "Branches concentrated in the KC metro",
+    "Branches concentrated in the KC metro; others in AR, CA, NV, TN and TX since its 2025 UNIFY merger",
     "Headline rates are average between payouts"
    ],
    "website": "https://www.communityamerica.com",
@@ -1871,7 +1871,7 @@
     "join_cost": "$15 to open, including a $10 membership fee and a $5 minimum balance"
    },
    "products_brief": "Louisiana's broadest CU with credit-building products and in-house financial counselors.",
-   "blurb": "Pelican State covers most Louisiana parishes and distinguishes itself with certified financial counselors on staff and genuine credit-rebuilder products — a consumer-advocate institution in a state that needs them.",
+   "blurb": "Pelican (formerly Pelican State) distinguishes itself with certified financial counselors on staff and genuine credit-rebuilder products — a consumer-advocate institution in a state that needs them.",
    "pros": [
     "On-staff financial counselors free to members",
     "Strong credit-builder lineup"
@@ -1895,8 +1895,8 @@
    "charter": "federal",
    "ncua_charter": 4281,
    "fom": {
-    "summary": "Anyone who lives, works, worships, or attends school in Maine's qualifying counties, plus family of members.",
-    "easy_path": "Southern and midcoast Maine residency qualifies you.",
+    "summary": "Anyone who lives, works, worships or attends school in Androscoggin, Cumberland, Sagadahoc or York County, Maine; relatives of members; and businesses and organizations in those counties.",
+    "easy_path": "Living or working in Androscoggin, Cumberland, Sagadahoc or York County qualifies you.",
     "anyone_can_join": false,
     "join_cost": "$25 membership share"
    },
@@ -1997,7 +1997,7 @@
     "Free checking in a high-fee market"
    ],
    "cons": [
-    "Eastern Massachusetts only",
+    "Eligibility limited to 11 Massachusetts and 5 southern New Hampshire counties",
     "Branch network is modest for its size"
    ],
    "website": "https://www.metrocu.org",
@@ -2062,7 +2062,7 @@
    ],
    "cons": [
     "Everyday rates are ordinary — the dividend is the deal",
-    "Detroit-area branch concentration"
+    "Branches only in Michigan and parts of Florida"
    ],
    "website": "https://www.dfcufinancial.com",
    "best_for": "Michigan dividend hunters",
@@ -2441,7 +2441,7 @@
    "charter": "federal",
    "ncua_charter": 5588,
    "fom": {
-    "summary": "UN system employees, retirees, NGOs affiliated with the UN, and their families — a genuinely international field of membership.",
+    "summary": "Employees and retirees of the United Nations and its affiliated agencies (including the World Bank and IMF), eligible consultants and UN volunteers, employees of listed UN-affiliated organizations (such as the UN Foundation and US Fund for UNICEF), UNA-USA employees and members, and family and household members of members.",
     "easy_path": null,
     "anyone_can_join": false,
     "join_cost": "$25 share deposit"
@@ -2507,7 +2507,7 @@
     "join_cost": "$0.01 minimum to open savings"
    },
    "products_brief": "The Hudson Valley's leading CU with free checking, strong CDs, and broad county coverage.",
-   "blurb": "HVCU is the Hudson Valley's financial anchor between the NYC metro and the Capital District, with certificate pricing that regularly beats downstate banks and free checking across its seven-county footprint.",
+   "blurb": "HVCU is the Hudson Valley's financial anchor between the NYC metro and the Capital District, with certificate pricing that regularly beats downstate banks and free checking across its mid-Hudson and Capital District footprint.",
    "pros": [
     "Competitive CD rates for New York",
     "Broad mid-Hudson eligibility"
@@ -2681,7 +2681,7 @@
    "charter": "federal",
    "ncua_charter": 24524,
    "fom": {
-    "summary": "Tinker AFB, Vance AFB, National Guard and reserve personnel, employees of thousands of partner groups, anyone who lives or works in qualifying central Oklahoma areas, and family of members. Oklahoma residents can also join through a $10 Oklahoma Jump$tart Coalition membership, and Texas residents through a $15 Cornerstone Foundation membership.",
+    "summary": "Tinker AFB, Vance AFB, National Guard and reserve personnel, employees of thousands of partner groups, anyone who lives or works in qualifying central Oklahoma areas, and family of members. Oklahoma residents can also join through a $10 Oklahoma Jump$tart Coalition membership, and residents of Texas and other areas through a one-time $15 Cornerstone Foundation membership.",
     "easy_path": "Central Oklahoma residency or employer lists cover most OKC-area residents.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
@@ -2737,7 +2737,7 @@
    "hq_city": "Portland",
    "hq_state": "OR",
    "members_approx": "670,000+",
-   "assets_b_approx": 9.0,
+   "assets_b_approx": 9.5,
    "charter": "state",
    "ncua_charter": 62745,
    "fom": {
@@ -2754,7 +2754,7 @@
     "Strong local reputation"
    ],
    "cons": [
-    "Membership limited to OR and two WA counties",
+    "Membership limited to Oregon and four southwest Washington counties",
     "Savings rates middle of the pack"
    ],
    "website": "onpointcu.com",
@@ -2782,7 +2782,7 @@
    "pros": [
     "Very competitive auto loan rates",
     "Free checking",
-    "Statewide eligibility"
+    "Eligibility in 31 Oregon counties and all of Washington"
    ],
    "cons": [
     "Branches concentrated in western Oregon",
@@ -2883,7 +2883,7 @@
     "Full product lineup"
    ],
    "cons": [
-    "Philly-region eligibility only",
+    "Eligibility depends on your address, employer or association",
     "Promo rates can require new money"
    ],
    "website": "citadelbanking.com",
@@ -2977,7 +2977,7 @@
    "blurb": "Founders is a Carolinas mainstay known for very low loan rates and a no-frills, member-first culture.",
    "pros": [
     "Consistently low loan rates",
-    "30+ branches in the Carolinas",
+    "49 locations across South Carolina and North Carolina",
     "Low fees"
    ],
    "cons": [
@@ -3198,15 +3198,15 @@
    "charter": "federal",
    "ncua_charter": 24693,
    "fom": {
-    "summary": "Live, work, worship, volunteer or attend school in Weber or Salt Lake County or select areas of Cache, Davis, Utah and Washington counties (UT), select areas of 13 Idaho counties and Malheur County, OR; plus school, employer/association affiliations and family of members.",
+    "summary": "Live, work, worship, volunteer or attend school in Weber or Salt Lake County or select areas of Cache, Davis, Utah and Washington counties (UT), select areas of 13 Idaho counties and Malheur County, OR; members of the Utah or Idaho PTA or the Financial Fitness Association; plus school and employer affiliations and family of members.",
     "easy_path": "Community eligibility in Weber/Salt Lake counties and parts of northern Utah, Idaho and eastern Oregon.",
     "anyone_can_join": false,
     "join_cost": "$5 share deposit"
    },
    "products_brief": "Checking, savings, auto and RV loans, mortgages, plus in-house insurance services.",
-   "blurb": "Goldenwest, founded by railroad workers in 1936, now serves most of Utah with full banking plus an unusual in-house insurance agency.",
+   "blurb": "Goldenwest serves Weber and Salt Lake counties plus select areas of northern and southern Utah, southern Idaho and eastern Oregon, with full banking and an unusual in-house insurance agency. Ascent Credit Union merged into Goldenwest on June 1, 2026.",
    "pros": [
-    "Near-statewide Utah eligibility",
+    "Wide northern Utah eligibility, plus parts of Idaho and Oregon",
     "Bundled insurance services",
     "Competitive auto/RV loans"
    ],
@@ -3388,7 +3388,7 @@
    "hq_city": "Charleston",
    "hq_state": "WV",
    "members_approx": "15,000+",
-   "assets_b_approx": 0.2,
+   "assets_b_approx": 0.24,
    "charter": "federal",
    "ncua_charter": 3576,
    "fom": {
@@ -3398,7 +3398,7 @@
     "join_cost": "$5 share deposit"
    },
    "products_brief": "Checking, savings, auto loans, personal loans, and mortgages for the Charleston, WV metro.",
-   "blurb": "Pioneer Appalachia (formerly Pioneer WV) is the Charleston area's homegrown credit union, serving state-capital-region households since 1936.",
+   "blurb": "Pioneer Appalachia (formerly Pioneer WV) is the Charleston area's homegrown credit union, serving state-capital-region households since 1940.",
    "pros": [
     "Local Charleston-metro focus",
     "Personal service",

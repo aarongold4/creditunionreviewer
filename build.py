@@ -828,6 +828,26 @@ def main():
                    '<th>Best special</th><th>Minimum</th><th>Main condition</th></tr></thead><tbody>'
                    + "".join(_promo_rows) + "</tbody></table></div>")
 
+    # ---------- Data-driven table for the auto-loan-rates guide ----------
+    _au = sorted((c for c in RATED if c.get("status") != "closed"
+                  and c["rates"].get("auto_new_apr") is not None
+                  and "auto_new_apr" not in (c["rates"].get("unverified_fields") or [])),
+                 key=lambda c: c["rates"]["auto_new_apr"])
+    def _pmt(apr, n=60, amt=30000):
+        r = apr / 100 / 12
+        return amt * r / (1 - (1 + r) ** -n)
+    _au_rows = "".join(
+        f'<tr><td><a href="../reviews/{_c["slug"]}/index.html">{_c["name"]}</a></td>'
+        f'<td>{_c["rates"]["auto_new_apr"]:.2f}%</td>'
+        f'<td>${_pmt(_c["rates"]["auto_new_apr"]):,.0f}</td>'
+        f'<td>{"Yes" if _c["fom"].get("anyone_can_join") else "No"}</td></tr>' for _c in _au)
+    AUTO_TABLE = ('<div class="table-wrap"><table><thead><tr><th>Credit union</th><th>New-auto APR (as low as)</th>'
+                  '<th>Monthly payment on $30,000 over 60 months at that APR</th><th>Anyone can join?</th></tr></thead><tbody>'
+                  + _au_rows + "</tbody></table></div>")
+    _au_lo, _au_hi = (_au[0], _au[-1]) if _au else (None, None)
+    _au_gap = (_pmt(_au_hi["rates"]["auto_new_apr"]) - _pmt(_au_lo["rates"]["auto_new_apr"])) * 60 if _au else 0
+    _au_count = len(_au)
+
     simple_pages = {
         "cost-to-join-credit-union": ("What It Costs to Join a Credit Union: Share Deposits, Fees and Donations", True, f"""<p class="lede">Joining a credit union usually costs a few dollars, not a few hundred. But the up-front amount is made of different pieces depending on the credit union: a share deposit you keep, a one-time membership fee you don't, or a small donation to a partner charity or association that makes you eligible in the first place.</p>
 <h2>The three pieces of a join cost</h2>
@@ -850,6 +870,24 @@ def main():
 <p>Yes, at a federally insured credit union. Share accounts are covered by the NCUA's National Credit Union Share Insurance Fund up to $250,000 per share owner, per insured credit union, per ownership category. Fees and donations are payments, not deposits, so they are not insured. See our <a href="../ncua-insurance/index.html">NCUA insurance guide</a>.</p>
 <h2>The bottom line</h2>
 <p>Wherever the table above gives the full amount, the up-front cost is under $50, and much of it is a deposit you keep. A few credit unions don't state every piece (some leave out the share deposit or the membership cost), so check their join pages before you apply. Read the join page for which piece is a fee, which is a donation, and which is your own money. For the full list of open-membership options, see <a href="../anyone-can-join/index.html">credit unions anyone can join</a>.</p>"""),
+        "credit-union-auto-loan-rates": ("Credit Union New-Car Loan Rates Right Now: What the Big Names Charge", True, f"""<p class="lede">Credit unions are known for cheap car loans, but the starting rates vary more than most shoppers expect. Here is the lowest new-car APR each of the big credit unions we track advertises on its own website, and what the gap means in dollars.</p>
+<h2>New-car loan rates at {_au_count} large credit unions</h2>
+<p>We read each rate on the credit union's own rate page (rates as of {RATES_AS_OF}). Each figure is the lowest "as low as" APR the credit union lists for a new vehicle. The payment column is our arithmetic for a $30,000 loan over 60 months at that APR, so you can compare like for like.</p>
+{AUTO_TABLE}
+<p class="note">"As low as" rates go to borrowers with top credit, and often apply only to certain terms, loan amounts or model years. Some credit unions also require automatic payments for the lowest rate. Your own rate can be higher. Credit unions we could not re-confirm this cycle are left out of the table.</p>
+<h2>What the spread is worth</h2>
+<p>At these advertised floors, the same $30,000, 60-month loan costs about ${_au_gap:,.0f} more in total payments at {_au_hi["name"] if _au_hi else ""} ({_au_hi["rates"]["auto_new_apr"] if _au_hi else 0:.2f}%) than at {_au_lo["name"] if _au_lo else ""} ({_au_lo["rates"]["auto_new_apr"] if _au_lo else 0:.2f}%). That is the reason to get two or three quotes before you sign at the dealership.</p>
+<h2>How to get a credit union's best auto rate</h2>
+<ul>
+<li><strong>Get pre-approved before you shop.</strong> A pre-approval tells you your real rate and gives you a number to beat if the dealer offers financing.</li>
+<li><strong>Check the term.</strong> The lowest rate is often for a shorter term. A longer loan lowers the payment but usually carries a higher rate and more total interest.</li>
+<li><strong>Ask about discounts.</strong> Some credit unions cut the rate for automatic payments from a checking account there, or for an existing relationship.</li>
+<li><strong>Read the fine print on "as low as".</strong> The advertised floor needs strong credit. Ask what rate you actually qualify for.</li>
+</ul>
+<h2>Can you join?</h2>
+<p>Several of these credit unions have a path anyone in the US can use, often through a small association fee or donation. See <a href="../anyone-can-join/index.html">credit unions anyone can join</a>, our guide to <a href="../cost-to-join-credit-union/index.html">what it costs to join</a>, and our <a href="../auto-loan-calculator/index.html">auto loan calculator</a>.</p>
+<h2>The bottom line</h2>
+<p>Credit union car loans are often cheaper than dealer financing, but not all credit unions are equally cheap. Compare the starting rates above, get pre-approved where you can join, and confirm the current rate on the credit union's own site before you apply.</p>"""),
         "credit-union-rewards-checking": ("Credit Union Rewards Checking: Who Pays the Most, and What You Have to Do", True, f"""<p class="lede">Most big credit unions pay next to nothing on checking. A handful run rewards checking accounts that pay several percent, but only on a capped balance and only in months when you meet the requirements. Here is who pays the most among the credit unions we track, and what each one asks of you.</p>
 <h2>The rewards checking leaders</h2>
 <p>We read the checking rates on each fully reviewed credit union's own website (rates as of {RATES_AS_OF}). These {_rc_count} pay 1.00% APY or more on checking when you qualify:</p>
@@ -1064,6 +1102,7 @@ def main():
             "cookies": "Cookie Policy for CreditUnionReviewer.com: the essential, analytics, and advertising cookies we use and how to control them.",
             "disclaimer": "Disclaimer for CreditUnionReviewer.com: not financial advice, rate accuracy, advertiser disclosure, and NCUA insurance notes.",
             "cost-to-join-credit-union": "What it actually costs to join a credit union: share deposits, one-time membership fees, and the donations or association dues behind anyone-can-join paths, with a table for every open-membership credit union we cover.",
+            "credit-union-auto-loan-rates": "The lowest new-car loan APR each big credit union advertises on its own site, what a $30,000 loan costs at each rate, and how to get the best rate.",
             "credit-union-rewards-checking": "Which credit unions pay the most on rewards checking, the monthly requirements and balance caps behind each rate, and how to tell whether it is worth it for you.",
             "standard-vs-promo-certificates": "Why the standard certificate at many credit unions pays a fraction of the advertised special, which credit unions we found doing it, and the conditions to check first.",
             "credit-union-mergers": "First Tech + DCU, Ent + Wings, Greater Nevada + America First, Bethpage to FourLeaf and more: recent credit union mergers and renames, and what they mean for your accounts and NCUA coverage.",

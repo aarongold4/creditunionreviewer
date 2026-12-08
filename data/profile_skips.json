@@ -1,0 +1,109 @@
+{
+ "skips": [
+  {
+   "charter": 17642,
+   "name": "ALL IN Federal Credit Union",
+   "state": "AL",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 68700,
+   "name": "Potlatch No. 1 Financial Credit Union",
+   "state": "ID",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 1682,
+   "name": "Liberty Federal Credit Union",
+   "state": "IN",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 60062,
+   "name": "Credit Union of America",
+   "state": "KS",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 9589,
+   "name": "Barksdale Federal Credit Union",
+   "state": "LA",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 14565,
+   "name": "Maine Savings Federal Credit Union",
+   "state": "ME",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 68536,
+   "name": "Genisys Credit Union",
+   "state": "MI",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 60103,
+   "name": "First Community Credit Union",
+   "state": "ND",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 24917,
+   "name": "Cobalt Federal Credit Union",
+   "state": "NE",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 68613,
+   "name": "One Nevada Credit Union",
+   "state": "NV",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 8116,
+   "name": "Teachers Federal Credit Union",
+   "state": "NY",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 67278,
+   "name": "Coastal1 Credit Union",
+   "state": "RI",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 24962,
+   "name": "Virginia Federal Credit Union",
+   "state": "VA",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 24405,
+   "name": "Vermont Federal Credit Union",
+   "state": "VT",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  },
+  {
+   "charter": 66642,
+   "name": "Community First Credit Union",
+   "state": "WI",
+   "reason": "eligibility page not readable or incomplete on first pass",
+   "date": "2026-12-08"
+  }
+ ]
+}

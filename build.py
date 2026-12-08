@@ -463,6 +463,33 @@ for c in CUS:
     c["members_num"] = _members_num(c["members_approx"])
     c["members_fmt"] = _members_fmt(c["members_num"])
 
+# NCUA call-report list of further credit unions per state (see ncua_states.py).
+_SC_PATH = ROOT / "data" / "state_cus.json"
+STATE_CUS = json.loads(_SC_PATH.read_text()) if _SC_PATH.exists() else {"states": {}, "totals": {}}
+
+
+def _money_fmt(n):
+    """Total assets in dollars -> '$1.2 billion' / '$845 million'."""
+    if n >= 1_000_000_000:
+        return f"${n / 1_000_000_000:.1f} billion"
+    return f"${n / 1_000_000:,.0f} million"
+
+
+def _quarter_label(q):
+    try:
+        y, m = q.split("-")
+        return f"{ {'03': 'March 31', '06': 'June 30', '09': 'September 30', '12': 'December 31'}[m]}, {y}"
+    except (ValueError, KeyError):
+        return q
+
+
+for _lst in STATE_CUS["states"].values():
+    for _c in _lst:
+        _c["members_fmt"] = f"{_c['members']:,}"
+        _c["assets_fmt"] = _money_fmt(_c["assets"])
+        _c["site_label"] = (_c.get("website") or "").replace("https://", "").replace("www.", "")
+STATE_CUS_ASOF = _quarter_label(STATE_CUS.get("quarter", ""))
+
 # Directory order: A–Z by name.
 DIRECTORY = sorted(CUS, key=lambda c: c["name"].lower())
 
@@ -750,7 +777,8 @@ def main():
     for cus in by_state.values():
         cus.sort(key=lambda c: (c["tier"] != "full", -c.get("assets_b_approx", 0)))
 
-    states_ctx = [{"abbr": ab, "name": STATE_NAMES[ab], "count": len(by_state.get(ab, []))}
+    states_ctx = [{"abbr": ab, "name": STATE_NAMES[ab], "count": len(by_state.get(ab, [])),
+                   "total": STATE_CUS["totals"].get(ab, 0)}
                   for ab in sorted(STATE_NAMES, key=lambda a: STATE_NAMES[a])]
     render(
         "state_index.html", "state/index.html",
@@ -766,11 +794,16 @@ def main():
 
     for ab, name in STATE_NAMES.items():
         local = by_state.get(ab, [])
+        more = STATE_CUS["states"].get(ab, [])
         path = f"state/{ab.lower()}/index.html"
         url = f"{BASE_URL}/state/{ab.lower()}/"
         desc = (f"The best credit unions in {name} for 2026: "
-                + (f"{local[0]['name']} leads our local picks, " if local else "")
-                + "plus open-membership credit unions any resident can join.")[:158]
+                + (f"{local[0]['name']} leads our picks. " if local else "")
+                + (f"Plus {len(more)} more of the largest local credit unions" if more else "Plus credit unions")
+                + " and open-membership options.")
+        if len(desc) > 158:
+            desc = (f"Best credit unions in {name} (2026): our reviewed picks, "
+                    f"{len(more)} more of the largest local credit unions, and open-membership options.")[:158]
         render(
             "state.html", path,
             title=f"Best Credit Unions in {name} (2026) | Credit Union Reviewer",
@@ -783,6 +816,7 @@ def main():
                          {"name": "By State", "href": "state/index.html"},
                          {"name": name, "href": f"state/{ab.lower()}/index.html"}],
             state_name=name, local_cus=local, acj_top=acj_top,
+            more_cus=more, ncua_total=STATE_CUS["totals"].get(ab, 0), ncua_asof=STATE_CUS_ASOF,
         )
 
     # ---------- Simple pages ----------

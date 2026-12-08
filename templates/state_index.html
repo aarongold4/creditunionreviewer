@@ -11,7 +11,7 @@
   </header>
   <div class="state-grid">
     {% for s in states %}
-    <a class="state-card" href="{{ s.abbr|lower }}/index.html">{{ s.name }}<span class="state-count">{{ s.count }} reviewed</span></a>
+    <a class="state-card" href="{{ s.abbr|lower }}/index.html">{{ s.name }}<span class="state-count">{{ s.count }} reviewed{% if s.total %} · {{ s.total }} in state{% endif %}</span></a>
     {% endfor %}
   </div>
 </article>

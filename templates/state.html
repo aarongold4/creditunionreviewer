@@ -23,6 +23,29 @@
   {% endfor %}
   {% endif %}
 
+  {% if more_cus %}
+  <h2>More credit unions headquartered in {{ state_name }}</h2>
+  <p>{% if ncua_total %}NCUA records {{ ncua_total }} federally insured credit union{{ 's' if ncua_total != 1 }} headquartered in {{ state_name }}. {% endif %}Below are the {{ more_cus|length }} largest by total assets that aren't reviewed above. Each is federally insured by the NCUA. We haven't written full reviews of these yet, so check each credit union's own site for who can join, current rates and fees.</p>
+  <div class="table-scroll">
+  <table class="data-table">
+    <thead><tr><th>#</th><th>Credit union</th><th>Members</th><th>Total assets</th><th>Charter</th><th>Links</th></tr></thead>
+    <tbody>
+      {% for c in more_cus %}
+      <tr>
+        <td>{{ loop.index }}</td>
+        <td><strong>{{ c.name }}</strong><br><span class="muted">{{ c.city }}{% if c.founded %} · since {{ c.founded }}{% endif %}</span></td>
+        <td>{{ c.members_fmt }}</td>
+        <td>{{ c.assets_fmt }}</td>
+        <td>{{ c.charter_type|capitalize }}</td>
+        <td>{% if c.website %}<a href="{{ c.website }}" rel="nofollow noopener" target="_blank">{{ c.site_label }}</a><br>{% endif %}<a href="https://mapping.ncua.gov/CreditUnionDetails/{{ c.charter }}" rel="nofollow noopener" target="_blank">NCUA profile</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="source-note">Source: NCUA 5300 Call Report data for the quarter ending {{ ncua_asof }}. Names are as registered with the NCUA, so a credit union that has since rebranded may market itself under a newer name (its website shows the current brand). Members and assets are what each credit union reported to the NCUA. A merger after that date may not show here yet.</p>
+  {% endif %}
+
   <h2>Open to everyone in {{ state_name }}</h2>
   <p>These credit unions accept members from any state — including yours — usually through a small one-time charity donation:</p>
   <div class="table-scroll">

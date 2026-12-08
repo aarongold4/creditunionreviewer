@@ -353,3 +353,7 @@ li { margin-bottom: 0.35rem; }
 /* Review "Visit official site" button */
 .review-visit { margin: 0 0 1.4rem; }
 .review-visit .btn { display: inline-block; }
+
+/* State pages: NCUA list of more local credit unions */
+.data-table .muted { color: var(--ink-soft); font-size: 0.86rem; }
+.source-note { color: var(--ink-soft); font-size: 0.86rem; margin-top: 0.6rem; }

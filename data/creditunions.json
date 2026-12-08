@@ -2,7 +2,7 @@
  "meta": {
   "last_verified": "2026-12-07",
   "schema_version": "1.1",
-  "count": 100,
+  "count": 135,
   "sources": "Credit union websites (membership and rate pages) and NCUA Credit Union Locator records (charter, HQ, status, members, assets); ncua_charter holds each NCUA charter number.",
   "author": "Nathan Blake"
  },
@@ -3512,6 +3512,1242 @@
     "savings",
     "nationwide"
    ]
+  },
+  {
+   "slug": "credit-union-1-alaska",
+   "name": "Credit Union 1",
+   "tier": "regional",
+   "hq_city": "Anchorage",
+   "hq_state": "AK",
+   "founded": 1982,
+   "members_approx": 112794,
+   "assets_b_approx": 1.7,
+   "charter": "state",
+   "ncua_charter": 66157,
+   "fom": {
+    "summary": "Anyone who lives or works in Alaska.",
+    "easy_path": "Living or working anywhere in Alaska is enough.",
+    "anyone_can_join": false,
+    "join_cost": "$5 deposit to a savings account (membership share)"
+   },
+   "products_brief": "Alaska-only, state-chartered credit union with branches from Ketchikan to Nome.",
+   "blurb": "Credit Union 1 is a state-chartered credit union based in Anchorage, AK, organized in 1982. It reported 112,794 members and $1.7 billion in assets to the NCUA (June 30, 2026). It is Alaska's state-chartered credit union and serves only people who live or work in Alaska.",
+   "pros": [
+    "Open to anyone who lives or works in Alaska",
+    "$5 membership share",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside Alaska"
+   ],
+   "website": "https://www.cu1.org",
+   "best_for": "Alaskans who want a statewide local credit union",
+   "categories": [],
+   "sources": [
+    "https://answers.cu1.org/knowledge/what-do-i-need-in-order-to-become-a-credit-union-1-member",
+    "https://answers.cu1.org/knowledge/are-you-an-alaskan-credit-union"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "telcoe",
+   "name": "Telcoe Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Little Rock",
+   "hq_state": "AR",
+   "founded": 1950,
+   "members_approx": 23699,
+   "assets_b_approx": 0.5,
+   "charter": "federal",
+   "ncua_charter": 24202,
+   "fom": {
+    "summary": "Anyone who lives, works, worships or attends school in Arkansas; employees of its Select Employee Groups; immediate family or household members of a member; or members of a partner nonprofit (Pulaski County Humane Society, Arkansas Learning Alliance or Child Protection Center).",
+    "easy_path": "Any Arkansas resident qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "No joining fee; optional partner-nonprofit donation of $5–$25 if you join that way"
+   },
+   "products_brief": "Little Rock-area credit union with free checking options and surcharge-free ATMs through the CO-OP and CULIANCE networks.",
+   "blurb": "Telcoe Federal Credit Union is a federal-chartered credit union based in Little Rock, AR, organized in 1950. It reported 23,699 members and $503 million in assets to the NCUA (June 30, 2026). Membership is open statewide in Arkansas, and Telcoe says there is no fee to join.",
+   "pros": [
+    "Open to anyone in Arkansas",
+    "No joining fee",
+    "Free checking options",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Branches only in central Arkansas"
+   ],
+   "website": "https://www.telcoe.com",
+   "best_for": "Arkansans around Little Rock, Sherwood and Russellville",
+   "categories": [],
+   "sources": [
+    "https://www.telcoe.com/about-us/become-a-member.html",
+    "https://www.telcoe.com/services/my-credit-union-rewards.html"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "oneaz",
+   "name": "OneAZ Credit Union",
+   "tier": "regional",
+   "hq_city": "Phoenix",
+   "hq_state": "AZ",
+   "founded": 1972,
+   "members_approx": 245580,
+   "assets_b_approx": 4.48,
+   "charter": "state",
+   "ncua_charter": 61315,
+   "fom": {
+    "summary": "Anyone who lives, works, attends school, volunteers or worships in Arizona, plus family and friends of eligible people.",
+    "easy_path": "Any Arizona connection qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "$5 to open a Share Savings account"
+   },
+   "products_brief": "Arizona credit union with personal and business banking, lending and wealth services.",
+   "blurb": "OneAZ Credit Union is a state-chartered credit union based in Phoenix, AZ, organized in 1972. It reported 245,580 members and $4.5 billion in assets to the NCUA (June 30, 2026). Anyone who lives, works, studies, volunteers or worships in Arizona can join for $5.",
+   "pros": [
+    "Open to anyone with an Arizona connection",
+    "$5 to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside Arizona unless a family member or friend qualifies"
+   ],
+   "website": "https://www.oneazcu.com",
+   "best_for": "Arizonans who want a large statewide credit union",
+   "categories": [],
+   "sources": [
+    "https://www.oneazcu.com/about/membership/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "star-one",
+   "name": "Star One Credit Union",
+   "tier": "regional",
+   "hq_city": "Sunnyvale",
+   "hq_state": "CA",
+   "founded": 1956,
+   "members_approx": 134349,
+   "assets_b_approx": 9.7,
+   "charter": "state",
+   "ncua_charter": 68465,
+   "fom": {
+    "summary": "People who live, regularly work or attend school in Santa Clara, Alameda, Merced, Monterey, San Benito, San Joaquin, San Mateo, Santa Cruz or Stanislaus County, California; employees of its corporate partners (including Lockheed Martin); and immediate family of members.",
+    "easy_path": "Living or working in Santa Clara County or one of eight neighbouring counties qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "$50 minimum balance in the membership savings account; no membership fee"
+   },
+   "products_brief": "Silicon Valley credit union with no membership fees and no monthly maintenance fees.",
+   "blurb": "Star One Credit Union is a state-chartered credit union based in Sunnyvale, CA, organized in 1956. It reported 134,349 members and $9.7 billion in assets to the NCUA (June 30, 2026). Membership needs a $50 savings balance; Star One charges no membership fee.",
+   "pros": [
+    "No membership fee and no monthly maintenance fees",
+    "Nine California counties eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$50 minimum savings balance, higher than most",
+    "Not open outside its California counties"
+   ],
+   "website": "https://www.starone.org",
+   "best_for": "Silicon Valley and South Bay residents",
+   "categories": [],
+   "sources": [
+    "https://www.starone.org/membership-accounts/who-can-join",
+    "https://www.starone.org/membership-accounts"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "canvas",
+   "name": "Canvas Credit Union",
+   "tier": "regional",
+   "hq_city": "Lone Tree",
+   "hq_state": "CO",
+   "founded": 1938,
+   "members_approx": 335110,
+   "assets_b_approx": 5.29,
+   "charter": "state",
+   "ncua_charter": 64778,
+   "fom": {
+    "summary": "Anyone who lives or works in Colorado.",
+    "easy_path": "Living or working anywhere in Colorado qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "$5 to open an account"
+   },
+   "products_brief": "Colorado credit union with checking, savings, cards, vehicle loans and mortgages.",
+   "blurb": "Canvas Credit Union is a state-chartered credit union based in Lone Tree, CO, organized in 1938. It reported 335,110 members and $5.3 billion in assets to the NCUA (June 30, 2026). Anyone who lives or works in Colorado can join with $5.",
+   "pros": [
+    "Open to anyone who lives or works in Colorado",
+    "$5 to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside Colorado"
+   ],
+   "website": "https://www.canvas.org",
+   "best_for": "Coloradans who want a large statewide credit union",
+   "categories": [],
+   "sources": [
+    "https://www.canvas.org/membership"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "cse-connecticut",
+   "name": "Connecticut State Employees Credit Union",
+   "tier": "regional",
+   "hq_city": "Hartford",
+   "hq_state": "CT",
+   "founded": 1946,
+   "members_approx": 69851,
+   "assets_b_approx": 2.71,
+   "charter": "state",
+   "ncua_charter": 65728,
+   "fom": {
+    "summary": "Connecticut state employees and retirees, CT Probate Court employees, and immediate family or household members of members.",
+    "easy_path": "A relative who is a member (parent, sibling, cousin, aunt or uncle and more) qualifies you.",
+    "anyone_can_join": false,
+    "join_cost": "$25 opening deposit, kept as a $25 minimum balance"
+   },
+   "products_brief": "Connecticut's credit union for state employees and their families.",
+   "blurb": "Connecticut State Employees Credit Union is a state-chartered credit union based in Hartford, CT, organized in 1946. It reported 69,851 members and $2.7 billion in assets to the NCUA (June 30, 2026). Membership is for Connecticut state employees and retirees and their families, with a $25 minimum balance.",
+   "pros": [
+    "Broad family eligibility, including cousins, aunts and uncles",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Limited to state employees and their families",
+    "$25 minimum balance to keep membership"
+   ],
+   "website": "https://www.csecreditunion.com",
+   "best_for": "Connecticut state employees, retirees and their families",
+   "categories": [],
+   "sources": [
+    "https://www.csecreditunion.com/About-Us/Membership-Eligibility",
+    "https://www.csecreditunion.com/About-Us/Join-Us"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "dover-federal",
+   "name": "Dover Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Dover",
+   "hq_state": "DE",
+   "founded": 1958,
+   "members_approx": 42742,
+   "assets_b_approx": 0.73,
+   "charter": "federal",
+   "ncua_charter": 12443,
+   "fom": {
+    "summary": "Military personnel, civilian employees, contractors and retirees at the military groups it serves (including those assigned to Dover Air Force Base), members of its listed partner organizations, and anyone who joins Friends of Bombay Hook.",
+    "easy_path": "If nothing else applies, you can join Friends of Bombay Hook.",
+    "anyone_can_join": false,
+    "join_cost": "$5 initial deposit (Friends of Bombay Hook membership cost not stated)"
+   },
+   "products_brief": "Dover, Delaware credit union serving military groups, partner organizations and Friends of Bombay Hook members.",
+   "blurb": "Dover Federal Credit Union is a federal-chartered credit union based in Dover, DE, organized in 1958. It reported 42,742 members and $732 million in assets to the NCUA (June 30, 2026). Its fallback path to membership is joining Friends of Bombay Hook.",
+   "pros": [
+    "Fallback path through Friends of Bombay Hook",
+    "$5 to open",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Dover-area branch network"
+   ],
+   "website": "https://www.doverfcu.com",
+   "best_for": "Delawareans and Dover AFB personnel",
+   "categories": [],
+   "sources": [
+    "https://www.doverfcu.com/join"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "space-coast",
+   "name": "Space Coast Credit Union",
+   "tier": "regional",
+   "hq_city": "Melbourne",
+   "hq_state": "FL",
+   "founded": 1951,
+   "members_approx": 705088,
+   "assets_b_approx": 9.15,
+   "charter": "state",
+   "ncua_charter": 67297,
+   "fom": {
+    "summary": "People who live or work in its 34 eligible Florida counties (including Brevard, Broward, Duval, Hillsborough, Miami-Dade, Orange, Palm Beach and Pinellas), and relatives of current members.",
+    "easy_path": "Living or working in most of Florida's large counties qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum opening deposit to a regular savings account"
+   },
+   "products_brief": "Florida credit union covering most of the state's large counties.",
+   "blurb": "Space Coast Credit Union is a state-chartered credit union based in Melbourne, FL, organized in 1951. It reported 705,088 members and $9.2 billion in assets to the NCUA (June 30, 2026). It serves people who live or work in 34 Florida counties, for a $5 opening deposit.",
+   "pros": [
+    "Very wide Florida county list",
+    "$5 to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside its Florida counties"
+   ],
+   "website": "https://www.sccu.com",
+   "best_for": "Floridians across the East Coast, Tampa Bay and Orlando",
+   "categories": [],
+   "sources": [
+    "https://www.sccu.com/who-we-are/become-a-member"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "associated-georgia",
+   "name": "Associated Credit Union",
+   "tier": "regional",
+   "hq_city": "Norcross",
+   "hq_state": "GA",
+   "founded": 1930,
+   "members_approx": 172237,
+   "assets_b_approx": 2.55,
+   "charter": "state",
+   "ncua_charter": 60484,
+   "fom": {
+    "summary": "Anyone who lives or works in Georgia, and employees of its Member Companies wherever they live.",
+    "easy_path": "Living or working in Georgia qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "$5 membership fee (waived for Member Company employees)"
+   },
+   "products_brief": "Metro Atlanta credit union with Interactive Teller Machines and CO-OP surcharge-free ATMs.",
+   "blurb": "Associated Credit Union is a state-chartered credit union based in Norcross, GA, organized in 1930. It reported 172,237 members and $2.5 billion in assets to the NCUA (June 30, 2026). Anyone who lives or works in Georgia can join.",
+   "pros": [
+    "Open to anyone in Georgia",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$5 membership fee for most people"
+   ],
+   "website": "https://www.acuonline.org",
+   "best_for": "Georgians around metro Atlanta",
+   "categories": [],
+   "sources": [
+    "https://www.acuonline.org/home/community/blog/gamechangers",
+    "https://www.acuonline.org/home/resources/business-development/mc-perks"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "hawaii-state-fcu",
+   "name": "Hawaii State Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Honolulu",
+   "hq_state": "HI",
+   "founded": 1936,
+   "members_approx": 139996,
+   "assets_b_approx": 2.86,
+   "charter": "federal",
+   "ncua_charter": 1718,
+   "fom": {
+    "summary": "Hawaii residents who work for or belong to one of its 500+ Select Business Partners, family of members, or who donate to Friends of the Library of Hawaii or The Friends of Iolani Palace. Hawaii residency is required for new accounts.",
+    "easy_path": "A donation to Friends of the Library of Hawaii or The Friends of Iolani Palace qualifies a Hawaii resident.",
+    "anyone_can_join": false,
+    "join_cost": "A minimum opening deposit may apply (amount not stated on its join page)"
+   },
+   "products_brief": "Hawaii credit union with 275+ surcharge-free ATMs through the Bank of Hawaii network.",
+   "blurb": "Hawaii State Federal Credit Union is a federal-chartered credit union based in Honolulu, HI, organized in 1936. It reported 139,996 members and $2.9 billion in assets to the NCUA (June 30, 2026). New accounts require Hawaii residency.",
+   "pros": [
+    "Donation path for any Hawaii resident",
+    "275+ surcharge-free ATMs in Hawaii",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Hawaii residency required for new accounts"
+   ],
+   "website": "https://www.hawaiistatefcu.com",
+   "best_for": "Hawaii residents",
+   "categories": [],
+   "sources": [
+    "https://hawaiistatefcu.com/join/",
+    "https://hawaiistatefcu.com/learn/about-us/why-hsfcu/member-benefits/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "veridian",
+   "name": "Veridian Credit Union",
+   "tier": "regional",
+   "hq_city": "Waterloo",
+   "hq_state": "IA",
+   "founded": 1934,
+   "members_approx": 379914,
+   "assets_b_approx": 9.15,
+   "charter": "state",
+   "ncua_charter": 64418,
+   "fom": {
+    "summary": "Anyone who lives or works in Iowa or in listed Minnesota and Nebraska counties, family members of eligible people, and anyone else in the US who makes a $5 donation to Habitat for Humanity of Iowa on the membership application.",
+    "easy_path": "A $5 donation to Habitat for Humanity of Iowa, made on the application, opens membership to anyone.",
+    "anyone_can_join": true,
+    "join_cost": "$5 donation to Habitat for Humanity of Iowa (if outside its area) + $5 initial savings deposit"
+   },
+   "products_brief": "Iowa-based credit union, open nationwide through a $5 charity donation.",
+   "blurb": "Veridian Credit Union is a state-chartered credit union based in Waterloo, IA, organized in 1934. It reported 379,914 members and $9.2 billion in assets to the NCUA (June 30, 2026). Anyone in the US can join by making a $5 donation to Habitat for Humanity of Iowa when applying.",
+   "pros": [
+    "Anyone in the US can join with a $5 donation",
+    "$5 savings deposit",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Outside its home area, joining requires the $5 donation"
+   ],
+   "website": "https://www.veridiancu.org",
+   "best_for": "Iowans, and anyone nationwide willing to make a $5 donation",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.veridiancu.org/join/",
+    "https://www.veridiancu.org/faq/8079/who-can-become-a-member-of-veridian"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "baxter-bcu",
+   "name": "Baxter Credit Union",
+   "tier": "regional",
+   "hq_city": "Vernon Hills",
+   "hq_state": "IL",
+   "founded": 1980,
+   "members_approx": 372377,
+   "assets_b_approx": 6.4,
+   "charter": "state",
+   "ncua_charter": 68187,
+   "fom": {
+    "summary": "Employees of its partner employer groups, members of its partner associations, people who live or work in its qualifying communities, and family of members.",
+    "easy_path": "Check BCU's eligibility page for partner employers and associations.",
+    "anyone_can_join": false,
+    "join_cost": "$1 membership share"
+   },
+   "products_brief": "Illinois credit union with checking, savings, loans and mortgages, joined through partner employers, associations or communities.",
+   "blurb": "Baxter Credit Union is a state-chartered credit union based in Vernon Hills, IL, organized in 1980. It reported 372,377 members and $6.4 billion in assets to the NCUA (June 30, 2026). You join through a partner employer, association, community or family member, with a $1 share.",
+   "pros": [
+    "$1 membership share",
+    "Many employer and association routes",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility depends on your employer, association or community"
+   ],
+   "website": "https://www.bcu.org",
+   "best_for": "Employees of BCU partner companies and associations",
+   "categories": [],
+   "sources": [
+    "https://www.bcu.org/join",
+    "https://www.bcu.org/join/member-eligibility"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "commonwealth-ky",
+   "name": "Commonwealth Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Frankfort",
+   "hq_state": "KY",
+   "founded": 1951,
+   "members_approx": 149646,
+   "assets_b_approx": 2.92,
+   "charter": "federal",
+   "ncua_charter": 24970,
+   "fom": {
+    "summary": "Immediate family of members; employees or members of listed employers and associations (including the State of Kentucky and the Kentucky Education Association); people in its listed counties; or anyone who takes a free affiliated membership in the American Consumer Council, the Community Impact Fund or the Financial Fitness Association.",
+    "easy_path": "Choose a free affiliated membership in one of its partner associations when you apply.",
+    "anyone_can_join": true,
+    "join_cost": "Partner-association membership at no cost to you"
+   },
+   "products_brief": "Frankfort, Kentucky credit union with four ways to qualify, one of them open to anyone.",
+   "blurb": "Commonwealth Federal Credit Union is a federal-chartered credit union based in Frankfort, KY, organized in 1951. It reported 149,646 members and $2.9 billion in assets to the NCUA (June 30, 2026). Its own site says anyone can become eligible through a free affiliated association membership.",
+   "pros": [
+    "Anyone can qualify through a free partner-association membership",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Outside its listed groups and counties, joining relies on the association path"
+   ],
+   "website": "https://www.ccuky.org",
+   "best_for": "Kentuckians, and anyone using its free association path",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.ccuky.org/become-a-member"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "arise-financial",
+   "name": "Arise Financial (Rockland Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Rockland",
+   "hq_state": "MA",
+   "founded": 1985,
+   "members_approx": 224919,
+   "assets_b_approx": 3.83,
+   "charter": "federal",
+   "ncua_charter": 24224,
+   "fom": {
+    "summary": "Family or household members of members, employees of its Explore Partner employers, members of partner associations, and any US resident through a free American Consumer Council membership.",
+    "easy_path": "Any US resident can join through the American Consumer Council at no cost.",
+    "anyone_can_join": true,
+    "join_cost": "$1 Member Ownership Share, which Arise funds for you when you open an account or apply for a loan"
+   },
+   "products_brief": "Massachusetts credit union (NCUA name Rockland Federal Credit Union) that now operates as Arise Financial.",
+   "blurb": "Arise Financial (Rockland Federal Credit Union) is a federal-chartered credit union based in Rockland, MA, organized in 1985. It reported 224,919 members and $3.8 billion in assets to the NCUA (June 30, 2026). It now operates as Arise Financial, and any US resident can join free through the American Consumer Council.",
+   "pros": [
+    "Free to join for any US resident",
+    "Arise funds the $1 ownership share",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Operates under a new brand name, so NCUA records still show Rockland Federal Credit Union"
+   ],
+   "website": "https://www.arisefi.org",
+   "best_for": "US residents wanting a free-to-join credit union",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.arisefi.org/membership"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "nasa-federal",
+   "name": "NASA Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Upper Marlboro",
+   "hq_state": "MD",
+   "founded": 1949,
+   "members_approx": 238953,
+   "assets_b_approx": 5.8,
+   "charter": "federal",
+   "ncua_charter": 6328,
+   "fom": {
+    "summary": "Employees and retirees of NASA Headquarters, any NASA center or facility, or the National Academy of Sciences; employees or members of about 900 partner companies and associations; relatives or household members of members; and anyone else through a complimentary one-year National Space Society membership.",
+    "easy_path": "Take the complimentary one-year National Space Society membership on the application.",
+    "anyone_can_join": true,
+    "join_cost": "Complimentary one-year National Space Society membership; savings deposit amount not confirmed"
+   },
+   "products_brief": "Maryland-based credit union open nationwide through the National Space Society.",
+   "blurb": "NASA Federal Credit Union is a federal-chartered credit union based in Upper Marlboro, MD, organized in 1949. It reported 238,953 members and $5.8 billion in assets to the NCUA (June 30, 2026). Anyone can join by accepting a complimentary National Space Society membership.",
+   "pros": [
+    "Anyone can join through a free National Space Society membership",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Outside NASA and partner groups, joining relies on the National Space Society path"
+   ],
+   "website": "https://www.nasafcu.com",
+   "best_for": "Anyone nationwide; NASA and science-community employees",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://nasafcu.com/personal/membership/join-nasafcu"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "trustone",
+   "name": "TruStone Financial Credit Union",
+   "tier": "regional",
+   "hq_city": "Plymouth",
+   "hq_state": "MN",
+   "founded": 1939,
+   "members_approx": 221366,
+   "assets_b_approx": 6.09,
+   "charter": "state",
+   "ncua_charter": 68722,
+   "fom": {
+    "summary": "People who live, work, worship, volunteer or attend school in its listed Minnesota counties (including Hennepin, Ramsey, Anoka, Dakota and Washington) or Wisconsin counties (including Kenosha, Milwaukee and Pierce), and employees or members of its listed partner groups.",
+    "easy_path": "Living or working in the Twin Cities metro qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated on its membership page"
+   },
+   "products_brief": "Twin Cities credit union serving listed Minnesota and Wisconsin counties.",
+   "blurb": "TruStone Financial Credit Union is a state-chartered credit union based in Plymouth, MN, organized in 1939. It reported 221,366 members and $6.1 billion in assets to the NCUA (June 30, 2026). It serves listed Minnesota and Wisconsin counties plus partner employers.",
+   "pros": [
+    "Wide Minnesota and Wisconsin county list",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside its counties and partner groups"
+   ],
+   "website": "https://www.trustonefinancial.org",
+   "best_for": "Twin Cities and southeastern Wisconsin residents",
+   "categories": [],
+   "sources": [
+    "https://trustonefinancial.org/about-us/membership"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "first-community-mo",
+   "name": "First Community Credit Union",
+   "tier": "regional",
+   "hq_city": "Chesterfield",
+   "hq_state": "MO",
+   "founded": 1934,
+   "members_approx": 344229,
+   "assets_b_approx": 5.04,
+   "charter": "state",
+   "ncua_charter": 67619,
+   "fom": {
+    "summary": "People who live or work in its St. Louis-area Missouri counties (including St. Charles, Jefferson, Warren and Franklin) and Illinois counties (including Madison and Monroe), employees and retirees of companies in its field of membership, and their immediate family and household members.",
+    "easy_path": "Living or working in the St. Louis area qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated on its membership page"
+   },
+   "products_brief": "St. Louis-area credit union serving Missouri and Metro East Illinois counties.",
+   "blurb": "First Community Credit Union is a state-chartered credit union based in Chesterfield, MO, organized in 1934. It reported 344,229 members and $5.0 billion in assets to the NCUA (June 30, 2026). It serves St. Louis-area Missouri and Illinois counties.",
+   "pros": [
+    "Broad family definition, including cousins and in-laws",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside the St. Louis region and partner employers"
+   ],
+   "website": "https://www.firstcommunity.com",
+   "best_for": "St. Louis-area residents",
+   "categories": [],
+   "sources": [
+    "https://www.firstcommunity.com/about-us/become-a-member.html"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "mutual-ms",
+   "name": "Mutual Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Vicksburg",
+   "hq_state": "MS",
+   "founded": 1931,
+   "members_approx": 42917,
+   "assets_b_approx": 0.53,
+   "charter": "federal",
+   "ncua_charter": 24948,
+   "fom": {
+    "summary": "People who live, work, worship, volunteer or attend school in its listed counties and parishes in Mississippi, Alabama, Louisiana, Arkansas and Tennessee, plus immediate family or household members of members.",
+    "easy_path": "Living or working in its central Mississippi and neighbouring counties qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "$5 one-time membership fee + $10 minimum savings deposit"
+   },
+   "products_brief": "Mississippi's longest-operating credit union (chartered 1931), with Kasasa rewards checking.",
+   "blurb": "Mutual Federal Credit Union is a federal-chartered credit union based in Vicksburg, MS, organized in 1931. It reported 42,917 members and $529 million in assets to the NCUA (June 30, 2026). Joining costs a $5 fee plus a $10 savings deposit.",
+   "pros": [
+    "Kasasa Cash Back rewards checking",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$5 membership fee plus $10 deposit",
+    "Not open outside its counties"
+   ],
+   "website": "https://www.mutualcu.org",
+   "best_for": "Central Mississippi residents",
+   "categories": [],
+   "sources": [
+    "https://www.mutualcu.org/about-us/become-a-member.html",
+    "https://mutualcu.org/personal/personal-savings/membership-savings.html"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "clearwater-mt",
+   "name": "Clearwater Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Missoula",
+   "hq_state": "MT",
+   "founded": 1956,
+   "members_approx": 67843,
+   "assets_b_approx": 1.17,
+   "charter": "federal",
+   "ncua_charter": 11300,
+   "fom": {
+    "summary": "People who live, work, worship, attend school, volunteer or take part in a membership-based organization in its listed Montana counties.",
+    "easy_path": "Living or working in its western Montana counties qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated on its eligibility page"
+   },
+   "products_brief": "Missoula-based credit union serving listed western Montana counties.",
+   "blurb": "Clearwater Federal Credit Union is a federal-chartered credit union based in Missoula, MT, organized in 1956. It reported 67,843 members and $1.2 billion in assets to the NCUA (June 30, 2026). It serves listed Montana counties.",
+   "pros": [
+    "Broad local eligibility (including volunteering)",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside its Montana counties"
+   ],
+   "website": "https://www.clearwatercreditunion.or",
+   "best_for": "Western Montana residents",
+   "categories": [],
+   "sources": [
+    "https://clearwatercreditunion.org/about-us/who-we-are/why-choose-us/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "civic-nc",
+   "name": "Civic Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Raleigh",
+   "hq_state": "NC",
+   "founded": 1983,
+   "members_approx": 336107,
+   "assets_b_approx": 3.07,
+   "charter": "federal",
+   "ncua_charter": 24003,
+   "fom": {
+    "summary": "Current and retired employees of local government agencies in North Carolina, including full-time, part-time, seasonal and contract staff.",
+    "easy_path": "Working for a North Carolina town, city or county qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "North Carolina credit union for local government employees.",
+   "blurb": "Civic Federal Credit Union is a federal-chartered credit union based in Raleigh, NC, organized in 1983. It reported 336,107 members and $3.1 billion in assets to the NCUA (June 30, 2026). It serves current and retired local government employees.",
+   "pros": [
+    "Built around local government workers",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Limited to local government employees"
+   ],
+   "website": "https://www.civicfcu.org",
+   "best_for": "North Carolina local government employees and retirees",
+   "categories": [],
+   "sources": [
+    "https://www.civicfcu.org/why-civic"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "lighthouse-nh",
+   "name": "Lighthouse Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Dover",
+   "hq_state": "NH",
+   "founded": 1936,
+   "members_approx": 170052,
+   "assets_b_approx": 2.22,
+   "charter": "federal",
+   "ncua_charter": 24964,
+   "fom": {
+    "summary": "Anyone who accepts a complimentary membership in the Lighthouse Credit Union Foundation or the Maine Affordable Housing Coalition (paid for by Lighthouse), immediate family of members, and employees or members of partner businesses and associations.",
+    "easy_path": "Accept the complimentary foundation membership on the application.",
+    "anyone_can_join": false,
+    "join_cost": "No cost: Lighthouse covers the $5 foundation membership"
+   },
+   "products_brief": "Credit union for essential workers with no-minimum, no-monthly-fee checking and savings.",
+   "blurb": "Lighthouse Federal Credit Union is a federal-chartered credit union based in Dover, NH, organized in 1936. It reported 170,052 members and $2.2 billion in assets to the NCUA (June 30, 2026). Lighthouse pays the $5 foundation membership that makes you eligible.",
+   "pros": [
+    "Free foundation path to membership",
+    "No minimum balance or monthly fees on checking and savings",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Its site doesn't say whether the foundation path is open nationwide"
+   ],
+   "website": "https://www.lighthousecu.org",
+   "best_for": "New England residents using the free foundation path",
+   "categories": [],
+   "sources": [
+    "https://lighthousecu.org/become-a-member/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "merck-employees",
+   "name": "Merck Employees Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Rahway",
+   "hq_state": "NJ",
+   "founded": 1936,
+   "members_approx": 23652,
+   "assets_b_approx": 1.69,
+   "charter": "federal",
+   "ncua_charter": 1454,
+   "fom": {
+    "summary": "Employees of Merck & Co. and Organon, people who work regularly for contractors with a strong dependency relationship with Merck, and family members of existing members.",
+    "easy_path": "A family member who is already a member qualifies you.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "New Jersey credit union for Merck and Organon employees.",
+   "blurb": "Merck Employees Federal Credit Union is a federal-chartered credit union based in Rahway, NJ, organized in 1936. It reported 23,652 members and $1.7 billion in assets to the NCUA (June 30, 2026). Membership is for Merck and Organon employees and their families.",
+   "pros": [
+    "Family of members can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Limited to Merck/Organon employees, contractors and families"
+   ],
+   "website": "https://www.merckcu.com",
+   "best_for": "Merck and Organon employees and their families",
+   "categories": [],
+   "sources": [
+    "https://www.merckcu.com/services/join-mefcu"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "sunward",
+   "name": "Sunward Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Albuquerque",
+   "hq_state": "NM",
+   "founded": 1948,
+   "members_approx": 175688,
+   "assets_b_approx": 4.6,
+   "charter": "federal",
+   "ncua_charter": 5851,
+   "fom": {
+    "summary": "Anyone who joins the American Consumer Council; current and retired employees of 1,400+ partner companies and their family and household members; people in Valencia County, NM; certain Edgewood-area utility customers; and members of listed museums and associations.",
+    "easy_path": "Join the American Consumer Council when you apply.",
+    "anyone_can_join": true,
+    "join_cost": "American Consumer Council membership (cost not stated on Sunward's page)"
+   },
+   "products_brief": "Albuquerque credit union open to just about anyone through the American Consumer Council.",
+   "blurb": "Sunward Federal Credit Union is a federal-chartered credit union based in Albuquerque, NM, organized in 1948. It reported 175,688 members and $4.6 billion in assets to the NCUA (June 30, 2026). Its site says membership is open to just about everyone through the American Consumer Council.",
+   "pros": [
+    "Open to anyone through the American Consumer Council",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "The American Consumer Council membership cost isn't stated on Sunward's page"
+   ],
+   "website": "https://www.gosunward.org",
+   "best_for": "New Mexicans and anyone using the ACC path",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.gosunward.org/who-can-join/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "kemba-financial",
+   "name": "KEMBA Financial Credit Union",
+   "tier": "regional",
+   "hq_city": "Gahanna",
+   "hq_state": "OH",
+   "founded": 1933,
+   "members_approx": 142677,
+   "assets_b_approx": 2.47,
+   "charter": "state",
+   "ncua_charter": 61623,
+   "fom": {
+    "summary": "People who live, work, worship or attend school in 14 central Ohio counties (Delaware, Fairfield, Franklin, Hocking, Knox, Licking, Logan, Madison, Marion, Morrow, Perry, Pickaway, Ross and Union), and family of members.",
+    "easy_path": "Living or working in the Columbus area qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "$5 deposit in a Primary Savings Account"
+   },
+   "products_brief": "Columbus-area credit union serving 14 central Ohio counties.",
+   "blurb": "KEMBA Financial Credit Union is a state-chartered credit union based in Gahanna, OH, organized in 1933. It reported 142,677 members and $2.5 billion in assets to the NCUA (June 30, 2026). Anyone in 14 central Ohio counties can join with $5.",
+   "pros": [
+    "$5 to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside central Ohio unless family are members"
+   ],
+   "website": "https://www.kemba.org",
+   "best_for": "Central Ohio residents",
+   "categories": [],
+   "sources": [
+    "https://www.kemba.org/about/become-a-member"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "communication-fcu",
+   "name": "Communication Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Oklahoma City",
+   "hq_state": "OK",
+   "founded": 1939,
+   "members_approx": 134555,
+   "assets_b_approx": 2.38,
+   "charter": "federal",
+   "ncua_charter": 3454,
+   "fom": {
+    "summary": "Residents of Oklahoma or Kansas (through OEJ/NREF, fee paid by the credit union), people outside those states who become Sustaining Members of the Cornerstone Foundation, people in Carter or Pottawatomie County or Broken Arrow, OK, and partner employers.",
+    "easy_path": "Outside Oklahoma and Kansas, a $10 Cornerstone Foundation membership qualifies you.",
+    "anyone_can_join": true,
+    "join_cost": "Free for OK/KS residents; $10 one-time Cornerstone Foundation fee elsewhere"
+   },
+   "products_brief": "Oklahoma City credit union open nationwide through a $10 foundation membership.",
+   "blurb": "Communication Federal Credit Union is a federal-chartered credit union based in Oklahoma City, OK, organized in 1939. It reported 134,555 members and $2.4 billion in assets to the NCUA (June 30, 2026). Anyone outside Oklahoma and Kansas can qualify with a $10 Cornerstone Foundation membership.",
+   "pros": [
+    "Open nationwide",
+    "Free association path for OK and KS residents",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$10 foundation fee outside Oklahoma and Kansas"
+   ],
+   "website": "https://www.comfedcu.org",
+   "best_for": "Oklahomans, Kansans and anyone using the foundation path",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.comfedcu.org/join/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "rogue",
+   "name": "Rogue Credit Union",
+   "tier": "regional",
+   "hq_city": "Medford",
+   "hq_state": "OR",
+   "founded": 1956,
+   "members_approx": 245187,
+   "assets_b_approx": 4.33,
+   "charter": "state",
+   "ncua_charter": 68660,
+   "fom": {
+    "summary": "People who live, work, worship or attend school in its select Oregon, Idaho and Northern California counties.",
+    "easy_path": "Living or working in southern Oregon qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated on its new-members page"
+   },
+   "products_brief": "Medford, Oregon credit union serving select Oregon, Idaho and Northern California counties.",
+   "blurb": "Rogue Credit Union is a state-chartered credit union based in Medford, OR, organized in 1956. It reported 245,187 members and $4.3 billion in assets to the NCUA (June 30, 2026). It serves select Oregon, Idaho and Northern California counties.",
+   "pros": [
+    "Covers parts of three states",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside its counties"
+   ],
+   "website": "https://www.roguecu.org",
+   "best_for": "Southern Oregon residents",
+   "categories": [],
+   "sources": [
+    "https://www.roguecu.org/new-members"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "pffcu",
+   "name": "Police & Fire Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Philadelphia",
+   "hq_state": "PA",
+   "founded": 1938,
+   "members_approx": 432372,
+   "assets_b_approx": 10.23,
+   "charter": "federal",
+   "ncua_charter": 2551,
+   "fom": {
+    "summary": "Active and retired Philadelphia police officers and firefighters; the parent, grandparent, sibling or child of a member; and employees of groups, associations or organizations that offer PFFCU membership.",
+    "easy_path": "A parent, grandparent, sibling or child who is a member qualifies you.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Philadelphia credit union for police officers, firefighters, their families and partner groups.",
+   "blurb": "Police & Fire Federal Credit Union is a federal-chartered credit union based in Philadelphia, PA, organized in 1938. It reported 432,372 members and $10.2 billion in assets to the NCUA (June 30, 2026). It serves Philadelphia police and firefighters, their families and partner groups.",
+   "pros": [
+    "Family of members can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to first responders, family or partner groups"
+   ],
+   "website": "https://www.pffcu.org",
+   "best_for": "Philadelphia first responders, their families and partner-group employees",
+   "categories": [],
+   "sources": [
+    "https://www.pffcu.org/promo/new-offers",
+    "https://www.pffcu.org/membership/pffcu-member-bonus-payout/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "south-carolina-federal",
+   "name": "South Carolina Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "North Charlesto",
+   "hq_state": "SC",
+   "founded": 1936,
+   "members_approx": 157780,
+   "assets_b_approx": 2.59,
+   "charter": "federal",
+   "ncua_charter": 1022,
+   "fom": {
+    "summary": "People who qualify through family, employers, geographic areas, or military or member associations, or anyone who becomes a member of the South Carolina Federal Credit Union Foundation.",
+    "easy_path": "A one-time $5 membership in the SCFCU Foundation qualifies you.",
+    "anyone_can_join": true,
+    "join_cost": "$5 one-time foundation membership + $10 Share Savings deposit"
+   },
+   "products_brief": "Columbia and Lowcountry credit union with a $5 foundation path to membership.",
+   "blurb": "South Carolina Federal Credit Union is a federal-chartered credit union based in North Charlesto, SC, organized in 1936. It reported 157,780 members and $2.6 billion in assets to the NCUA (June 30, 2026). Anyone can qualify through a one-time $5 foundation membership.",
+   "pros": [
+    "Foundation path for anyone",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$10 share deposit on top of the $5 foundation fee"
+   ],
+   "website": "https://www.scfederal.org",
+   "best_for": "South Carolinians and anyone using the foundation path",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.scfederal.org/why-us/membership-benefits"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "dakotaland",
+   "name": "Dakotaland Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Huron",
+   "hq_state": "SD",
+   "founded": 1935,
+   "members_approx": 42571,
+   "assets_b_approx": 0.75,
+   "charter": "federal",
+   "ncua_charter": 167,
+   "fom": {
+    "summary": "People who live in its 51 South Dakota community-charter counties, plus its other listed eligibility groups.",
+    "easy_path": "Living in one of its 51 South Dakota counties qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Huron, South Dakota credit union with a community charter covering 51 counties.",
+   "blurb": "Dakotaland Federal Credit Union is a federal-chartered credit union based in Huron, SD, organized in 1935. It reported 42,571 members and $752 million in assets to the NCUA (June 30, 2026). Its community charter covers 51 South Dakota counties.",
+   "pros": [
+    "Community charter covering 51 counties",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside its South Dakota area"
+   ],
+   "website": "https://www.dakotalandfcu.com",
+   "best_for": "South Dakota residents",
+   "categories": [],
+   "sources": [
+    "https://www.dakotalandfcu.com/about-us/field-of-membership"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "knoxville-tva",
+   "name": "Knoxville TVA Employees Credit Union",
+   "tier": "regional",
+   "hq_city": "Knoxville",
+   "hq_state": "TN",
+   "founded": 1934,
+   "members_approx": 308932,
+   "assets_b_approx": 5.32,
+   "charter": "state",
+   "ncua_charter": 68085,
+   "fom": {
+    "summary": "Anyone who lives, works, worships, attends school, owns a business, or has eligible family in Blount, Knox, Jefferson, Hamblen, Loudon, Sevier, Roane or Sullivan County, or Johnson City, Tennessee.",
+    "easy_path": "Living or working in the Knoxville area qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "$5 deposit"
+   },
+   "products_brief": "Knoxville-area credit union serving eight East Tennessee counties and Johnson City.",
+   "blurb": "Knoxville TVA Employees Credit Union is a state-chartered credit union based in Knoxville, TN, organized in 1934. It reported 308,932 members and $5.3 billion in assets to the NCUA (June 30, 2026). Anyone in its East Tennessee counties can join with $5.",
+   "pros": [
+    "$5 to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside its East Tennessee area"
+   ],
+   "website": "https://www.tvacreditunion.com",
+   "best_for": "East Tennessee residents",
+   "categories": [],
+   "sources": [
+    "https://www.tvacreditunion.com/join/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "tdecu",
+   "name": "Texas Dow Employees Credit Union",
+   "tier": "regional",
+   "hq_city": "Houston",
+   "hq_state": "TX",
+   "founded": 1954,
+   "members_approx": 403290,
+   "assets_b_approx": 5.02,
+   "charter": "state",
+   "ncua_charter": 60705,
+   "fom": {
+    "summary": "Any Texas resident who joins the Texas Consumer Council for free during the application; people in Greater Houston, Victoria, Dallas-Fort Worth or the Gulf Coast; people within 10 miles of a branch; and members of organizations or employees of companies it serves.",
+    "easy_path": "Any Texas resident can join by taking the free Texas Consumer Council membership.",
+    "anyone_can_join": false,
+    "join_cost": "Texas Consumer Council membership is free; deposit amount not stated on its eligibility page"
+   },
+   "products_brief": "Houston-area credit union open to all Texas residents.",
+   "blurb": "Texas Dow Employees Credit Union is a state-chartered credit union based in Houston, TX, organized in 1954. It reported 403,290 members and $5.0 billion in assets to the NCUA (June 30, 2026). Any Texas resident can join through a free Texas Consumer Council membership.",
+   "pros": [
+    "Open to any Texas resident at no joining cost",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside Texas"
+   ],
+   "website": "https://www.tdecu.org",
+   "best_for": "Texas residents",
+   "categories": [],
+   "sources": [
+    "https://www.tdecu.org/membership/eligibility/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "uccu",
+   "name": "Utah Community Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Provo",
+   "hq_state": "UT",
+   "founded": 1955,
+   "members_approx": 270676,
+   "assets_b_approx": 4.04,
+   "charter": "federal",
+   "ncua_charter": 10709,
+   "fom": {
+    "summary": "Anyone who joins the Financial Fitness Association (UCCU pays the fee), family or household members of members, and employees or members of listed employers, associations and communities.",
+    "easy_path": "Join the Financial Fitness Association during the application; UCCU pays the one-time fee.",
+    "anyone_can_join": true,
+    "join_cost": "Free FFA membership (UCCU pays); $5 to fund an account opened online"
+   },
+   "products_brief": "Provo credit union that calls itself 'a credit union anyone can join'.",
+   "blurb": "Utah Community Federal Credit Union is a federal-chartered credit union based in Provo, UT, organized in 1955. It reported 270,676 members and $4.0 billion in assets to the NCUA (June 30, 2026). Anyone can join through the Financial Fitness Association, whose fee UCCU pays.",
+   "pros": [
+    "Anyone can join at no cost through the FFA",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Outside its listed groups, joining relies on the FFA path"
+   ],
+   "website": "https://www.uccu.com",
+   "best_for": "Utahns and anyone using the free FFA path",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.uccu.com/membership-eligibility/"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "gesa",
+   "name": "Gesa Credit Union",
+   "tier": "regional",
+   "hq_city": "Richland",
+   "hq_state": "WA",
+   "founded": 1953,
+   "members_approx": 322863,
+   "assets_b_approx": 6.82,
+   "charter": "state",
+   "ncua_charter": 68278,
+   "fom": {
+    "summary": "Anyone who lives, works, worships or attends school in Washington state; close relatives of eligible people; and residents of select Idaho and Oregon counties.",
+    "easy_path": "Any Washington connection qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "$5 deposit to a Smart Plus Savings account"
+   },
+   "products_brief": "Richland, Washington credit union serving the whole state plus parts of Idaho and Oregon.",
+   "blurb": "Gesa Credit Union is a state-chartered credit union based in Richland, WA, organized in 1953. It reported 322,863 members and $6.8 billion in assets to the NCUA (June 30, 2026). Anyone who lives, works, worships or studies in Washington can join with $5.",
+   "pros": [
+    "Open statewide in Washington",
+    "$5 to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Not open outside Washington and select ID/OR counties"
+   ],
+   "website": "https://www.gesa.com",
+   "best_for": "Washington residents",
+   "categories": [],
+   "sources": [
+    "https://www.gesa.com/how-to-become-a-member/",
+    "https://gesa.com/about"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "bayer-heritage",
+   "name": "Bayer Heritage Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "New Martinsvill",
+   "hq_state": "WV",
+   "founded": 1957,
+   "members_approx": 45056,
+   "assets_b_approx": 0.8,
+   "charter": "federal",
+   "ncua_charter": 11836,
+   "fom": {
+    "summary": "Employees of Bayer Corporation named in its charter, immediate family of members, and employees of its Preferred Business Partners.",
+    "easy_path": "Work for a Preferred Business Partner or have a family member who belongs.",
+    "anyone_can_join": false,
+    "join_cost": "$5 savings deposit"
+   },
+   "products_brief": "West Virginia credit union for Bayer employees, Preferred Business Partners and families.",
+   "blurb": "Bayer Heritage Federal Credit Union is a federal-chartered credit union based in New Martinsvill, WV, organized in 1957. It reported 45,056 members and $801 million in assets to the NCUA (June 30, 2026). Membership is for Bayer and partner-business employees and their families.",
+   "pros": [
+    "$5 to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Limited to Bayer, partner businesses and families"
+   ],
+   "website": "https://www.bayerhfcu.com",
+   "best_for": "Bayer employees and Preferred Business Partner employees",
+   "categories": [],
+   "sources": [
+    "https://www.bayerhfcu.com/discover-bayer-hfcu/member-services/eligibility-requirements",
+    "https://www.bayerhfcu.com/get-started"
+   ],
+   "verified_date": "2026-12-08"
+  },
+  {
+   "slug": "uniwyo",
+   "name": "UniWyo Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Laramie",
+   "hq_state": "WY",
+   "founded": 1953,
+   "members_approx": 61776,
+   "assets_b_approx": 0.83,
+   "charter": "federal",
+   "ncua_charter": 9089,
+   "fom": {
+    "summary": "People who work or study at the University of Wyoming, employees of listed businesses, nonprofits and government offices in Casper, Cody, Cheyenne, Douglas, Glenrock and Laramie, and family of members.",
+    "easy_path": "Working for a listed Wyoming employer or at UW qualifies.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Laramie credit union serving the University of Wyoming and listed Wyoming employers.",
+   "blurb": "UniWyo Federal Credit Union is a federal-chartered credit union based in Laramie, WY, organized in 1953. It reported 61,776 members and $826 million in assets to the NCUA (June 30, 2026). It serves UW staff and students and employees of listed Wyoming employers.",
+   "pros": [
+    "Members keep membership after moving away",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to UW or listed employers"
+   ],
+   "website": "https://www.uniwyo.com",
+   "best_for": "University of Wyoming staff and students and listed Wyoming employers",
+   "categories": [],
+   "sources": [
+    "https://www.uniwyo.com/connect/about/membership"
+   ],
+   "verified_date": "2026-12-08"
   }
  ]
 }

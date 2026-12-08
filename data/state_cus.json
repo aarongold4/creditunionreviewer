@@ -62,17 +62,6 @@
  "states": {
   "TX": [
    {
-    "charter": 60705,
-    "name": "Texas Dow Employees Credit Union",
-    "ncua_name": "TEXAS DOW EMPLOYEES",
-    "city": "Houston",
-    "charter_type": "state",
-    "founded": 1954,
-    "members": 403290,
-    "assets": 5018855847,
-    "website": "https://www.tdecu.org"
-   },
-   {
     "charter": 67928,
     "name": "EECU Credit Union",
     "ncua_name": "EECU",
@@ -225,6 +214,17 @@
     "members": 84014,
     "assets": 1708127194,
     "website": "https://www.uhcu.org"
+   },
+   {
+    "charter": 10174,
+    "name": "Firstlight Federal Credit Union",
+    "ncua_name": "FIRSTLIGHT",
+    "city": "El Paso",
+    "charter_type": "federal",
+    "founded": 1955,
+    "members": 97419,
+    "assets": 1634824222,
+    "website": "https://www.firstlightfcu.org"
    }
   ],
   "LA": [
@@ -396,17 +396,6 @@
   ],
   "CT": [
    {
-    "charter": 65728,
-    "name": "Connecticut State Employees Credit Union",
-    "ncua_name": "CONNECTICUT STATE EMPLOYEES",
-    "city": "Hartford",
-    "charter_type": "state",
-    "founded": 1946,
-    "members": 69851,
-    "assets": 2713727960,
-    "website": "https://www.csecreditunion.com"
-   },
-   {
     "charter": 3413,
     "name": "Charter Oak Federal Credit Union",
     "ncua_name": "CHARTER OAK",
@@ -559,6 +548,17 @@
     "members": 16060,
     "assets": 159643066,
     "website": "https://www.hartfordfcu.com"
+   },
+   {
+    "charter": 7244,
+    "name": "United Business & Industry Federal Credit Union",
+    "ncua_name": "UNITED BUSINESS & INDUSTRY",
+    "city": "Plainville",
+    "charter_type": "federal",
+    "founded": 1951,
+    "members": 11214,
+    "assets": 141373068,
+    "website": "https://www.ubifcu.com"
    }
   ],
   "NE": [
@@ -730,17 +730,6 @@
   ],
   "FL": [
    {
-    "charter": 67297,
-    "name": "Space Coast Credit Union",
-    "ncua_name": "SPACE COAST",
-    "city": "Melbourne",
-    "charter_type": "state",
-    "founded": 1951,
-    "members": 705088,
-    "assets": 9151014136,
-    "website": "https://www.sccu.com"
-   },
-   {
     "charter": 68391,
     "name": "Campus USA Credit Union",
     "ncua_name": "CAMPUS USA",
@@ -893,6 +882,17 @@
     "members": 111518,
     "assets": 1535328817,
     "website": "https://www.dcfcu.org"
+   },
+   {
+    "charter": 61170,
+    "name": "First Florida Credit Union",
+    "ncua_name": "FIRST FLORIDA",
+    "city": "Jacksonville",
+    "charter_type": "state",
+    "founded": 1950,
+    "members": 63075,
+    "assets": 1469691525,
+    "website": "https://www.firstflorida.org"
    }
   ],
   "ND": [
@@ -1064,17 +1064,6 @@
   ],
   "MS": [
    {
-    "charter": 24948,
-    "name": "Mutual Federal Credit Union",
-    "ncua_name": "MUTUAL",
-    "city": "Vicksburg",
-    "charter_type": "federal",
-    "founded": 1931,
-    "members": 42917,
-    "assets": 528524660,
-    "website": "https://www.mutualcu.org"
-   },
-   {
     "charter": 24954,
     "name": "Navigator Federal Credit Union",
     "ncua_name": "NAVIGATOR",
@@ -1227,6 +1216,17 @@
     "members": 3848,
     "assets": 66751714,
     "website": "https://www.eagleexpressfcu.com"
+   },
+   {
+    "charter": 8445,
+    "name": "Jackson Area Federal Credit Union",
+    "ncua_name": "JACKSON AREA",
+    "city": "Jackson",
+    "charter_type": "federal",
+    "founded": 1953,
+    "members": 15704,
+    "assets": 60869422,
+    "website": "https://www.jacksonareafcu.com"
    }
   ],
   "NY": [
@@ -1398,17 +1398,6 @@
   ],
   "NJ": [
    {
-    "charter": 1454,
-    "name": "Merck Employees Federal Credit Union",
-    "ncua_name": "MERCK EMPLOYEES",
-    "city": "Rahway",
-    "charter_type": "federal",
-    "founded": 1936,
-    "members": 23652,
-    "assets": 1685354274,
-    "website": "https://www.merckcu.com"
-   },
-   {
     "charter": 6665,
     "name": "Financial Resources Federal Credit Union",
     "ncua_name": "FINANCIAL RESOURCES",
@@ -1561,20 +1550,20 @@
     "members": 12063,
     "assets": 185842392,
     "website": "https://www.xcelfcu.org"
+   },
+   {
+    "charter": 1021,
+    "name": "First Financial Federal Credit Union",
+    "ncua_name": "FIRST FINANCIAL",
+    "city": "Freehold",
+    "charter_type": "federal",
+    "founded": 1936,
+    "members": 14478,
+    "assets": 176147745,
+    "website": "https://www.firstffcu.com"
    }
   ],
   "SD": [
-   {
-    "charter": 167,
-    "name": "Dakotaland Federal Credit Union",
-    "ncua_name": "DAKOTALAND",
-    "city": "Huron",
-    "charter_type": "federal",
-    "founded": 1935,
-    "members": 42571,
-    "assets": 751587890,
-    "website": "https://www.dakotalandfcu.com"
-   },
    {
     "charter": 60,
     "name": "Levo Federal Credit Union",
@@ -1728,20 +1717,20 @@
     "members": 3492,
     "assets": 45096381,
     "website": "https://www.oahefcu.coop"
+   },
+   {
+    "charter": 8039,
+    "name": "Dakota Star Federal Credit Union",
+    "ncua_name": "DAKOTA STAR",
+    "city": "Rapid City",
+    "charter_type": "federal",
+    "founded": 1952,
+    "members": 3023,
+    "assets": 44869719,
+    "website": "https://www.dakotastar.org"
    }
   ],
   "PA": [
-   {
-    "charter": 2551,
-    "name": "Police & Fire Federal Credit Union",
-    "ncua_name": "POLICE & FIRE",
-    "city": "Philadelphia",
-    "charter_type": "federal",
-    "founded": 1938,
-    "members": 432372,
-    "assets": 10229312227,
-    "website": "https://www.pffcu.org"
-   },
    {
     "charter": 66158,
     "name": "Trumark Financial Credit Union",
@@ -1895,6 +1884,17 @@
     "members": 34369,
     "assets": 869278294,
     "website": "https://www.ardentcu.org"
+   },
+   {
+    "charter": 22128,
+    "name": "Service 1st Federal Credit Union",
+    "ncua_name": "SERVICE 1ST",
+    "city": "Danville",
+    "charter_type": "federal",
+    "founded": 1975,
+    "members": 52842,
+    "assets": 837133888,
+    "website": "https://www.service1.org"
    }
   ],
   "VA": [
@@ -2066,17 +2066,6 @@
   ],
   "WV": [
    {
-    "charter": 11836,
-    "name": "Bayer Heritage Federal Credit Union",
-    "ncua_name": "BAYER HERITAGE",
-    "city": "New Martinsvill",
-    "charter_type": "federal",
-    "founded": 1957,
-    "members": 45056,
-    "assets": 800733815,
-    "website": "https://www.bayerhfcu.com"
-   },
-   {
     "charter": 3264,
     "name": "First Choice America Community Federal Credit Union",
     "ncua_name": "FIRST CHOICE AMERICA COMMUNITY",
@@ -2229,6 +2218,17 @@
     "members": 7137,
     "assets": 74846220,
     "website": "https://www.firstpriorityfcu.org"
+   },
+   {
+    "charter": 13028,
+    "name": "167TH TFR Federal Credit Union",
+    "ncua_name": "167TH TFR",
+    "city": "Martinsburg",
+    "charter_type": "federal",
+    "founded": 1959,
+    "members": 7578,
+    "assets": 72548252,
+    "website": "https://www.167tfrfcu.com"
    }
   ],
   "IN": [
@@ -2400,17 +2400,6 @@
   ],
   "MD": [
    {
-    "charter": 6328,
-    "name": "NASA Federal Credit Union",
-    "ncua_name": "NASA",
-    "city": "Upper Marlboro",
-    "charter_type": "federal",
-    "founded": 1949,
-    "members": 238953,
-    "assets": 5797664048,
-    "website": "https://www.nasafcu.com"
-   },
-   {
     "charter": 8333,
     "name": "Tower Federal Credit Union",
     "ncua_name": "TOWER",
@@ -2563,6 +2552,17 @@
     "members": 42688,
     "assets": 557402880,
     "website": "https://www.freedomfcu.org"
+   },
+   {
+    "charter": 15394,
+    "name": "Peake Federal Credit Union",
+    "ncua_name": "PEAKE",
+    "city": "Towson",
+    "charter_type": "federal",
+    "founded": 1963,
+    "members": 28648,
+    "assets": 534243095,
+    "website": "https://www.peakefederal.com"
    }
   ],
   "DC": [
@@ -2734,17 +2734,6 @@
   ],
   "AR": [
    {
-    "charter": 24202,
-    "name": "Telcoe Federal Credit Union",
-    "ncua_name": "TELCOE",
-    "city": "Little Rock",
-    "charter_type": "federal",
-    "founded": 1950,
-    "members": 23699,
-    "assets": 503385439,
-    "website": "https://www.telcoe.com"
-   },
-   {
     "charter": 12808,
     "name": "Success Federal Credit Union",
     "ncua_name": "SUCCESS",
@@ -2897,20 +2886,20 @@
     "members": 5201,
     "assets": 52509465,
     "website": "https://www.truservice.net"
+   },
+   {
+    "charter": 12813,
+    "name": "Baptist Health Federal Credit Union",
+    "ncua_name": "BAPTIST HEALTH",
+    "city": "Little Rock",
+    "charter_type": "federal",
+    "founded": 1959,
+    "members": 7086,
+    "assets": 45383239,
+    "website": "https://www.baptist-healthfcu.com"
    }
   ],
   "OK": [
-   {
-    "charter": 3454,
-    "name": "Communication Federal Credit Union",
-    "ncua_name": "COMMUNICATION",
-    "city": "Oklahoma City",
-    "charter_type": "federal",
-    "founded": 1939,
-    "members": 134555,
-    "assets": 2384370686,
-    "website": "https://www.comfedcu.org"
-   },
    {
     "charter": 24899,
     "name": "Weokie Federal Credit Union",
@@ -3064,20 +3053,20 @@
     "members": 9502,
     "assets": 198869868,
     "website": "https://www.okfcu.com"
+   },
+   {
+    "charter": 13898,
+    "name": "Endurance Federal Credit Union",
+    "ncua_name": "ENDURANCE",
+    "city": "Duncan",
+    "charter_type": "federal",
+    "founded": 1960,
+    "members": 13200,
+    "assets": 196453742,
+    "website": "https://www.endurancefcu.org"
    }
   ],
   "OH": [
-   {
-    "charter": 61623,
-    "name": "KEMBA Financial Credit Union",
-    "ncua_name": "KEMBA FINANCIAL",
-    "city": "Gahanna",
-    "charter_type": "state",
-    "founded": 1933,
-    "members": 142677,
-    "assets": 2473978703,
-    "website": "https://www.kemba.org"
-   },
    {
     "charter": 61077,
     "name": "Seven Seventeen Credit Union",
@@ -3231,20 +3220,20 @@
     "members": 36716,
     "assets": 579870392,
     "website": "https://www.firelandsfcu.org"
+   },
+   {
+    "charter": 15882,
+    "name": "Desco Federal Credit Union",
+    "ncua_name": "DESCO",
+    "city": "Portsmouth",
+    "charter_type": "federal",
+    "founded": 1963,
+    "members": 25044,
+    "assets": 550656304,
+    "website": "https://www.descofcu.org"
    }
   ],
   "SC": [
-   {
-    "charter": 1022,
-    "name": "South Carolina Federal Credit Union",
-    "ncua_name": "SOUTH CAROLINA",
-    "city": "North Charlesto",
-    "charter_type": "federal",
-    "founded": 1936,
-    "members": 157780,
-    "assets": 2586089138,
-    "website": "https://www.scfederal.org"
-   },
    {
     "charter": 24410,
     "name": "SRP Federal Credit Union",
@@ -3398,20 +3387,20 @@
     "members": 25511,
     "assets": 265784143,
     "website": "https://www.spccu.org"
+   },
+   {
+    "charter": 13476,
+    "name": "Carolina Foothills Federal Credit Union",
+    "ncua_name": "CAROLINA FOOTHILLS",
+    "city": "Spartanburg",
+    "charter_type": "federal",
+    "founded": 1960,
+    "members": 19427,
+    "assets": 224317083,
+    "website": "https://www.carolinafoothillsfcu.coo"
    }
   ],
   "GA": [
-   {
-    "charter": 60484,
-    "name": "Associated Credit Union",
-    "ncua_name": "ASSOCIATED CREDIT UNION",
-    "city": "Norcross",
-    "charter_type": "state",
-    "founded": 1930,
-    "members": 172237,
-    "assets": 2547823933,
-    "website": "https://www.acuonline.org"
-   },
    {
     "charter": 68607,
     "name": "Georgia United Credit Union",
@@ -3565,20 +3554,20 @@
     "members": 36220,
     "assets": 410921083,
     "website": "https://www.interstatecu.org"
+   },
+   {
+    "charter": 68714,
+    "name": "Marshland Credit Union",
+    "ncua_name": "MARSHLAND",
+    "city": "Brunswick",
+    "charter_type": "state",
+    "founded": 1953,
+    "members": 18111,
+    "assets": 272897433,
+    "website": "https://www.marshlandcu.com"
    }
   ],
   "DE": [
-   {
-    "charter": 12443,
-    "name": "Dover Federal Credit Union",
-    "ncua_name": "DOVER",
-    "city": "Dover",
-    "charter_type": "federal",
-    "founded": 1958,
-    "members": 42742,
-    "assets": 731943340,
-    "website": "https://www.doverfcu.com"
-   },
    {
     "charter": 13121,
     "name": "Tidemark Federal Credit Union",
@@ -3724,17 +3713,6 @@
    }
   ],
   "MA": [
-   {
-    "charter": 24224,
-    "name": "Rockland Federal Credit Union",
-    "ncua_name": "ROCKLAND",
-    "city": "Rockland",
-    "charter_type": "federal",
-    "founded": 1985,
-    "members": 224919,
-    "assets": 3828044315,
-    "website": "https://www.rfcu.com"
-   },
    {
     "charter": 24923,
     "name": "Workers Federal Credit Union",
@@ -3888,6 +3866,17 @@
     "members": 23736,
     "assets": 794726297,
     "website": "https://www.direct.com"
+   },
+   {
+    "charter": 66597,
+    "name": "Polish National Credit Union",
+    "ncua_name": "POLISH NATIONAL",
+    "city": "Chicopee",
+    "charter_type": "state",
+    "founded": 1921,
+    "members": 28682,
+    "assets": 776896967,
+    "website": "https://www.pncu.com"
    }
   ],
   "ID": [
@@ -4059,17 +4048,6 @@
   ],
   "UT": [
    {
-    "charter": 10709,
-    "name": "Utah Community Federal Credit Union",
-    "ncua_name": "UTAH COMMUNITY",
-    "city": "Provo",
-    "charter_type": "federal",
-    "founded": 1955,
-    "members": 270676,
-    "assets": 4044796240,
-    "website": "https://www.uccu.com"
-   },
-   {
     "charter": 24710,
     "name": "Canyon View Federal Credit Union",
     "ncua_name": "CANYON VIEW",
@@ -4222,20 +4200,20 @@
     "members": 12392,
     "assets": 185226575,
     "website": "https://www.myhorizoncu.com"
+   },
+   {
+    "charter": 24902,
+    "name": "Hercules First Federal Credit Union",
+    "ncua_name": "HERCULES FIRST",
+    "city": "Salt Lake City",
+    "charter_type": "federal",
+    "founded": 1973,
+    "members": 8832,
+    "assets": 176263446,
+    "website": "https://www.herculescu.com"
    }
   ],
   "CA": [
-   {
-    "charter": 68465,
-    "name": "Star One Credit Union",
-    "ncua_name": "STAR ONE",
-    "city": "Sunnyvale",
-    "charter_type": "state",
-    "founded": 1956,
-    "members": 134349,
-    "assets": 9697340927,
-    "website": "https://www.starone.org"
-   },
    {
     "charter": 1999,
     "name": "Logix Federal Credit Union",
@@ -4389,20 +4367,20 @@
     "members": 134059,
     "assets": 3588964254,
     "website": "https://www.providentcu.org"
+   },
+   {
+    "charter": 66584,
+    "name": "California Coast Credit Union",
+    "ncua_name": "CALIFORNIA COAST",
+    "city": "San Diego",
+    "charter_type": "state",
+    "founded": 1929,
+    "members": 211695,
+    "assets": 3476078206,
+    "website": "https://www.calcoastcu.org"
    }
   ],
   "IL": [
-   {
-    "charter": 68187,
-    "name": "Baxter Credit Union",
-    "ncua_name": "BAXTER",
-    "city": "Vernon Hills",
-    "charter_type": "state",
-    "founded": 1980,
-    "members": 372377,
-    "assets": 6402324439,
-    "website": "https://www.bcu.org"
-   },
    {
     "charter": 1273,
     "name": "State Farm Federal Credit Union",
@@ -4556,20 +4534,20 @@
     "members": 42634,
     "assets": 620727044,
     "website": "https://www.nationalpolicefcu.com"
+   },
+   {
+    "charter": 61231,
+    "name": "Financial Plus Credit Union",
+    "ncua_name": "FINANCIAL PLUS",
+    "city": "Ottawa",
+    "charter_type": "state",
+    "founded": 1951,
+    "members": 46216,
+    "assets": 607372301,
+    "website": "https://www.financialplus.org"
    }
   ],
   "TN": [
-   {
-    "charter": 68085,
-    "name": "Knoxville TVA Employees Credit Union",
-    "ncua_name": "KNOXVILLE TVA EMPLOYEES",
-    "city": "Knoxville",
-    "charter_type": "state",
-    "founded": 1934,
-    "members": 308932,
-    "assets": 5319975598,
-    "website": "https://www.tvacreditunion.com"
-   },
    {
     "charter": 7397,
     "name": "Ascend Federal Credit Union",
@@ -4723,6 +4701,17 @@
     "members": 52635,
     "assets": 466848376,
     "website": "https://www.southeastfinancial.org"
+   },
+   {
+    "charter": 606,
+    "name": "Comtrust Federal Credit Union",
+    "ncua_name": "COMTRUST",
+    "city": "Chattanooga",
+    "charter_type": "federal",
+    "founded": 1935,
+    "members": 17379,
+    "assets": 429668019,
+    "website": "https://www.comtrustfcu.com"
    }
   ],
   "ME": [
@@ -4894,17 +4883,6 @@
   ],
   "OR": [
    {
-    "charter": 68660,
-    "name": "Rogue Credit Union",
-    "ncua_name": "ROGUE",
-    "city": "Medford",
-    "charter_type": "state",
-    "founded": 1956,
-    "members": 245187,
-    "assets": 4334040926,
-    "website": "https://www.roguecu.org"
-   },
-   {
     "charter": 65644,
     "name": "Rivermark Community Credit Union",
     "ncua_name": "RIVERMARK COMMUNITY",
@@ -5057,20 +5035,20 @@
     "members": 15770,
     "assets": 340003063,
     "website": "https://www.inroadscu.org"
+   },
+   {
+    "charter": 68669,
+    "name": "Oregonians Credit Union",
+    "ncua_name": "OREGONIANS",
+    "city": "Milwaukie",
+    "charter_type": "state",
+    "founded": 1937,
+    "members": 18477,
+    "assets": 339197055,
+    "website": "https://www.oregonianscu.com"
    }
   ],
   "WA": [
-   {
-    "charter": 68278,
-    "name": "Gesa Credit Union",
-    "ncua_name": "GESA",
-    "city": "Richland",
-    "charter_type": "state",
-    "founded": 1953,
-    "members": 322863,
-    "assets": 6821694066,
-    "website": "https://www.gesa.com"
-   },
    {
     "charter": 66841,
     "name": "Numerica Credit Union",
@@ -5224,20 +5202,20 @@
     "members": 63475,
     "assets": 1161348958,
     "website": "https://www.salalcu.org"
+   },
+   {
+    "charter": 68223,
+    "name": "Qualstar Credit Union",
+    "ncua_name": "QUALSTAR",
+    "city": "Bothell",
+    "charter_type": "state",
+    "founded": 1952,
+    "members": 62877,
+    "assets": 939346207,
+    "website": "https://www.qualstarcu.com"
    }
   ],
   "WY": [
-   {
-    "charter": 9089,
-    "name": "UniWyo Federal Credit Union",
-    "ncua_name": "UNIWYO",
-    "city": "Laramie",
-    "charter_type": "federal",
-    "founded": 1953,
-    "members": 61776,
-    "assets": 825627982,
-    "website": "https://www.uniwyo.com"
-   },
    {
     "charter": 9160,
     "name": "Meridian Trust Federal Credit Union",
@@ -5391,20 +5369,20 @@
     "members": 1854,
     "assets": 31931628,
     "website": "https://www.clcefcu.org"
+   },
+   {
+    "charter": 12794,
+    "name": "Powell Schools Federal Credit Union",
+    "ncua_name": "POWELL SCHOOLS",
+    "city": "Powell",
+    "charter_type": "federal",
+    "founded": 1959,
+    "members": 394,
+    "assets": 3874309,
+    "website": "https://www.psfcupowell.com"
    }
   ],
   "MT": [
-   {
-    "charter": 11300,
-    "name": "Clearwater Federal Credit Union",
-    "ncua_name": "CLEARWATER",
-    "city": "Missoula",
-    "charter_type": "federal",
-    "founded": 1956,
-    "members": 67843,
-    "assets": 1165108481,
-    "website": "https://www.clearwatercreditunion.or"
-   },
    {
     "charter": 6275,
     "name": "Altana Federal Credit Union",
@@ -5558,20 +5536,20 @@
     "members": 6526,
     "assets": 117517600,
     "website": "https://www.fergusfcu.com"
+   },
+   {
+    "charter": 5063,
+    "name": "Daniels-Sheridan Federal Credit Union",
+    "ncua_name": "DANIELS-SHERIDAN",
+    "city": "Scobey",
+    "charter_type": "federal",
+    "founded": 1943,
+    "members": 3196,
+    "assets": 92185083,
+    "website": "https://www.dsfcu.net"
    }
   ],
   "NM": [
-   {
-    "charter": 5851,
-    "name": "Sunward Federal Credit Union",
-    "ncua_name": "SUNWARD",
-    "city": "Albuquerque",
-    "charter_type": "federal",
-    "founded": 1948,
-    "members": 175688,
-    "assets": 4597205998,
-    "website": "https://www.gosunward.org"
-   },
    {
     "charter": 64759,
     "name": "Del Norte Credit Union",
@@ -5725,20 +5703,20 @@
     "members": 9181,
     "assets": 101743576,
     "website": "https://www.cannonfcu.org"
+   },
+   {
+    "charter": 62841,
+    "name": "Railroad Employees Credit Union",
+    "ncua_name": "RAILROAD EMPLOYEES",
+    "city": "Belen",
+    "charter_type": "state",
+    "founded": 1955,
+    "members": 3703,
+    "assets": 79905859,
+    "website": "https://www.recu.org"
    }
   ],
   "NC": [
-   {
-    "charter": 24003,
-    "name": "Civic Federal Credit Union",
-    "ncua_name": "CIVIC",
-    "city": "Raleigh",
-    "charter_type": "federal",
-    "founded": 1983,
-    "members": 336107,
-    "assets": 3070961269,
-    "website": "https://www.civicfcu.org"
-   },
    {
     "charter": 24438,
     "name": "Allegacy Financial Federal Credit Union",
@@ -5892,6 +5870,17 @@
     "members": 27002,
     "assets": 367909023,
     "website": "https://www.pacu.com"
+   },
+   {
+    "charter": 7870,
+    "name": "First Flight Federal Credit Union",
+    "ncua_name": "FIRST FLIGHT",
+    "city": "Cary",
+    "charter_type": "federal",
+    "founded": 1952,
+    "members": 20686,
+    "assets": 283781432,
+    "website": "https://www.efirstflight.com"
    }
   ],
   "NV": [
@@ -5974,17 +5963,6 @@
    }
   ],
   "CO": [
-   {
-    "charter": 64778,
-    "name": "Canvas Credit Union",
-    "ncua_name": "CANVAS",
-    "city": "Lone Tree",
-    "charter_type": "state",
-    "founded": 1938,
-    "members": 335110,
-    "assets": 5291563542,
-    "website": "https://www.canvas.org"
-   },
    {
     "charter": 68565,
     "name": "Elevations Credit Union",
@@ -6138,6 +6116,17 @@
     "members": 11042,
     "assets": 246891713,
     "website": "https://www.sterlingcreditunion.org"
+   },
+   {
+    "charter": 65082,
+    "name": "SunWest Credit Union",
+    "ncua_name": "SUNWEST",
+    "city": "Pueblo",
+    "charter_type": "state",
+    "founded": 1935,
+    "members": 12191,
+    "assets": 233321220,
+    "website": "https://www.sunwestecu.com"
    }
   ],
   "AL": [
@@ -6309,17 +6298,6 @@
   ],
   "HI": [
    {
-    "charter": 1718,
-    "name": "Hawaii State Federal Credit Union",
-    "ncua_name": "HAWAII STATE",
-    "city": "Honolulu",
-    "charter_type": "federal",
-    "founded": 1936,
-    "members": 139996,
-    "assets": 2856617535,
-    "website": "https://www.hawaiistatefcu.com"
-   },
-   {
     "charter": 1845,
     "name": "Aloha Pacific Federal Credit Union",
     "ncua_name": "ALOHA PACIFIC",
@@ -6472,20 +6450,20 @@
     "members": 9555,
     "assets": 194533583,
     "website": "https://www.bigislandfcu.com"
+   },
+   {
+    "charter": 5487,
+    "name": "Kauai Federal Credit Union",
+    "ncua_name": "KAUAI",
+    "city": "Lihue",
+    "charter_type": "federal",
+    "founded": 1947,
+    "members": 7793,
+    "assets": 192835199,
+    "website": "https://www.kauaicreditunion.org"
    }
   ],
   "AZ": [
-   {
-    "charter": 61315,
-    "name": "OneAZ Credit Union",
-    "ncua_name": "ONEAZ",
-    "city": "Phoenix",
-    "charter_type": "state",
-    "founded": 1972,
-    "members": 245580,
-    "assets": 4476326478,
-    "website": "https://www.oneazcu.com"
-   },
    {
     "charter": 68730,
     "name": "Arizona Financial Credit Union",
@@ -6639,6 +6617,17 @@
     "members": 24067,
     "assets": 364372159,
     "website": "https://www.aerofinancial.com"
+   },
+   {
+    "charter": 9099,
+    "name": "Pinal County Federal Credit Union",
+    "ncua_name": "PINAL COUNTY",
+    "city": "Casa Grande",
+    "charter_type": "federal",
+    "founded": 1954,
+    "members": 28878,
+    "assets": 338781611,
+    "website": "https://www.pinalcountyfcu.com"
    }
   ],
   "KS": [
@@ -6977,17 +6966,6 @@
   ],
   "KY": [
    {
-    "charter": 24970,
-    "name": "Commonwealth Federal Credit Union",
-    "ncua_name": "COMMONWEALTH",
-    "city": "Frankfort",
-    "charter_type": "federal",
-    "founded": 1951,
-    "members": 149646,
-    "assets": 2917913092,
-    "website": "https://www.ccuky.org"
-   },
-   {
     "charter": 9260,
     "name": "L&N Federal Credit Union",
     "ncua_name": "L & N",
@@ -7140,20 +7118,20 @@
     "members": 12072,
     "assets": 125757117,
     "website": "https://www.thefcu.com"
+   },
+   {
+    "charter": 62431,
+    "name": "Expree Credit Union",
+    "ncua_name": "EXPREE",
+    "city": "Frankfort",
+    "charter_type": "state",
+    "founded": 1938,
+    "members": 8941,
+    "assets": 119096514,
+    "website": "https://www.expree.org"
    }
   ],
   "MO": [
-   {
-    "charter": 67619,
-    "name": "First Community Credit Union",
-    "ncua_name": "FIRST COMMUNITY",
-    "city": "Chesterfield",
-    "charter_type": "state",
-    "founded": 1934,
-    "members": 344229,
-    "assets": 5035431693,
-    "website": "https://www.firstcommunity.com"
-   },
    {
     "charter": 24955,
     "name": "Multipli Federal Credit Union",
@@ -7307,20 +7285,20 @@
     "members": 27424,
     "assets": 318835491,
     "website": "https://www.greatplainsfcu.com"
+   },
+   {
+    "charter": 63597,
+    "name": "United Credit Union",
+    "ncua_name": "UNITED",
+    "city": "Mexico",
+    "charter_type": "state",
+    "founded": 1935,
+    "members": 37602,
+    "assets": 302106361,
+    "website": "https://www.unitedcu.org"
    }
   ],
   "MN": [
-   {
-    "charter": 68722,
-    "name": "TruStone Financial Credit Union",
-    "ncua_name": "TRUSTONE FINANCIAL",
-    "city": "Plymouth",
-    "charter_type": "state",
-    "founded": 1939,
-    "members": 221366,
-    "assets": 6091348113,
-    "website": "https://www.trustonefinancial.org"
-   },
    {
     "charter": 68651,
     "name": "Blaze Credit Union",
@@ -7474,20 +7452,20 @@
     "members": 22103,
     "assets": 366430510,
     "website": "https://www.mymncu.org"
+   },
+   {
+    "charter": 63098,
+    "name": "Sharepoint Credit Union",
+    "ncua_name": "SHAREPOINT",
+    "city": "Bloomington",
+    "charter_type": "state",
+    "founded": 1933,
+    "members": 20332,
+    "assets": 360143278,
+    "website": "https://www.sharepointcu.com"
    }
   ],
   "NH": [
-   {
-    "charter": 24964,
-    "name": "Lighthouse Federal Credit Union",
-    "ncua_name": "LIGHTHOUSE",
-    "city": "Dover",
-    "charter_type": "federal",
-    "founded": 1936,
-    "members": 170052,
-    "assets": 2220684877,
-    "website": "https://www.lighthousecu.org"
-   },
    {
     "charter": 68210,
     "name": "Triangle Credit Union",
@@ -7589,17 +7567,6 @@
    }
   ],
   "AK": [
-   {
-    "charter": 66157,
-    "name": "Credit Union 1",
-    "ncua_name": "CREDIT UNION 1",
-    "city": "Anchorage",
-    "charter_type": "state",
-    "founded": 1982,
-    "members": 112794,
-    "assets": 1700572787,
-    "website": null
-   },
    {
     "charter": 5924,
     "name": "Matanuska Valley Federal Credit Union",
@@ -8231,17 +8198,6 @@
   ],
   "IA": [
    {
-    "charter": 64418,
-    "name": "Veridian Credit Union",
-    "ncua_name": "VERIDIAN",
-    "city": "Waterloo",
-    "charter_type": "state",
-    "founded": 1934,
-    "members": 379914,
-    "assets": 9152920868,
-    "website": "https://www.veridiancu.org"
-   },
-   {
     "charter": 64049,
     "name": "Dupaco Community Credit Union",
     "ncua_name": "DUPACO COMMUNITY",
@@ -8394,6 +8350,17 @@
     "members": 11507,
     "assets": 241691544,
     "website": "https://www.financialpluscu.com"
+   },
+   {
+    "charter": 63299,
+    "name": "Employees Credit Union",
+    "ncua_name": "EMPLOYEES",
+    "city": "Estherville",
+    "charter_type": "state",
+    "founded": 1947,
+    "members": 9171,
+    "assets": 203353072,
+    "website": "https://www.employeescu.com"
    }
   ]
  }

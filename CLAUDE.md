@@ -59,6 +59,15 @@ human/data re-verification, never for a code or design rebuild.
   (NCUA publishes about 8 weeks after quarter end), rebuild, spot-check a few names against
   NCUA, and report the quarter change. When a credit union is promoted to a profile or review
   in `creditunions.json`, it drops out of these tables automatically on the next run.
+- **Profile expansion (Aaron, 2026-12-08: "review the credit unions"):** every credit union in
+  `state_cus.json` is to become a verified `regional` profile in `creditunions.json`. The daily
+  Profile Expansion task adds up to 25 per run, round-robin by state (largest unreviewed first).
+  Eligibility (`fom.*`) comes only from the credit union's OWN membership page; members, assets,
+  charter, founded and city from `state_cus.json` (NCUA); `sources` = URLs actually read;
+  `verified_date` = run date. `anyone_can_join` is true only when its own page offers a path open to
+  anyone in the US. Unstated costs are "Not stated". No superlatives, branch counts or product claims
+  the sources don't state. Rebranded CUs: "Brand (NCUA name)" with the brand's site. Unreadable
+  pages go to `data/profile_skips.json` (retry after 14 days).
 - `meta.json` — verified_date, affiliate_mode, update_frequency, and the four settings.
 
 ## update.py (what the weekly Action runs)

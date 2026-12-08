@@ -63,10 +63,12 @@
    "id": "cu-auto-loan-rates-now",
    "title": "Credit Union New-Car Loan Rates Right Now: What the Big Names Charge",
    "why_now": "The 2026-12-07 audit re-read new-auto APRs on 24 credit unions' own rate sheets: floors run from 3.75% (SECU NC) to 6.34% (Alliant, which raised its 60-month new-vehicle floor from 5.39%). On $30,000 over 60 months that gap is about $2,100 in total payments. Year-end car buying is high-intent. Drafted with the table generated from rates.json.",
-   "status": "drafted",
+   "status": "published",
    "added": "2026-11-22",
    "updated": "2026-12-07",
-   "draft_branch": "draft/cu-auto-loan-rates"
+   "draft_branch": "draft/cu-auto-loan-rates",
+   "published": "2026-12-08",
+   "published_url": "https://creditunionreviewer.com/credit-union-auto-loan-rates/"
   },
   {
    "id": "cost-to-join-credit-union",

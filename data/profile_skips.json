@@ -104,6 +104,13 @@
    "state": "WI",
    "reason": "eligibility page not readable or incomplete on first pass",
    "date": "2026-12-08"
+  },
+  {
+   "charter": 14692,
+   "name": "OnPath Federal Credit Union",
+   "state": "LA",
+   "reason": "No readable eligibility page: membership details sit in an online application, and beonpath.org/open-account and /about/member-benefits could not be fetched",
+   "date": "2026-12-09"
   }
  ]
 }

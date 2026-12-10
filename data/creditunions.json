@@ -2073,7 +2073,7 @@
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "Greater Boston's largest state-chartered CU with competitive CDs and free checking.",
-   "blurb": "Metro is greater Boston's biggest state-chartered credit union, pairing genuinely competitive certificate rates with free checking in one of America's most expensive banking markets.",
+   "blurb": "Metro is greater Boston's biggest state-chartered credit union, pairing genuinely competitive certificate rates with free checking in one of America's most expensive banking markets. Metro and Members Plus Credit Union announced their intent to merge on April 2, 2026, with Metro as the continuing credit union; check metrocu.org for whether it has completed.",
    "pros": [
     "Competitive Massachusetts CD rates",
     "Free checking in a high-fee market"
@@ -3040,8 +3040,8 @@
    "charter": "federal",
    "ncua_charter": 2099,
    "fom": {
-    "summary": "Federal multiple-common-bond charter (since March 2026): residents of designated underserved areas, employees of affiliated select employee groups, association partners, and family/household of members; serves PA, DE, NJ, NY, OH, MD and WV.",
-    "easy_path": "Live in a designated underserved area, work for an affiliated employer group, or join through an association partner; family/household of members also qualify.",
+    "summary": "Anyone who lives in Pennsylvania, Delaware, New Jersey, New York, Ohio, Maryland or West Virginia; employees of Citadel-affiliated select employee groups; and family or household of an eligible member, no matter where they live.",
+    "easy_path": "Live in PA, DE, NJ, NY, OH, MD or WV, work for an affiliated employer group, or have an eligible family or household member.",
     "anyone_can_join": false,
     "join_cost": "$1 savings deposit"
    },
@@ -3178,9 +3178,9 @@
    "charter": "federal",
    "ncua_charter": 4365,
    "fom": {
-    "summary": "Live, work, worship, or attend school in South Dakota, or live/work/worship/attend school/volunteer in Yellowstone or Big Horn counties, Montana.",
-    "easy_path": "Statewide South Dakota community charter plus Yellowstone and Big Horn counties, MT.",
-    "anyone_can_join": false,
+    "summary": "Black Hills says \"Everyone is eligible to apply\" for membership, and once you join you stay a member even if you are nowhere near its South Dakota and Montana branches.",
+    "easy_path": "Anyone can apply online; branches are in South Dakota and Montana.",
+    "anyone_can_join": true,
     "join_cost": "$5 share deposit"
    },
    "products_brief": "Checking, savings, ag and business lending, mortgages, and auto loans across South Dakota.",

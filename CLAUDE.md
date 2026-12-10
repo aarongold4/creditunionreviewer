@@ -84,6 +84,35 @@ status "pending", result_url null, result_note null), send a PushNotification
 "New creditunionreviewer.com draft ready: <title>. Open Site Approvals in Claude to
 publish or discard.", and never tell Aaron to merge a PR, open GitHub, or press Run now.
 
+## Aaron's decisions (2026-12-10) — apply on every run
+Approved by Aaron on 2026-12-10 after the 12-07 and 12-10 audits asked. Do not ask these again.
+- **Unpublished rates:** when a credit union's own pages publish no rate for a field (no such product,
+  or no APY stated), set that field to `null` and take it off `unverified_fields`. The site shows
+  "Not published". Never fill it from a third-party page. Applied: First Tech `mm_apy` (no money
+  market on firsttechfed.com/rates), Idaho Central `checking_apy` (ICCU states no checking APY),
+  Connexus `card_apr_low` (Connexus's own card pages state no APR; do NOT use the Elan-run card page's
+  17.49%).
+- **Mortgage points:** `mortgage_30_apr` uses the 30-year fixed row with **0 points / no origination
+  fee** wherever the credit union publishes one. If it publishes only rows with points or a fee, keep
+  the lowest-points row and say so in the report. (12-10 check: America First shows points on every
+  30-year row; Delta's rates load in a widget behind a 1% origination-fee note.)
+- **Certificate specials:** `cd_special` is only a certificate the credit union itself labels
+  promotional, special or limited-time. A standard row shown as "featured" does not count. Applied:
+  FourLeaf → "8 Month Promotional Certificate" 4.00% APY, $50 minimum (fourleaffcu.com/rates-calculators/).
+- **Black Hills:** `anyone_can_join` true. bhfcu.com: "Everyone is eligible to apply for BHFCU membership."
+- **Citadel:** describe eligibility in Citadel's own words (live in PA, DE, NJ, NY, OH, MD or WV;
+  affiliated select employee groups; family or household of an eligible member "no matter where you
+  live"; $1 deposit). No charter-type wording.
+- **Bayer Heritage, BCU, Ascend:** keep `anyone_can_join` false. None of their own pages says the
+  low-cost path (Bayer's ACC, BCU's Life. Money. You., Ascend's Tennessee Nature Conservancy chapter)
+  is open nationwide. Change only if their own page says so, and report it.
+- **Metro (Boston):** merger with Members Plus announced 2026-04-02 (Metro continuing) is noted in
+  the profile blurb and the mergers guide. When it completes, update both and report.
+- **Rewards-checking guide:** the low-payers sentence counts credit unions at 0.10% APY or less and
+  separately how many of those pay nothing; keep it that way.
+- Still undecided (keep asking until Aaron answers): Alliant money market, VyStar's $5 Foundation
+  path and special, and the other open calls in the 12-10 report.
+
 ## Aaron's decisions (2026-11-23) — apply on every run
 - **Rate tiers:** every deposit field (checking, savings, money market, certificates) shows the
   **lowest balance tier that pays a rate**, not the headline or top tier. Put the higher tiers in the

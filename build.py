@@ -374,7 +374,8 @@ for c in RATED:
     for f in HIST_TRACKED:
         vals = [s["rates"].get(c["slug"], {}).get(f) for s in HIST_SNAPS]
         vals = [v for v in vals if v is not None]
-        vals.append(c["rates"][f])  # current point
+        if c["rates"].get(f) is not None:
+            vals.append(c["rates"][f])  # current point
         series[f] = vals
     lower = {"auto_new_apr"}
     c["rate_series"] = series
@@ -835,6 +836,8 @@ def main():
     _rc_count = len(_rc)
     _rc_low = sum(1 for c in RATED if c.get("status") != "closed" and c["rates"].get("checking_apy") is not None
                   and c["rates"]["checking_apy"] <= 0.10)
+    _rc_zero = sum(1 for c in RATED if c.get("status") != "closed" and c["rates"].get("checking_apy") is not None
+                   and c["rates"]["checking_apy"] == 0)
 
     # ---------- Data-driven table for the cost-to-join guide ----------
     _join_rows = "".join(
@@ -958,7 +961,7 @@ def main():
 <h2>The rewards checking leaders</h2>
 <p>We read the checking rates on each fully reviewed credit union's own website (rates as of {RATES_AS_OF}). These {_rc_count} pay 1.00% APY or more on checking when you qualify:</p>
 {RC_TABLE}
-<p>By contrast, {_rc_low} of the 26 credit unions we track pay 0.10% APY or less at the lowest checking tier that earns anything. That is not a knock on them: many have no monthly fees, which can be worth more to you than the interest.</p>
+<p>By contrast, {_rc_low} of the 26 credit unions we track pay 0.10% APY or less on checking, and {_rc_zero} of those pay nothing at all. That is not a knock on them: many have no monthly fees, which can be worth more to you than the interest.</p>
 <h2>How rewards checking works</h2>
 <ul>
 <li><strong>Monthly requirements.</strong> You usually need a set number of debit card purchases, a direct deposit, e-statements, or some mix of these. Miss one in a month and that month's rate drops to a token amount, or to nothing at some credit unions.</li>
@@ -1377,7 +1380,7 @@ def main():
         rated=RATED, rates_disclaimer=RATES_DISCLAIMER, faqs=rates_faqs,
         by_savings=sorted(RATED, key=lambda c: -c["rates"]["savings_apy"]),
         by_cd=sorted(RATED, key=lambda c: -c["rates"]["cd_12"]),
-        by_checking=sorted(RATED, key=lambda c: -c["rates"]["checking_apy"]),
+        by_checking=sorted(RATED, key=lambda c: (c["rates"].get("checking_apy") is None, -(c["rates"].get("checking_apy") or 0))),
         by_auto=sorted(RATED, key=lambda c: c["rates"]["auto_new_apr"]),
     )
 

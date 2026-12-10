@@ -1143,6 +1143,24 @@
      "auto_new_apr": 4.49
     }
    }
+  },
+  {
+   "date": "2026-12-10",
+   "note": "values in rates.json before Aaron's approved changes of 2026-12-10 (First Tech money market, Idaho Central checking, Connexus card APR set to not published; FourLeaf certificate special)",
+   "rates": {
+    "first-tech": {
+     "mm_apy": 2.25
+    },
+    "idaho-central": {
+     "checking_apy": 0.25
+    },
+    "connexus": {
+     "card_apr_low": 12.24
+    },
+    "bethpage": {
+     "cd_special_apy": 4.15
+    }
+   }
   }
  ]
 }

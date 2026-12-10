@@ -53,14 +53,14 @@
   <table class="data-table rates-mini">
     <tbody>
       <tr><td><strong>Savings APY</strong></td><td>{{ "%.2f"|format(cu.rates.savings_apy) }}% {% if cu.spark %}<span class="spark-wrap">{{ cu.spark.savings_apy }} {{ cu.trend.savings_apy }}</span>{% endif %}</td></tr>
-      <tr><td><strong>Money market APY</strong></td><td>{{ "%.2f"|format(cu.rates.mm_apy) }}%</td></tr>
-      <tr><td><strong>Checking APY</strong></td><td>{{ "%.2f"|format(cu.rates.checking_apy) }}%{% if cu.rates.checking_note %} — {{ cu.rates.checking_note }}{% endif %}</td></tr>
+      <tr><td><strong>Money market APY</strong></td><td>{% if cu.rates.mm_apy is not none %}{{ "%.2f"|format(cu.rates.mm_apy) }}%{% else %}Not published{% endif %}</td></tr>
+      <tr><td><strong>Checking APY</strong></td><td>{% if cu.rates.checking_apy is not none %}{{ "%.2f"|format(cu.rates.checking_apy) }}%{% else %}Not published{% endif %}{% if cu.rates.checking_note %} — {{ cu.rates.checking_note }}{% endif %}</td></tr>
       <tr><td><strong>12-month CD APY</strong></td><td>{{ "%.2f"|format(cu.rates.cd_12) }}% {% if cu.spark %}<span class="spark-wrap">{{ cu.spark.cd_12 }} {{ cu.trend.cd_12 }}</span>{% endif %}</td></tr>
       <tr><td><strong>36-month CD APY</strong></td><td>{{ "%.2f"|format(cu.rates.cd_36) }}%</td></tr>
       <tr><td><strong>60-month CD APY</strong></td><td>{{ "%.2f"|format(cu.rates.cd_60) }}%</td></tr>
       {% if cu.rates.cd_special %}<tr><td><strong>Best certificate special</strong></td><td>{{ "%.2f"|format(cu.rates.cd_special.apy) }}% APY, {{ cu.rates.cd_special.term }}{% if cu.rates.cd_special.min_deposit %}, {{ cu.rates.cd_special.min_deposit }} minimum{% endif %}{% if cu.rates.cd_special.condition %} ({{ cu.rates.cd_special.condition }}){% endif %}</td></tr>{% endif %}
       <tr><td><strong>New auto loan APR (from)</strong></td><td>{{ "%.2f"|format(cu.rates.auto_new_apr) }}%</td></tr>
-      <tr><td><strong>Credit card APR (from)</strong></td><td>{{ "%.2f"|format(cu.rates.card_apr_low) }}%</td></tr>
+      <tr><td><strong>Credit card APR (from)</strong></td><td>{% if cu.rates.card_apr_low is not none %}{{ "%.2f"|format(cu.rates.card_apr_low) }}%{% else %}Not published{% endif %}</td></tr>
       <tr><td><strong>30-yr fixed mortgage APR (sample)</strong></td><td>{{ "%.2f"|format(cu.rates.mortgage_30_apr) }}%</td></tr>
     </tbody>
   </table>

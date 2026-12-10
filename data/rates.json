@@ -215,7 +215,7 @@
   "first-tech": {
    "savings_apy": 0.01,
    "checking_apy": 0.01,
-   "mm_apy": 2.25,
+   "mm_apy": null,
    "cd_12": 4.0,
    "cd_36": 3.25,
    "cd_60": 3.25,
@@ -223,9 +223,7 @@
    "card_apr_low": 10.74,
    "mortgage_30_apr": 7.685,
    "checking_note": "Rewards Checking pays a token APY; the old ~2% Dividend Rewards Checking is closed to new members.",
-   "unverified_fields": [
-    "mm_apy"
-   ],
+   "unverified_fields": [],
    "cd_special": null
   },
   "vystar": {
@@ -320,11 +318,11 @@
    "checking_note": "Free Checking earns its 0.40% APY in months you use online banking with eStatements, receive a direct deposit and make 10 debit card transactions.",
    "unverified_fields": [],
    "cd_special": {
-    "apy": 4.15,
-    "term": "60-month",
+    "apy": 4.0,
+    "term": "8-month",
     "min_deposit": "$50",
-    "condition": "featured rate",
-    "source_url": "https://www.fourleaffcu.com/personal/certificate-of-deposit/",
+    "condition": "labelled \"8 Month Promotional Certificate\" on FourLeaf's rates page",
+    "source_url": "https://www.fourleaffcu.com/rates-calculators/",
     "as_of": "2026-12-10"
    }
   },
@@ -377,7 +375,7 @@
   },
   "idaho-central": {
    "savings_apy": 0.15,
-   "checking_apy": 0.25,
+   "checking_apy": null,
    "mm_apy": 0.4,
    "cd_12": 0.7,
    "cd_36": 0.95,
@@ -387,7 +385,6 @@
    "mortgage_30_apr": 6.45,
    "checking_note": "Central Checking is free; ICCU publishes no checking APY.",
    "unverified_fields": [
-    "checking_apy",
     "mortgage_30_apr"
    ],
    "cd_special": {
@@ -475,12 +472,10 @@
    "cd_36": 3.25,
    "cd_60": 3.75,
    "auto_new_apr": 5.19,
-   "card_apr_low": 12.24,
+   "card_apr_low": null,
    "mortgage_30_apr": 7.037,
    "checking_note": "Xtraordinary Checking pays 4.50% APY on balances up to $25,000 (0.25% above that) in months you make 15 debit card purchases or $500 in debit spending, have a $500 direct deposit or ACH deposit, and get eStatements; no dividend in a month you miss.",
-   "unverified_fields": [
-    "card_apr_low"
-   ],
+   "unverified_fields": [],
    "cd_special": {
     "apy": 4.9,
     "term": "15-month",

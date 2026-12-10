@@ -21,6 +21,34 @@ ROOT = Path(__file__).parent
 PER_STATE = 15
 URL = "https://ncua.gov/files/publications/analysis/call-report-data-{q}.zip"
 
+# NCUA's call-report website field is cut off for long domains; full addresses from mapping.ncua.gov (keyed by charter).
+WEBSITE_OVERRIDES = {
+    63613: "https://www.dakotaplainscreditunion.com",
+    242: "https://www.gulfcoastcommunityfcu.org",
+    13476: "https://www.carolinafoothillsfcu.coop",
+    8428: "https://www.advantagepluscreditunion.com",
+    68442: "https://www.peopleschoicecreditunion.com",
+    3391: "https://www.richlandfederalcreditunion.com",
+    61336: "https://www.community-credit-union.org",
+}
+
+# NCUA's call-report CITY field is cut at 15 characters; full names confirmed on mapping.ncua.gov.
+CITY_OVERRIDES = {
+    "South Sioux Cit": "South Sioux City",
+    "Fort Walton Bea": "Fort Walton Beach",
+    "South Charlesto": "South Charleston",
+    "North Charlesto": "North Charleston",
+    "West Valley Cit": "West Valley City",
+    "Huntington Beac": "Huntington Beach",
+    "Colorado Spring": "Colorado Springs",
+    "Clinton Townshi": "Clinton Township",
+    "Farmington Hill": "Farmington Hills",
+    "Fort Leonard Wo": "Fort Leonard Wood",
+    "International F": "International Falls",
+    "Charlotte Amali": "Charlotte Amalie",
+    "South Burlingto": "South Burlington",
+}
+
 # Display-name fixes for NCUA's 35-character, all-caps legal names (keyed by charter).
 NAME_OVERRIDES = {}
 # Whole-name fixes keyed by the NCUA CU_NAME string (state-independent).
@@ -189,12 +217,12 @@ def main():
             "charter": n,
             "name": display_name(r["CU_NAME"].strip(), r["CU_TYPE"], n),
             "ncua_name": r["CU_NAME"].strip(),
-            "city": " ".join(w.capitalize() for w in r["CITY"].strip().split()),
+            "city": (lambda t: CITY_OVERRIDES.get(t, t))(" ".join(w.capitalize() for w in r["CITY"].strip().split())),
             "charter_type": "federal" if r["CU_TYPE"] == "1" else "state",
             "founded": int(yr) if yr.isdigit() and int(yr) > 1800 else None,
             "members": members,
             "assets": round(assets),
-            "website": clean_site(fd.get(r["CU_NUMBER"], {}).get("Acct_891")),
+            "website": WEBSITE_OVERRIDES.get(n) or clean_site(fd.get(r["CU_NUMBER"], {}).get("Acct_891")),
         })
     out = {"source": "NCUA 5300 Call Report quarterly data",
            "quarter": quarter, "generated": datetime.date.today().isoformat(),

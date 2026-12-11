@@ -111,6 +111,13 @@
    "state": "LA",
    "reason": "No readable eligibility page: membership details sit in an online application, and beonpath.org/open-account and /about/member-benefits could not be fetched",
    "date": "2026-12-09"
+  },
+  {
+   "charter": 67804,
+   "name": "Vantage Credit Union",
+   "state": "MO",
+   "reason": "No eligibility page on vcu.com: site says only 'Membership eligibility required'; /membership, /join, /eligibility return 404; member agreement refers only to 'field of membership'",
+   "date": "2026-12-11"
   }
  ]
 }

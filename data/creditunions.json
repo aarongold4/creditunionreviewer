@@ -1,8 +1,8 @@
 {
  "meta": {
-  "last_verified": "2026-12-10",
+  "last_verified": "2026-12-14",
   "schema_version": "1.1",
-  "count": 135,
+  "count": 208,
   "sources": "Credit union websites (membership and rate pages) and NCUA Credit Union Locator records (charter, HQ, status, members, assets); ncua_charter holds each NCUA charter number.",
   "author": "Nathan Blake"
  },
@@ -217,7 +217,7 @@
     "join_cost": "$10 minimum deposit online (no deposit required in person)"
    },
    "products": {
-    "checking": "Free checking with no monthly fees and a first-year rate boost on initial balances",
+    "checking": "Free checking with no monthly fees; Checking with Member Advantage pays a higher rate on the first $500",
     "savings": "Member Advantage accounts pay an elevated rate on the first $500 — a clever incentive for small savers",
     "cds": "Standard and bump-rate certificates",
     "loans": "Competitive auto and mortgage rates, plus one of the lower credit card APR ranges among large issuers"
@@ -261,7 +261,7 @@
    "charter": "state",
    "ncua_charter": 61650,
    "fom": {
-    "summary": "All Californians — anyone who lives or works in California can join, plus family members of existing members regardless of location.",
+    "summary": "All Californians — anyone who lives or works in California can join, plus family members of existing members regardless of location, registered domestic partners of members, and Select Employee Group employees.",
     "easy_path": "California residency alone qualifies you; one of the simplest large-CU charters in the country.",
     "anyone_can_join": false,
     "join_cost": "$1 minimum deposit"
@@ -682,9 +682,9 @@
    "ncua_charter": 23521,
    "fom": {
     "summary": "Family of members; employees/retirees of participating employers; members of participating organizations (open to everyone - Computer History Museum from $15, Financial Fitness Association from $8, New England Chapter PRRT&HS $15 dues, Reach Out for Schools from $10); people who live/work/worship/attend school in Chelmsford (northern), Lowell, Tewksbury (western), Worcester MA, and Lane County OR (plus State of Oregon workers); residents of 15 listed condo communities.",
-    "easy_path": "Anyone can join: a ~$10 one-time donation to a participating nonprofit during the application qualifies you for life.",
+    "easy_path": "Anyone can join: membership in a participating organization (from $8 for the Financial Fitness Association) during the application qualifies you.",
     "anyone_can_join": true,
-    "join_cost": "$5 deposit + ~$10 one-time nonprofit donation if joining that way"
+    "join_cost": "$5 minimum savings balance + organization membership (from $8) if joining that way"
    },
    "products": {
     "checking": "Free checking with early payday",
@@ -694,7 +694,7 @@
    },
    "rates_note": "The elevated rate on the first $1,000 of Primary Savings is the signature deal; verify current APY at dcu.org.",
    "pros": [
-    "Open to anyone in the US via a small one-time donation",
+    "Open to anyone in the US through a low-cost organization membership",
     "Pays a standout rate on the first $1,000 of savings",
     "Auto loans available nationwide at sharp rates",
     "Long track record as a digital-first institution"
@@ -792,10 +792,10 @@
     "Truly open nationwide membership with a simple $5 deposit",
     "Promotional certificate terms that can compete nationally",
     "Strong home equity and mortgage operation",
-    "Long Island branch network for locals"
+    "Long Island and Queens branches for locals"
    ],
    "cons": [
-    "Branches exist only on Long Island — everyone else is online-only",
+    "Branches are on Long Island plus one in Queens — everyone else is online-only",
     "Rename from Bethpage to FourLeaf may confuse searchers",
     "Checking rate tiers require activity hoops"
    ],
@@ -868,7 +868,7 @@
    "charter": "state",
    "ncua_charter": 62514,
    "fom": {
-    "summary": "Anyone who lives, works, or worships in Michigan's Lower Peninsula or select Florida counties — or anyone in the US via a one-time $5 donation to the ALS Foundation during the application.",
+    "summary": "Anyone who lives, works, or worships in Michigan's Lower Peninsula or Florida — or anyone in the US via a one-time $5 donation to the ALS Foundation during the application.",
     "easy_path": "Anyone can join: a $5 ALS Foundation donation at signup qualifies you from any state.",
     "anyone_can_join": true,
     "join_cost": "$5 deposit + $5 one-time ALS donation if joining that way"
@@ -1139,7 +1139,7 @@
    "charter": "state",
    "ncua_charter": 66538,
    "fom": {
-    "summary": "Residents of select Wisconsin, Illinois, Minnesota, and Ohio communities, employees of partner groups — or anyone in the US via a one-time $5 contribution to the Connexus Association, handled during the online application.",
+    "summary": "Family and household members of members; employees, retirees, members, students or alumni of listed partner groups — or anyone in the US via a one-time $5 contribution to the Connexus Association, handled during the online application.",
     "easy_path": "Anyone can join: the $5 Connexus Association contribution at signup opens membership nationwide.",
     "anyone_can_join": true,
     "join_cost": "$5 association contribution + $5 share deposit"
@@ -1273,10 +1273,10 @@
     "anyone_can_join": false,
     "join_cost": "$5 membership fee"
    },
-   "products_brief": "Full-service banking with the largest branch network in Alaska, plus autos, mortgages, and business services.",
-   "blurb": "The institution formerly known as Alaska USA rebranded to Global FCU as it expanded into the Lower 48. It remains Alaska's dominant financial cooperative, with branch and ATM reach across a state where physical access genuinely matters.",
+   "products_brief": "Full-service banking across Alaska and the Lower 48, plus autos, mortgages, and business services.",
+   "blurb": "The institution formerly known as Alaska USA rebranded to Global FCU as it expanded into the Lower 48. It remains Alaska's largest credit union by assets (NCUA), with branch and ATM reach across a state where physical access genuinely matters.",
    "pros": [
-    "Unmatched branch coverage in Alaska",
+    "Branch and ATM reach across Alaska",
     "Multi-state eligibility including all of Washington"
    ],
    "cons": [
@@ -1285,7 +1285,11 @@
    ],
    "website": "https://www.globalcu.org",
    "best_for": "Alaskans and Pacific Northwest movers",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.globalcu.org/about/membership/"
+   ]
   },
   {
    "slug": "desert-financial",
@@ -1298,16 +1302,16 @@
    "charter": "state",
    "ncua_charter": 68713,
    "fom": {
-    "summary": "Anyone who lives, works, attends school, volunteers or worships anywhere in Arizona, plus immediate family of members and Arizona businesses/employees.",
+    "summary": "Anyone who lives, works (or regularly conducts business), worships, volunteers or attends school in Arizona; immediate family or household of a member; Arizona organizations, businesses and other entities; and Desert Financial employees.",
     "easy_path": "Maricopa County residency alone covers most of metro Phoenix.",
     "anyone_can_join": false,
-    "join_cost": "$25 initial deposit"
+    "join_cost": "$25 minimum balance in a Membership Savings account"
    },
    "products_brief": "Arizona's largest credit union: free checking, member giveback dividends, full lending menu.",
-   "blurb": "Desert Financial is Arizona's hometown giant, known for an annual member giveback that has returned tens of millions in bonus dividends. Broad statewide eligibility and dense Phoenix branch coverage make it the default credit union choice in the Valley.",
+   "blurb": "Desert Financial is Arizona's hometown giant, known for an annual member giveback: it says members have been awarded $122 million over the past 9 years. Eligibility covers all of Arizona.",
    "pros": [
     "Annual member giveback program",
-    "Largest AZ branch network among CUs"
+    "50+ branches statewide"
    ],
    "cons": [
     "Yields are middle-of-pack",
@@ -1315,7 +1319,12 @@
    ],
    "website": "https://www.desertfinancial.com",
    "best_for": "Arizona households",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.desertfinancial.com/",
+    "https://www.desertfinancial.com/en/who-we-are/become-a-member"
+   ]
   },
   {
    "slug": "arkansas-fcu",
@@ -1363,19 +1372,24 @@
     "anyone_can_join": false,
     "join_cost": "$1 minimum deposit"
    },
-   "products_brief": "SoCal community CU and official banking partner of UCLA Athletics; free checking and solid HELOC menu.",
-   "blurb": "Wescom is greater LA's community credit union and the official banking partner of UCLA Athletics, with branches across the Southland. It's a fee-light alternative to the big California banks with a particular strength in home equity lending.",
+   "products_brief": "California credit union and official banking partner of UCLA Athletics; checking, HELOCs and a full lending menu.",
+   "blurb": "Wescom serves members throughout California from 30 branches and is the official banking partner of UCLA Athletics. Anyone who lives, works, worships or attends school in California can join, as can UCLA alumni.",
    "pros": [
-    "Broad LA-area eligibility",
+    "Eligibility covers all of California, plus UCLA alumni anywhere",
     "UCLA partnership perks for Bruins"
    ],
    "cons": [
     "Rates trail online leaders",
-    "SoCal-only footprint"
+    "Branches are in California only"
    ],
    "website": "https://www.wescom.org",
-   "best_for": "Greater Los Angeles residents",
-   "categories": []
+   "best_for": "California residents and UCLA alumni",
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.wescom.org/about-us/membership",
+    "https://www.wescom.org/About-Us"
+   ]
   },
   {
    "slug": "redwood",
@@ -1427,12 +1441,12 @@
    "charter": "state",
    "ncua_charter": 68671,
    "fom": {
-    "summary": "Anyone who lives, works, worships, or attends school in most of Colorado's Front Range and beyond, plus family of members.",
-    "easy_path": "Most Coloradans qualify by county residency.",
+    "summary": "Anyone who lives, works, worships or attends school in 25 listed Colorado counties (Jefferson, Denver, Arapahoe, Douglas, Teller, El Paso, Fremont, Pueblo, Elbert, Adams, Weld, Broomfield, Boulder, Larimer, Huerfano, Custer, Otero, Las Animas, Alamosa, Costilla, Crowley, Saguache, Rio Grande, Conejos and Mineral); businesses in those counties; civilian and military personnel of the Colorado Air and Army National Guard and those associated with Buckley Space Force Base; and family members of Wings members.",
+    "easy_path": "Living, working, worshiping or attending school in one of 25 Colorado counties qualifies you.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
-   "products_brief": "Colorado's largest credit union: free checking, broad branch network, strong mortgage desk.",
+   "products_brief": "Colorado Springs-based credit union, now part of Wings Credit Union, with checking, mortgages and a broad Colorado branch network.",
    "blurb": "Ent has grown from its Air Force roots in Colorado Springs into the state's largest credit union, with eligibility covering most of populated Colorado. Free checking and a serious mortgage operation make it the default Front Range comparison. Ent merged with Minnesota's Wings Credit Union on January 1, 2026; the combined credit union operates as Wings Credit Union, doing business as Ent in Colorado.",
    "pros": [
     "Statewide-scale eligibility and branches",
@@ -1448,7 +1462,13 @@
    "see_also": {
     "slug": "wings-financial",
     "text": "Ent is now Wings Credit Union. See our Wings Credit Union review"
-   }
+   },
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.ent.com/",
+    "https://www.ent.com/merger-hub/",
+    "https://www.ent.com/about-us/who-we-serve/communities-we-serve/"
+   ]
   },
   {
    "slug": "bellco",
@@ -1464,7 +1484,7 @@
     "summary": "Anyone who lives or works in listed Colorado counties, family of members, and Select Employee Group employees; people outside Colorado can join by becoming a member of the Bellco Foundation (501(c)(3)).",
     "easy_path": "Denver metro residency qualifies you outright.",
     "anyone_can_join": true,
-    "join_cost": "$1 membership share; out-of-state applicants join via the Bellco Foundation and Bellco makes the one-time $5 contribution for you"
+    "join_cost": "$1.00 share balance; out-of-state applicants join via the Bellco Foundation (contribution amount not stated)"
    },
    "products_brief": "Denver-metro stalwart with strong HELOCs, free checking, and frequent CD specials.",
    "blurb": "Bellco is metro Denver's longtime credit union, dating to the Bell System era, and competes hardest on home equity lending and certificate promotions. A practical big-CU alternative to Colorado's banks.",
@@ -1478,7 +1498,12 @@
    ],
    "website": "https://www.bellco.org",
    "best_for": "Denver metro homeowners",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.bellco.org/open-an-account/become-a-member/",
+    "https://www.bellco.org/open-an-account/membership-faqs/"
+   ]
   },
   {
    "slug": "american-eagle",
@@ -1530,13 +1555,13 @@
    "charter": "federal",
    "ncua_charter": 13919,
    "fom": {
-    "summary": "Live, work or worship in designated Delaware areas (Georgetown, Milford, Newark, Wilmington, West Dover), State of Delaware employees, Select Employer Groups, family/household of members; any resident of Delaware or adjacent MD/PA border counties can join via a Del-One Foundation contribution.",
+    "summary": "Live, work, worship or attend school in designated Delaware areas (Georgetown, Milford, Newark, Wilmington, West Dover), State of Delaware employees, Select Employer Groups, family/household of members; any resident of Delaware or adjacent MD/PA border counties can join via a Del-One Foundation contribution.",
     "easy_path": "Any Delaware resident (or resident of bordering MD/PA counties) can join by contributing to the Del-One Foundation.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "Delaware's statewide credit union with free checking and community-bank feel.",
-   "blurb": "Del-One is open to any Delawarean (and residents of bordering Maryland and Pennsylvania counties) — directly in its core towns, or through a Del-One Foundation contribution — and offers the classic small-CU package: free checking, fair loans, and branch staff who know your name. The leading credit union option in a bank-dominated state.",
+   "blurb": "Del-One is open to any Delawarean (and residents of bordering Maryland and Pennsylvania counties) — directly in its core towns, or through a Del-One Foundation contribution — and offers the classic small-CU package: free checking, fair loans, and branch staff who know your name.",
    "pros": [
     "Open to every Delaware resident",
     "Genuine community-scale service"
@@ -1547,7 +1572,13 @@
    ],
    "website": "https://www.del-one.org",
    "best_for": "Delaware residents",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.del-one.org/",
+    "https://www.del-one.org/become-a-member/",
+    "https://www.del-one.org/del-one-foundation/"
+   ]
   },
   {
    "slug": "fairwinds",
@@ -1577,7 +1608,15 @@
    ],
    "website": "https://www.fairwinds.org",
    "best_for": "Central Floridians",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.fairwinds.org/",
+    "https://www.fairwinds.org/join",
+    "https://www.fairwinds.org/join/personal",
+    "https://www.fairwinds.org/support/knowledge-base/5ce2aa5324c06747be090fc9",
+    "https://www.fairwinds.org/personal/checking-accounts"
+   ]
   },
   {
    "slug": "midflorida",
@@ -1636,10 +1675,10 @@
     "anyone_can_join": false,
     "join_cost": "$25 initial deposit ($100 balance needed to earn the stated APY and avoid a below-minimum fee)"
    },
-   "products_brief": "Middle Georgia's leading CU with annual member rebates and very low fees.",
-   "blurb": "Robins Financial pairs Air Force heritage with one of Georgia's most member-friendly economics: it has paid an annual loan-interest rebate and deposit bonus for decades. For middle Georgia it's the clear cooperative choice.",
+   "products_brief": "Warner Robins-based Georgia CU with an annual member rebate and a 45-county field of membership.",
+   "blurb": "Robins Financial pairs Air Force heritage with an annual Member Rebate: it says it is returning more than $20 million to eligible members, deposited Dec. 8, 2026. Anyone who lives or works in 45 Georgia counties can join.",
    "pros": [
-    "Long-running annual member rebate",
+    "Annual member rebate",
     "Very low fee schedule"
    ],
    "cons": [
@@ -1648,7 +1687,15 @@
    ],
    "website": "https://www.robinsfcu.org",
    "best_for": "Middle Georgia households",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.robinsfcu.org/become-member",
+    "https://www.robinsfcu.org/robins-financial-history",
+    "https://www.robinsfcu.org/savings-accounts",
+    "https://www.robinsfcu.org/member-rebate",
+    "https://www.robinsfcu.org/"
+   ]
   },
   {
    "slug": "georgias-own",
@@ -1662,15 +1709,15 @@
    "ncua_charter": 67390,
    "fom": {
     "summary": "Anyone who lives or works in one of 77 qualifying Georgia counties (including metro Atlanta), employees/retirees of 600+ partner companies, past or present Georgia State University students/employees, members of the Credit Union Impact Foundation, and family of members.",
-    "easy_path": "Most Georgians can qualify via residency or a small association fee.",
+    "easy_path": "Live or work in one of 77 listed Georgia counties.",
     "anyone_can_join": false,
-    "join_cost": "$5 minimum primary savings deposit; Credit Union Impact Foundation path available (fee not stated on CU site)"
+    "join_cost": "$5 minimum primary savings deposit (Credit Union Impact Foundation path listed; its cost is not stated on georgiasown.org)"
    },
-   "products_brief": "Statewide-reach Georgia CU with rewards checking and a broad lending menu.",
-   "blurb": "Georgia's Own stretches credit union access across the state — metro Atlantans qualify by geography and other Georgians through a low-cost association. Rewards checking and competitive HELOCs lead the lineup.",
+   "products_brief": "Georgia CU with All Access and Perks+ checking and a broad lending menu.",
+   "blurb": "Georgia's Own's field of membership covers 77 Georgia counties, plus partner-company employees, the Georgia State University community and members of the Credit Union Impact Foundation. Its checking lineup includes All Access, Perks+, Resolution and Youth accounts.",
    "pros": [
     "Near-statewide eligibility path",
-    "Solid rewards checking"
+    "Perks+ checking with added benefits"
    ],
    "cons": [
     "Top rates require activity hoops",
@@ -1678,7 +1725,14 @@
    ],
    "website": "https://www.georgiasown.org",
    "best_for": "Georgians statewide",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.georgiasown.org/",
+    "https://www.georgiasown.org/about-us/membership",
+    "https://www.georgiasown.org/support/faqs",
+    "https://www.georgiasown.org/pdf/forms/new-account-application.pdf"
+   ]
   },
   {
    "slug": "hawaiiusa",
@@ -1822,7 +1876,11 @@
    ],
    "website": "https://www.cefcu.com",
    "best_for": "Central Illinois borrowers",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.cefcu.com/who-can-join.html"
+   ]
   },
   {
    "slug": "meritrust",
@@ -1876,9 +1934,9 @@
     "join_cost": "$1 minimum deposit"
    },
    "products_brief": "Kansas City's hometown CU with profit-sharing payouts and Chiefs-partnership visibility.",
-   "blurb": "CommunityAmerica is Kansas City's cooperative flagship, famous locally for annual profit-sharing checks to members and its Patrick Mahomes ad campaigns. Kansas City–area residents on both sides of the state line qualify, and anyone else can join through free Friends of Hobbs registration.",
+   "blurb": "CommunityAmerica is Kansas City's cooperative flagship, known locally for its Profit Payout to members, which its board approves each year and which is not guaranteed. Kansas City–area residents on both sides of the state line qualify, and anyone else can join through free Friends of Hobbs registration.",
    "pros": [
-    "Annual profit-sharing payout to members",
+    "Profit Payout to members in years the board approves it",
     "Strong KC-metro branch coverage"
    ],
    "cons": [
@@ -1887,7 +1945,16 @@
    ],
    "website": "https://www.communityamerica.com",
    "best_for": "Kansas City metro households",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.communityamerica.com/",
+    "https://www.communityamerica.com/why-communityamerica/become-a-member",
+    "https://www.communityamerica.com/personal/bank/accounts/savings",
+    "https://www.communityamerica.com/why-communityamerica/profit-payout",
+    "https://www.communityamerica.com/news/national-expansion-through-merger-unify-financial",
+    "https://www.communityamerica.com/more/unify"
+   ]
   },
   {
    "slug": "abound",
@@ -1901,23 +1968,28 @@
    "ncua_charter": 7000,
    "fom": {
     "summary": "Anyone who lives, works, worships, attends school or does regular business in designated Kentucky areas; employees of partner employers; active-duty, Reserve, National Guard, retired military and civil service personnel; and Fort Knox contractors.",
-    "easy_path": "Central Kentucky residency qualifies most in the region.",
+    "easy_path": "Central or southern Kentucky residency in its designated areas qualifies most in the region.",
     "anyone_can_join": false,
     "join_cost": "$5 share deposit + $10 non-refundable membership fee"
    },
-   "products_brief": "Kentucky's largest CU, Fort Knox-born, with strong CDs and military-friendly service.",
-   "blurb": "Formerly Fort Knox Federal, Abound is Kentucky's largest credit union and frequently posts the state's best certificate rates. Its military heritage shows in fee-light accounts and deployment-aware service.",
+   "products_brief": "Fort Knox-area Kentucky CU with certificates and military-friendly service.",
+   "blurb": "Abound serves central and southern Kentucky and the Fort Knox military community, with membership for residents of its designated areas, partner employers, military personnel and Fort Knox contractors.",
    "pros": [
-    "Frequently best-in-Kentucky CD rates",
+    "Military-friendly heritage",
     "Low fees"
    ],
    "cons": [
-    "Central Kentucky footprint",
+    "Central and southern Kentucky footprint",
     "Basic digital tools"
    ],
    "website": "https://www.aboundcu.com",
    "best_for": "Kentucky savers",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.aboundcu.com/",
+    "https://www.aboundcu.com/about/new-membership/become-a-member"
+   ]
   },
   {
    "slug": "pelican-state",
@@ -1974,8 +2046,8 @@
     "anyone_can_join": false,
     "join_cost": "$25 membership share"
    },
-   "products_brief": "Midcoast Maine cooperative with classic community-CU service and fair loans.",
-   "blurb": "Atlantic FCU, born at Brunswick Naval Air Station, serves southern and midcoast Maine with the small-cooperative basics done well: free checking, fair auto loans, and human-scale service.",
+   "products_brief": "Southern Maine cooperative with community-CU service and fair loans.",
+   "blurb": "Atlantic FCU serves Androscoggin, Cumberland, Sagadahoc and York counties in southern Maine with the small-cooperative basics: checking with no monthly maintenance fee, auto loans, and local branches.",
    "pros": [
     "Human-scale Maine service",
     "Fee-light accounts"
@@ -1985,8 +2057,15 @@
     "Rates rarely lead the region"
    ],
    "website": "https://www.atlanticfcu.com",
-   "best_for": "Midcoast Mainers",
-   "categories": []
+   "best_for": "Southern Mainers",
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.atlanticfcu.com/about/join.html",
+    "https://www.atlanticfcu.com/personal/personal-checking/member-checking.html",
+    "https://www.atlanticfcu.com/about/about/about-atlantic-federal-credit-union.html",
+    "https://www.atlanticfcu.com/about/contact/locations-hours.html"
+   ]
   },
   {
    "slug": "secu-maryland",
@@ -2054,7 +2133,15 @@
    ],
    "website": "https://www.andrewsfcu.org",
    "best_for": "Nationwide CD shoppers",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.andrewsfcu.org/",
+    "https://www.andrewsfcu.org/membership",
+    "https://www.andrewsfcu.org/membership/american-consumer-council",
+    "https://www.andrewsfcu.org/savings/base-share-savings",
+    "https://www.andrewsfcu.org/savings/savings-accounts"
+   ]
   },
   {
    "slug": "metro-boston",
@@ -2072,8 +2159,8 @@
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
-   "products_brief": "Greater Boston's largest state-chartered CU with competitive CDs and free checking.",
-   "blurb": "Metro is greater Boston's biggest state-chartered credit union, pairing genuinely competitive certificate rates with free checking in one of America's most expensive banking markets. Metro and Members Plus Credit Union announced their intent to merge on April 2, 2026, with Metro as the continuing credit union; check metrocu.org for whether it has completed.",
+   "products_brief": "Massachusetts state-chartered CU with certificates and checking; Banker & Tradesman readers' #1 credit union in Massachusetts.",
+   "blurb": "Metro says it has been named Massachusetts' #1 credit union two years in a row (Banker & Tradesman), and serves 11 Massachusetts and 5 southern New Hampshire counties. Metro and Members Plus Credit Union announced their intent to merge on April 2, 2026, with Metro as the continuing credit union; check metrocu.org for whether it has completed.",
    "pros": [
     "Competitive Massachusetts CD rates",
     "Free checking in a high-fee market"
@@ -2084,7 +2171,14 @@
    ],
    "website": "https://www.metrocu.org",
    "best_for": "Greater Boston savers",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.metrocu.org/personal/how-do-i-become-a-member",
+    "https://www.metrocu.org/why",
+    "https://www.metrocu.org/assets/files/Articles/MCU-MPCU-Special-Meeting-of-the-Membership-Legal-Notice-10_2026.pdf",
+    "https://www.metrocu.org/assets/files/Merger-Notice-MCU-MPCU.pdf"
+   ]
   },
   {
    "slug": "msufcu",
@@ -2139,13 +2233,13 @@
    "charter": "state",
    "ncua_charter": 61844,
    "fom": {
-    "summary": "Anyone who lives, works, or worships in Michigan's Lower Peninsula or select Florida counties, plus family of members.",
+    "summary": "Anyone who lives, works, or worships in Michigan's Lower Peninsula or in eligible counties across Florida's Tampa Bay, Southwest and Central regions.",
     "easy_path": "Lower Peninsula residency qualifies any Michigander.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
-   "products_brief": "Ford-born CU famous for one of the largest annual cash-back dividends in the industry.",
-   "blurb": "DFCU Financial, born at Ford, pays members a special patronage dividend — a cash payout that has totaled over half a billion dollars since 2006, among the industry's most generous. Any Lower Peninsula Michigander can join.",
+   "products_brief": "Ford-born CU known for an annual cash-back dividend to members.",
+   "blurb": "DFCU Financial, born at Ford, pays members a special patronage dividend — a cash payout that has totaled over half a billion dollars since 2006. Any Lower Peninsula Michigander can join.",
    "pros": [
     "Long-running annual cash dividend to members",
     "Open to all Lower Peninsula residents"
@@ -2156,7 +2250,15 @@
    ],
    "website": "https://www.dfcufinancial.com",
    "best_for": "Michigan dividend hunters",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.dfcufinancial.com/",
+    "https://www.dfcufinancial.com/member-services/services/membership-eligibility-become-a-member/",
+    "https://www.dfcufinancial.com/member-services/services/cash-back-program/",
+    "https://www.dfcufinancial.com/member-services/learn/faqs/",
+    "https://www.dfcufinancial.com/about/about-dfcu/"
+   ]
   },
   {
    "slug": "wings-financial",
@@ -2186,7 +2288,15 @@
    ],
    "website": "https://www.wingscu.com",
    "best_for": "Twin Cities savers and aviation workers",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.wingscu.com/",
+    "https://www.wingscu.com/join-wings",
+    "https://www.wingscu.com/savings/share-savings",
+    "https://www.wingscu.com/support",
+    "https://www.wingscu.com/newsroom/wings-and-ent-merger-milestone"
+   ]
   },
   {
    "slug": "affinity-plus",
@@ -2204,10 +2314,10 @@
     "anyone_can_join": true,
     "join_cost": "$10 share + $25 one-time Affinity Plus Foundation dues if joining via the foundation"
    },
-   "products_brief": "Member-obsessed Minnesota CU with superb service ratings and full digital banking.",
-   "blurb": "Affinity Plus consistently posts some of the highest member-satisfaction scores of any US financial institution, and a $25 foundation donation lets anyone in the country join. Products are fair across the board; service is the star.",
+   "products_brief": "Minnesota CU with full digital banking and a Foundation dues path to membership.",
+   "blurb": "Affinity Plus is a St. Paul-based Minnesota credit union; anyone not otherwise eligible can join with a one-time $25 dues payment to the Affinity Plus Foundation.",
    "pros": [
-    "Elite member-service reputation",
+    "$25 Foundation dues path if you are not otherwise eligible",
     "Foundation donation path open nationwide"
    ],
    "cons": [
@@ -2216,7 +2326,14 @@
    ],
    "website": "https://www.affinityplus.org",
    "best_for": "Service-first members in Minnesota and beyond",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.affinityplus.org/personal/about-us/membership/become-a-member/eligibility",
+    "https://www.affinityplus.org/personal/about-us/membership/become-a-member",
+    "https://www.affinityplus.org/personal/about-us/affinity-plus-foundation",
+    "https://www.affinityplus.org/docs/default-source/disclosures-agreements/provisional-membership-form.pdf"
+   ]
   },
   {
    "slug": "keesler",
@@ -2234,19 +2351,26 @@
     "anyone_can_join": false,
     "join_cost": "$1 minimum deposit"
    },
-   "products_brief": "Mississippi's largest CU with Gulf Coast dominance and frequent CD specials.",
-   "blurb": "Keesler Federal, rooted at the Biloxi air base, is Mississippi's largest credit union and the Gulf Coast's financial cooperative anchor, known for aggressive certificate specials and military-grade service culture.",
+   "products_brief": "Mississippi's largest CU with branches across Mississippi, Louisiana and Alabama.",
+   "blurb": "Keesler Federal, rooted at the Biloxi air base, is Mississippi's largest credit union by assets (NCUA), serving communities across Mississippi, Louisiana, Alabama and UK RAF bases.",
    "pros": [
-    "Frequent regionally leading CD specials",
-    "Dense Gulf Coast branch coverage"
+    "Certificates and savings alongside checking",
+    "Military and UK RAF base eligibility"
    ],
    "cons": [
-    "South Mississippi/border focus only",
+    "Eligibility limited to listed Mississippi, Louisiana and Alabama areas, partner groups and military",
     "Everyday savings rates are modest"
    ],
    "website": "https://www.kfcu.org",
    "best_for": "Mississippi Gulf Coast households",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.kfcu.org/",
+    "https://www.kfcu.org/membership",
+    "https://www.kfcu.org/about/who-we-are",
+    "https://www.kfcu.org/personal-banking/savings"
+   ]
   },
   {
    "slug": "hope",
@@ -2259,16 +2383,16 @@
    "charter": "federal",
    "ncua_charter": 24829,
    "fom": {
-    "summary": "Individuals and businesses in the Deep South communities HOPE serves (Alabama, Arkansas, Georgia, Louisiana, Mississippi, Tennessee); membership is open to those who join Hope Enterprise Corporation (via the single application), and people outside the service area can join by opening a savings, certificate or money market account.",
+    "summary": "Individuals and businesses in the Deep South communities HOPE serves (Alabama, Arkansas, Georgia, Louisiana, Mississippi and Tennessee); people outside the service area can join by opening a savings, share certificate or money market account.",
     "easy_path": "Anyone can join: a one-time $10 membership fee (of which $5 is a contribution to Hope Enterprise Corporation) opens membership.",
     "anyone_can_join": true,
     "join_cost": "$10 membership fee ($5 of it goes to Hope Enterprise Corporation) + initial deposit"
    },
    "products_brief": "Mission-driven CDFI credit union financing underserved Deep South communities; deposits open nationwide.",
-   "blurb": "Hope is a community-development credit union channeling deposits into Black-majority and underbanked Deep South towns that banks abandoned. Anyone nationwide can join and hold insured savings that funds that mission — impact banking with NCUA protection.",
+   "blurb": "Hope is a community-development credit union serving underserved communities across the Deep South. Anyone nationwide can join and hold insured savings that funds that mission — impact banking with NCUA protection.",
    "pros": [
     "Deposits directly fund underserved communities",
-    "Open nationwide via small association fee"
+    "Open nationwide for savings, certificates and money market accounts ($10 membership fee)"
    ],
    "cons": [
     "Rates are mission-fair, not market-leading",
@@ -2276,7 +2400,11 @@
    ],
    "website": "https://www.hopecu.org",
    "best_for": "Impact-minded savers anywhere",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.hopecu.org/join-now/"
+   ]
   },
   {
    "slug": "together",
@@ -2306,7 +2434,15 @@
    ],
    "website": "https://www.togethercu.org",
    "best_for": "St. Louis metro residents",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.togethercu.org/",
+    "https://www.togethercu.org/join-us/become-a-member/who-can-join",
+    "https://www.togethercu.org/join-us/become-a-member",
+    "https://www.togethercu.org/accounts/checking",
+    "https://www.togethercu.org/join-us/about-together-cu/news-events/detail/why-together-makes-sense"
+   ]
   },
   {
    "slug": "whitefish",
@@ -2356,12 +2492,12 @@
    "charter": "federal",
    "ncua_charter": 28,
    "fom": {
-    "summary": "Anyone who lives, works, worships or attends school in Cass, Dodge, Douglas, Sarpy, Saunders, Lincoln, McPherson or Washington counties (NE) or Harrison, Mills or Pottawattamie counties (IA); employees of listed Grand Island employers; and immediate family/household members.",
+    "summary": "Anyone who lives, works, worships or attends school in Cass, Dodge, Douglas, Sarpy, Saunders, Lincoln, McPherson or Washington counties (NE) or Harrison, Mills or Pottawattamie counties (IA).",
     "easy_path": "Omaha-area residency qualifies you.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
-   "products_brief": "Omaha's leading CU with free checking, solid autos, and business banking.",
+   "products_brief": "Omaha-area CU with free checking, auto loans, and business banking.",
    "blurb": "Centris is greater Omaha's homegrown credit union, a practical full-service alternative to the region's banks with free checking and a growing small-business operation.",
    "pros": [
     "Solid Omaha branch coverage",
@@ -2373,7 +2509,15 @@
    ],
    "website": "https://www.centrisfcu.org",
    "best_for": "Omaha metro households",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.centrisfcu.org/",
+    "https://www.centrisfcu.org/about-us/membership/",
+    "https://www.centrisfcu.org/faq/",
+    "https://www.centrisfcu.org/checking-savings-overview/personal-savings-mm/",
+    "https://www.centrisfcu.org/checking-savings-overview/personal-checking/"
+   ]
   },
   {
    "slug": "greater-nevada",
@@ -2433,7 +2577,7 @@
     "anyone_can_join": true,
     "join_cost": "$5 share deposit; ACC membership free"
    },
-   "products_brief": "Military-focused CU with branches in Germany, 10% deposit-rate match perks, open to all via ACC.",
+   "products_brief": "Military-focused CU with branches in Germany, a higher Service+ Savings rate with qualifying direct deposit, open to all via ACC.",
    "blurb": "Service CU pairs deep military focus — including branches on bases in Germany — with one of the easiest open-membership paths anywhere: a free American Consumer Council membership. Its dividend-boosting direct-deposit perks reward primary banking.",
    "pros": [
     "Free nationwide membership path via ACC",
@@ -2445,7 +2589,15 @@
    ],
    "website": "https://www.servicecu.org",
    "best_for": "Military families and open-membership seekers",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://servicecu.org/about-us/become-a-member/am-i-eligible-to-join-service-credit-union/",
+    "https://servicecu.org/about-us/become-a-member/",
+    "https://servicecu.org/savings/serviceplus/",
+    "https://servicecu.org/bank/checking/dividend-checking/",
+    "https://servicecu.org/locations/kmcc/"
+   ]
   },
   {
    "slug": "st-marys-bank",
@@ -2464,7 +2616,7 @@
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "America's first credit union (1908), still serving New Hampshire with full-service banking.",
-   "blurb": "St. Mary's Bank is, despite the name, a credit union — the very first one chartered in the United States, founded 1908 by Manchester millworkers. Today it's a full-service New Hampshire cooperative with a museum's worth of history and a modern product shelf. Membership is open to anyone with a $5 membership share.",
+   "blurb": "St. Mary's Bank is, despite the name, a credit union — organized in 1908 by Monsignor Pierre Hevey, pastor of Sainte-Marie's parish in Manchester, to help mostly Franco-American mill workers save and borrow; it says it was the first credit union in the United States. Today it's a full-service New Hampshire cooperative. Membership is open to anyone with a $5 membership share.",
    "pros": [
     "Historic institution with deep NH roots",
     "Full-service lineup including business banking"
@@ -2475,7 +2627,13 @@
    ],
    "website": "https://www.stmarysbank.com",
    "best_for": "New Hampshire residents and history buffs",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.stmarysbank.com/",
+    "https://www.stmarysbank.com/for-you/join/become-a-member",
+    "https://www.stmarysbank.com/about-us/who-we-are/our-history"
+   ]
   },
   {
    "slug": "affinity-nj",
@@ -2505,7 +2663,12 @@
    ],
    "website": "https://www.affinityfcu.com",
    "best_for": "New Jersey households and CD shoppers",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.affinityfcu.com/about-us/membership-eligibility",
+    "https://www.affinityfcu.com/faq-questions/affinity-faqs/join-affinity"
+   ]
   },
   {
    "slug": "nusenda",
@@ -2651,7 +2814,13 @@
    ],
    "website": "https://www.hvcu.org",
    "best_for": "Hudson Valley New Yorkers",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.hvcu.org/about-us/membership/",
+    "https://www.hvcu.org/personal/bank/savings-accounts/",
+    "https://www.hvcu.org/personal/bank/checking-accounts/"
+   ]
   },
   {
    "slug": "coastal",
@@ -2705,8 +2874,8 @@
     "anyone_can_join": true,
     "join_cost": "$5 minimum deposit"
    },
-   "products_brief": "Piedmont-region CU across three states with free checking and small-business focus.",
-   "blurb": "Truliant spans the Carolinas' Piedmont into Virginia with a straightforward value proposition: free checking, fair loans, and unusually attentive small-business banking for a credit union its size.",
+   "products_brief": "Piedmont-region CU across three states with fee-waivable checking and small-business focus.",
+   "blurb": "Truliant spans the Carolinas' Piedmont into Virginia with a straightforward value proposition: checking with ways to waive the monthly fee, fair loans, and small-business banking. Truliant says Piedmont Advantage Credit Union members approved a merger with Truliant, which expects to welcome them in 2027.",
    "pros": [
     "Anyone can join free through the American Consumer Council",
     "Good small-business services"
@@ -2717,7 +2886,14 @@
    ],
    "website": "https://www.truliantfcu.org",
    "best_for": "Piedmont Carolinians",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.truliantfcu.org/",
+    "https://www.truliantfcu.org/bank/become-a-member",
+    "https://www.truliantfcu.org/bank/checking-comparison",
+    "https://www.truliantfcu.org/locations"
+   ]
   },
   {
    "slug": "capital-cu-nd",
@@ -2808,19 +2984,24 @@
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
-   "products_brief": "Western Ohio CU repeatedly ranked among America's healthiest, with standout mortgage pricing.",
-   "blurb": "Superior is a small-city Ohio cooperative that keeps landing on national 'best-performing credit union' lists, with mortgage and CD pricing that punches far above its Lima headquarters' weight.",
+   "products_brief": "Lima-based Ohio credit union named #63 best-performing credit union in the U.S. by S&P Global Market Intelligence (April 2026).",
+   "blurb": "Superior keeps landing on national best-performing credit union lists (#63 in the U.S. per S&P Global Market Intelligence in April 2026). Its 33-county field reaches from Lima to Columbus, Cincinnati and Toledo, plus border counties in Kentucky, Indiana and Michigan.",
    "pros": [
-    "Repeatedly top-ranked for financial performance",
-    "Sharp mortgage rates"
+    "Ranked among the best-performing U.S. credit unions",
+    "33-county field across Ohio plus border counties"
    ],
    "cons": [
-    "Western Ohio footprint",
+    "Eligibility limited to its listed counties",
     "Modest digital polish"
    ],
    "website": "https://www.superiorcu.com",
-   "best_for": "Western Ohio homebuyers",
-   "categories": []
+   "best_for": "Western, central and southwest Ohio households",
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.superiorcu.com/about/superior-credit-union/join",
+    "https://www.superiorcu.com/about/news/news/2026/04/30/superior-cu-named--63-best-performing-credit-union-in-us"
+   ]
   },
   {
    "slug": "tinker",
@@ -2833,24 +3014,30 @@
    "charter": "federal",
    "ncua_charter": 24524,
    "fom": {
-    "summary": "Tinker AFB, Vance AFB, National Guard and reserve personnel, employees of thousands of partner groups, anyone who lives or works in qualifying central Oklahoma areas, and family of members. Oklahoma residents can also join through a $10 Oklahoma Jump$tart Coalition membership, and residents of Texas and other areas through a one-time $15 Cornerstone Foundation membership.",
-    "easy_path": "Central Oklahoma residency or employer lists cover most OKC-area residents.",
+    "summary": "Personnel and eligible military and dependents at Tinker AFB, Vance AFB, Army National Guard facilities or Oklahoma Armed Forces Reserve Centers; employees of 3,600 TFCU partner companies and organizations; people who live, work, worship or attend school in eligible areas; employees of eligible cities and counties; students, faculty and employees of eligible schools, colleges and universities; Tribal Nations; and immediate family, household members and surviving spouses of members. Oklahoma residents can also join through a one-time $10 Oklahoma Jump$tart Coalition membership, and Texas residents and other areas through a one-time $15 Cornerstone Foundation membership.",
+    "easy_path": "Any Oklahoma resident can join through a one-time $10 Oklahoma Jump$tart Coalition membership.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
    },
    "products_brief": "Oklahoma's largest credit union, Air Force-born, with statewide-scale branches and fair pricing across the board.",
-   "blurb": "Tinker Federal is Oklahoma's biggest cooperative, anchored to its namesake Air Force base but open to most of central Oklahoma. Members get the classic big-CU bundle: free checking, fair loans, and broad branch access.",
+   "blurb": "Tinker Federal is Oklahoma's biggest cooperative, anchored to its namesake Air Force base but open to any Oklahoma resident through a $10 Oklahoma Jump$tart Coalition membership, with locations throughout Oklahoma and in Texas.",
    "pros": [
-    "Oklahoma's largest CU branch network",
+    "Any Oklahoma resident can join for $10",
     "Military-friendly heritage and service"
    ],
    "cons": [
-    "Central-Oklahoma eligibility focus",
+    "Branches are in Oklahoma and Texas only",
     "Rates are fair, rarely spectacular"
    ],
    "website": "https://www.tinkerfcu.org",
-   "best_for": "Central Oklahomans",
-   "categories": []
+   "best_for": "Oklahomans",
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.tinkerfcu.org/",
+    "https://www.tinkerfcu.org/join-tfcu/",
+    "https://www.tinkerfcu.org/about-us/get-to-know-us/"
+   ]
   },
   {
    "slug": "ttcu",
@@ -2868,8 +3055,8 @@
     "anyone_can_join": true,
     "join_cost": "$12+ one-time TTCU Cares Foundation donation if joining that way (share deposit not stated)"
    },
-   "products_brief": "Tulsa's teacher-born CU, now community-wide, with free checking and education-sector perks.",
-   "blurb": "TTCU grew from Tulsa's teachers into the city's community credit union, keeping education-sector perks while opening to the broader region. A fee-light, locally rooted alternative to Tulsa's banks.",
+   "products_brief": "Tulsa's teacher-born CU with free checking and education-sector perks.",
+   "blurb": "TTCU grew from Tulsa's teachers and still serves 220+ Oklahoma schools, the Oklahoma PTA and affiliated groups; anyone else can qualify through a $12+ donation to the TTCU Cares Foundation.",
    "pros": [
     "Education-sector perks remain strong",
     "Free checking, low fees"
@@ -2880,7 +3067,12 @@
    ],
    "website": "https://www.ttcu.com",
    "best_for": "Oklahoma educators and families; anyone via the TTCU Cares Foundation",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.ttcu.com/about/join/how-to-join",
+    "https://www.ttcu.com/ttcucares"
+   ]
   },
   {
    "slug": "onpoint",
@@ -2898,10 +3090,10 @@
     "anyone_can_join": false,
     "join_cost": "$5 share deposit"
    },
-   "products_brief": "Full-service checking and savings, strong HELOC and mortgage lineup, business banking, and one of the largest branch networks in Oregon.",
-   "blurb": "OnPoint is Oregon's largest credit union and a fixture in the Portland metro, known for branch density (including in-store locations) and consistent local service awards.",
+   "products_brief": "Full-service checking and savings, strong HELOC and mortgage lineup, business banking, and 62 branches in Oregon and SW Washington.",
+   "blurb": "OnPoint is Oregon's largest credit union and a fixture in the Portland metro, with 62 branches in Oregon and SW Washington.",
    "pros": [
-    "Largest branch network in Oregon",
+    "62 branches in Oregon and SW Washington",
     "Competitive HELOC rates",
     "Strong local reputation"
    ],
@@ -2909,9 +3101,15 @@
     "Membership limited to Oregon and four southwest Washington counties",
     "Savings rates middle of the pack"
    ],
-   "website": "onpointcu.com",
+   "website": "https://www.onpointcu.com",
    "best_for": "Oregonians who want a big-bank branch footprint with credit union pricing",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.onpointcu.com/",
+    "https://www.onpointcu.com/become-a-member/",
+    "https://www.onpointcu.com/credit-union-membership/"
+   ]
   },
   {
    "slug": "oregon-community",
@@ -2924,15 +3122,15 @@
    "charter": "state",
    "ncua_charter": 65856,
    "fom": {
-    "summary": "Live in one of 31 listed Oregon counties or anywhere in Washington state (70-county membership area); University of Oregon students/employees/alumni association members; Bi-Mart employees/members and family; State of Oregon employees; immediate family of members.",
+    "summary": "Live in one of 31 listed Oregon counties or anywhere in Washington state (70-county membership area); University of Oregon students/employees/alumni association members; Bi-Mart employees/members and family; State of Oregon employees; immediate family members of an OCCU member or of someone living in the membership area.",
     "easy_path": "Residency in most Oregon counties or anywhere in Washington qualifies; Bi-Mart membership is another route.",
     "anyone_can_join": false,
     "join_cost": "$5 share deposit"
    },
-   "products_brief": "Checking with no monthly fees, auto loans (a major indirect lender in the state), credit cards, and mortgages.",
-   "blurb": "OCCU is a major auto lender in the Pacific Northwest and keeps fees low across its everyday accounts.",
+   "products_brief": "Checking with no monthly fees, auto loans, credit cards, and mortgages.",
+   "blurb": "OCCU offers auto loans, checking with no monthly fees, credit cards and mortgages to residents of 31 Oregon counties and all of Washington.",
    "pros": [
-    "Very competitive auto loan rates",
+    "Auto loans, including through dealers",
     "Free checking",
     "Eligibility in 31 Oregon counties and all of Washington"
    ],
@@ -2940,10 +3138,17 @@
     "Branches concentrated in western Oregon",
     "Limited presence outside OR"
    ],
-   "website": "myoccu.org",
+   "website": "https://myoccu.org",
    "best_for": "Oregon car buyers and fee-averse checking customers",
    "categories": [
     "auto-loans"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://myoccu.org/",
+    "https://myoccu.org/membership",
+    "https://myoccu.org/membership/become-a-member",
+    "https://myoccu.org/personal/checking"
    ]
   },
   {
@@ -3060,6 +3265,11 @@
    "best_for": "Philadelphia-area savers chasing CD specials",
    "categories": [
     "cd-rates"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.citadelbanking.com/about-citadel/membership-requirements",
+    "https://www.citadelbanking.com/news-and-events/news/citadel-credit-union-completes-charter-conversion-to-broaden-access-and-support-responsible-growth"
    ]
   },
   {
@@ -3073,7 +3283,7 @@
    "charter": "federal",
    "ncua_charter": 5621,
    "fom": {
-    "summary": "Employees of 800+ workplace partners, residents of certain Philadelphia-area communities — or anyone who joins the Kids-N-Hope Foundation.",
+    "summary": "Employees of 800+ workplace partners; people who, or whose immediate relative, live, work, worship or attend school in the City of Philadelphia or specific portions of 16 nearby communities; immediate family of employees or members; household members of members — or anyone who joins the Kids-N-Hope Foundation with a one-time minimum $5 donation.",
     "easy_path": "Make a one-time minimum $5 donation to the Kids-N-Hope Foundation.",
     "anyone_can_join": true,
     "join_cost": "$5 minimum one-time Kids-N-Hope Foundation donation (share deposit not stated)"
@@ -3089,11 +3299,19 @@
     "Branches only in greater Philadelphia",
     "App is serviceable, not standout"
    ],
-   "website": "americanheritagecu.org",
+   "website": "https://www.americanheritagecu.org",
    "best_for": "Rate shoppers anywhere in the US looking for an easy-membership CU",
    "categories": [
     "savings",
     "nationwide"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.americanheritagecu.org/",
+    "https://www.americanheritagecu.org/open-an-account",
+    "https://www.americanheritagecu.org/faq",
+    "https://www.americanheritagecu.org/accounts/savings-account",
+    "https://www.americanheritagecu.org/about-us/workplace-partner-program"
    ]
   },
   {
@@ -3165,6 +3383,15 @@
    "best_for": "Carolina borrowers prioritizing rate over app polish",
    "categories": [
     "auto-loans"
+   ],
+   "verified_date": null,
+   "sources": [
+    "https://www.foundersfcu.com/benefits-membership",
+    "https://www.foundersfcu.com/founders-locations-county",
+    "https://www.foundersfcu.com/founders-difference",
+    "https://www.foundersfcu.com/savings-accounts",
+    "https://www.foundersfcu.com/truth-savings-rates-and-fees-schedule",
+    "https://www.foundersfcu.com/become-a-business-partner"
    ]
   },
   {
@@ -3264,7 +3491,7 @@
     "join_cost": "$1 deposit to open the Membership Account"
    },
    "products_brief": "Full-service banking born out of the Oak Ridge National Laboratory community: checking, mortgages, auto loans, and business accounts.",
-   "blurb": "Founded for Manhattan Project-era lab workers, ORNL FCU now serves a 19-county swath of East Tennessee with full-service banking.",
+   "blurb": "Serving East Tennessee since 1948, ORNL FCU now serves a 19-county swath of East Tennessee with full-service banking.",
    "pros": [
     "19-county eligibility",
     "Strong mortgage lineup",
@@ -3274,9 +3501,16 @@
     "East TN only",
     "Branch hours vary by location"
    ],
-   "website": "ornlfcu.com",
+   "website": "https://www.ornlfcu.com",
    "best_for": "Knoxville and Oak Ridge-area households",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.ornlfcu.com/",
+    "https://ornlfcu.com/join-today",
+    "https://ornlfcu.com/personal/savings/membership-account",
+    "https://ornlfcu.com/learn/about-credit-unions"
+   ]
   },
   {
    "slug": "university-fcu",
@@ -3289,29 +3523,38 @@
    "charter": "federal",
    "ncua_charter": 1367,
    "fom": {
-    "summary": "UT Austin students/alumni/staff, employees of hundreds of partner groups, and residents of the Austin and Galveston areas.",
+    "summary": "Students, alumni and employees of listed schools and employers (including UT Austin, Texas State, Austin Community College, UTMB, Galveston College and Texas A&M Galveston), or anyone who joins the American Consumer Council through UFCU for free.",
     "easy_path": "Join through the American Consumer Council for free (UFCU handles enrollment).",
     "anyone_can_join": false,
     "join_cost": "$1 minimum deposit to the basic savings account"
    },
    "products_brief": "Free checking, strong auto lending, mortgages tuned to the Austin market, and university-adjacent perks.",
-   "blurb": "UFCU is Austin's hometown credit union, with deep University of Texas ties and a big share of the local auto loan market. On October 13, 2026, UFCU announced an agreement to combine with MSU Federal Credit Union (MSUFCU), expected in summer 2027 pending regulatory and member approval; UFCU says members see no immediate changes.",
+   "blurb": "UFCU is Austin's hometown credit union, with deep University of Texas ties. On October 13, 2026, UFCU announced an agreement to combine with MSU Federal Credit Union (MSUFCU), expected in summer 2027 pending regulatory and member approval; UFCU says members see no immediate changes.",
    "pros": [
     "Strong Austin branch coverage",
     "Competitive auto rates",
     "UT community perks"
    ],
    "cons": [
-    "Eligibility centered on Austin/Galveston",
+    "Eligibility centered on listed schools and employers",
     "Deposit rates mid-tier"
    ],
-   "website": "ufcu.org",
+   "website": "https://ufcu.org",
    "best_for": "Austinites and the UT community",
    "categories": [],
    "see_also": {
     "slug": "msufcu",
     "text": "Merging with MSUFCU in 2027. See our MSUFCU profile"
-   }
+   },
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://ufcu.org/",
+    "https://ufcu.org/about",
+    "https://ufcu.org/open-account",
+    "https://ufcu.org/personal/savings/savings",
+    "https://ufcu.org/about/news/detail/news/2024/10/30/ufcu-lowers-minimum-balance-requirement-for-savings-accounts",
+    "https://ufcu.org/docs/default-source/legal/bylaws.pdf"
+   ]
   },
   {
    "slug": "credit-human",
@@ -3329,10 +3572,10 @@
     "anyone_can_join": true,
     "join_cost": "$5 share deposit (ACC fee paid by Credit Human)"
    },
-   "products_brief": "Checking and savings, CDs that often lead Texas rate tables, and a national manufactured-housing lending program.",
-   "blurb": "Credit Human (formerly SACU) pairs San Antonio retail banking with one of the country's largest manufactured-home lending operations.",
+   "products_brief": "Checking and savings, certificates, and a national manufactured-housing lending program.",
+   "blurb": "Credit Human (formerly SACU) pairs San Antonio retail banking with a nationwide manufactured-home lending program it has run since 2002.",
    "pros": [
-    "Often chart-topping CD rates",
+    "Certificates and savings alongside checking",
     "Manufactured-housing lending specialist",
     "Mission-driven brand"
    ],
@@ -3340,11 +3583,18 @@
     "Branches mostly in San Antonio",
     "Smaller branch network"
    ],
-   "website": "credithuman.com",
+   "website": "https://www.credithuman.com",
    "best_for": "San Antonio savers and manufactured-home buyers nationwide",
    "categories": [
     "cd-rates",
     "small-business"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.credithuman.com/join-credit-human",
+    "https://www.credithuman.com/field-of-membership-map",
+    "https://credithuman.com/about-us/",
+    "https://mhlending.credithuman.com/about-us/"
    ]
   },
   {
@@ -3359,11 +3609,11 @@
    "ncua_charter": 23957,
    "fom": {
     "summary": "Employees and retirees of the air transportation industry and their family members.",
-    "easy_path": "Any air-transport-industry connection — airlines, airports, aviation contractors — qualifies.",
+    "easy_path": "Working for a company with a direct relationship with airlines or airports (airplane manufacturers and defense companies are excluded) or being retired from one, or being family of an eligible member.",
     "anyone_can_join": false,
     "join_cost": "$5 share deposit + one-time $1 membership fee"
    },
-   "products_brief": "Priority checking, strong CD ladder options, auto loans, and branches in dozens of US airports.",
+   "products_brief": "Priority checking, strong CD ladder options, auto loans, and branches in most major US airports.",
    "blurb": "AA Credit Union serves the whole air transportation industry, not just American Airlines, with branches inside major airports and consistently solid CD rates.",
    "pros": [
     "Industry-wide (not just AA) eligibility",
@@ -3374,9 +3624,16 @@
     "Must have aviation connection",
     "Branches inconvenient for non-travelers"
    ],
-   "website": "aacreditunion.org",
+   "website": "https://www.aacreditunion.org",
    "best_for": "Anyone working in or retired from aviation",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.aacreditunion.org/",
+    "https://www.aacreditunion.org/membership/",
+    "https://www.aacreditunion.org/membership/why-the-credit-union/",
+    "https://www.aacreditunion.org/about-us/"
+   ]
   },
   {
    "slug": "goldenwest",
@@ -3407,7 +3664,14 @@
    ],
    "website": "gwcu.org",
    "best_for": "Utah households that want banking and insurance under one roof",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.gwcu.org/membership/eligibility",
+    "https://www.gwcu.org/accounts/savings",
+    "https://www.gwcu.org/about/news/merger-approved-for-goldenwest-and-ascent-credit-unions",
+    "https://www.gwcu.org/about/news/ascent-credit-union-completes-systems-integration-with-goldenwest-becomes-weber-state-credit-union"
+   ]
   },
   {
    "slug": "new-england-fcu",
@@ -3420,16 +3684,16 @@
    "charter": "federal",
    "ncua_charter": 19263,
    "fom": {
-    "summary": "Employees of select employer groups (e.g. State of Vermont, Vermont colleges and nonprofits, IBM in ME/MA/RI/VT/parts of CT), members of listed organizations (e.g. Vermont General Assembly, Washington Electric Cooperative), and family/household of members, or anyone through a complimentary American Consumer Council membership.",
+    "summary": "Employees of select employer groups (e.g. State of Vermont, Vermont colleges and nonprofits, IBM in ME/MA/RI/VT/Hartford or Litchfield counties in CT), members of listed organizations (e.g. Vermont General Assembly, Washington Electric Cooperative), and family/household of members, or anyone through a complimentary American Consumer Council membership.",
     "easy_path": "Complimentary American Consumer Council membership (EastRise pays the first-year fee) makes anyone eligible.",
     "anyone_can_join": true,
     "join_cost": "$5 share deposit"
    },
-   "products_brief": "Vermont's dominant mortgage lender among CUs, plus checking, savings, and auto loans.",
-   "blurb": "EastRise — the combined NEFCU and VSECU under a new name — is Vermont's largest credit union and a leading mortgage lender in the state. Anyone can join through a complimentary American Consumer Council membership.",
+   "products_brief": "Vermont credit union with mortgages, checking, savings, and auto loans.",
+   "blurb": "EastRise — the combined NEFCU and VSECU under a new name — is Vermont's largest credit union. Anyone can join through a complimentary American Consumer Council membership.",
    "pros": [
     "Vermont's largest CU",
-    "Mortgage lending strength",
+    "Mortgage lending",
     "Anyone can join via a free ACC membership"
    ],
    "cons": [
@@ -3440,6 +3704,14 @@
    "best_for": "Vermonters, especially homebuyers",
    "categories": [
     "mortgages"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.eastrise.com/",
+    "https://www.eastrise.com/open-account/",
+    "https://www.eastrise.com/about/eastrise/",
+    "https://www.eastrise.com/personal/savings-accounts/",
+    "https://www.eastrise.com/press-releases/eastrise-credit-union-names-robert-miller-president-and-chief-executive-officer/"
    ]
   },
   {
@@ -3453,26 +3725,35 @@
    "charter": "federal",
    "ncua_charter": 1261,
    "fom": {
-    "summary": "Open to anyone, with no military, residency, or occupational requirements.",
+    "summary": "Open to anyone: no occupational or affiliation requirements and no military affiliation required.",
     "easy_path": "No eligibility requirements: anyone can join with a $5 opening deposit.",
     "anyone_can_join": true,
     "join_cost": "$5 share deposit"
    },
    "products_brief": "High-yield savings tiers, frequent CD specials, free checking, and Hampton Roads branch coverage.",
-   "blurb": "Born alongside NASA's Langley laboratory, Langley FCU is a Hampton Roads anchor that frequently posts strong savings and CD specials. Membership is now open to anyone, with no military, residency, or occupational requirement.",
+   "blurb": "Founded in 1936 by 25 employees of the National Advisory Committee for Aeronautics (NACA), NASA's predecessor, Langley is based in Hampton Roads and operates 21 branches across Virginia and North Carolina. Membership is open to anyone, with no occupational, affiliation or military requirement.",
    "pros": [
     "Frequent rate specials",
     "Free checking",
-    "NASA-era heritage"
+    "NACA heritage dating to 1936"
    ],
    "cons": [
-    "Branches mostly in Hampton Roads",
+    "Branches mostly in Hampton Roads, with a few in central Virginia and North Carolina",
     "Out-of-area service is thin"
    ],
-   "website": "langleyfcu.org",
+   "website": "https://www.langleyfcu.org",
    "best_for": "Hampton Roads savers",
    "categories": [
     "cd-rates"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.langleyfcu.org/",
+    "https://www.langleyfcu.org/become-a-member",
+    "https://www.langleyfcu.org/join",
+    "https://www.langleyfcu.org/why-langley",
+    "https://www.langleyfcu.org/press/facts",
+    "https://www.langleyfcu.org/locations/"
    ]
   },
   {
@@ -3546,6 +3827,11 @@
    "best_for": "Washingtonians outside BECU's orbit",
    "categories": [
     "checking"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://wsecu.org/join-wsecu",
+    "https://wsecu.org/checking-and-savings/savings"
    ]
   },
   {
@@ -3559,15 +3845,15 @@
    "charter": "state",
    "ncua_charter": 68203,
    "fom": {
-    "summary": "Live, work, worship, or attend college in Washington state, North Idaho (8 counties) or Eastern Oregon (14 counties); relatives of eligible people; or employees of STCU Community Business Partners.",
+    "summary": "Live, work, worship or attend school or college in Washington state, North Idaho (Benewah, Bonner, Boundary, Kootenai, Latah, Lewis, Nez Perce and Shoshone counties) or Eastern Oregon (14 listed counties); relatives of eligible people; students under 18 or attending college in Washington or those North Idaho counties; or employees of STCU Community Business Partners.",
     "easy_path": "Broad Inland Northwest eligibility.",
     "anyone_can_join": false,
-    "join_cost": "$10 one-time membership fee (adults 18+), $5 for students 18+; no fee if you join online, are under 18, or are an employed educator"
+    "join_cost": "$10 one-time membership fee (adults 18+), $5 for students 18+; no fee if you join online, are under 18, are an employed educator, or work for an STCU Community Business Partner"
    },
-   "products_brief": "Free checking, strong auto and home lending, and the dominant branch network in the Spokane region.",
-   "blurb": "Spokane Teachers Credit Union outgrew its name decades ago and is now the Inland Northwest's largest financial cooperative.",
+   "products_brief": "Free checking, strong auto and home lending, and branches across the Inland Northwest.",
+   "blurb": "Spokane Teachers Credit Union outgrew its name decades ago and now calls itself the No. 1 credit union in the Inland Northwest.",
    "pros": [
-    "Dominant in Spokane/North Idaho",
+    "Branches across Spokane and North Idaho",
     "Free checking",
     "Consistent service ratings"
    ],
@@ -3577,7 +3863,15 @@
    ],
    "website": "stcu.org",
    "best_for": "Spokane and North Idaho residents",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://stcu.org/",
+    "https://stcu.org/here-for-good/about-stcu/membership",
+    "https://stcu.org/support/general-support/membership-support",
+    "https://stcu.org/media/FeeSchedule.pdf",
+    "https://stcu.org/community-bank?cat=1"
+   ]
   },
   {
    "slug": "pioneer-wv",
@@ -3608,7 +3902,11 @@
    ],
    "website": "https://www.pioneerafcu.org",
    "best_for": "Charleston, WV-area households",
-   "categories": []
+   "categories": [],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.pioneerafcu.org/connect/join-pioneer"
+   ]
   },
   {
    "slug": "landmark",
@@ -3626,21 +3924,27 @@
     "anyone_can_join": false,
     "join_cost": "$1 share deposit"
    },
-   "products_brief": "Wisconsin's largest CU: premium checking with high-yield tiers, mortgages, auto loans, and 35+ branches.",
-   "blurb": "Landmark is Wisconsin's largest credit union, known for a high-yield premium checking account and a dense Milwaukee-area branch network.",
+   "products_brief": "Wisconsin CU with premium checking with high-yield tiers, mortgages, auto loans, and 36 branches.",
+   "blurb": "Landmark was the first Wisconsin credit union to reach $1 billion and later $4 billion in assets, and is known for a high-yield premium checking account. It has 36 branches.",
    "pros": [
     "High-yield checking option",
-    "Largest CU in Wisconsin",
+    "36 branches",
     "Broad regional eligibility"
    ],
    "cons": [
     "Premium checking has activity requirements",
     "Limited to WI/IL region"
    ],
-   "website": "landmarkcu.com",
+   "website": "https://www.landmarkcu.com",
    "best_for": "Milwaukee-area households chasing checking yield",
    "categories": [
     "checking"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://landmarkcu.com/",
+    "https://landmarkcu.com/about-us/",
+    "https://landmarkcu.com/spend-pay/checking/premium-checking/"
    ]
   },
   {
@@ -3675,6 +3979,12 @@
    "categories": [
     "mortgages",
     "small-business"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.summitcreditunion.com/member-support-center/about-summit-and-services/",
+    "https://www.summitcreditunion.com/dei/members/",
+    "https://www.summitcreditunion.com/why-summit/"
    ]
   },
   {
@@ -3689,26 +3999,32 @@
    "ncua_charter": 7361,
    "fom": {
     "summary": "Military/civilian personnel of partner organizations, residents of Wyoming and Colorado communities — or anyone who joins the Blue Foundation.",
-    "easy_path": "A one-time $5 donation to the Blue Foundation makes anyone in the US eligible.",
+    "easy_path": "Support the Blue Foundation as part of the $10 opening deposit; Blue says anyone can join.",
     "anyone_can_join": true,
-    "join_cost": "$5 one-time foundation donation + $5 share deposit"
+    "join_cost": "$10 opening deposit: $5 establishes membership and $5 supports the Blue Foundation"
    },
-   "products_brief": "High-yield accounts that frequently appear on national rate lists, plus checking, auto loans, and mortgages.",
-   "blurb": "Blue FCU, born at Warren Air Force Base, is one of the cheapest anyone-can-join credit unions in the country: a $5 foundation donation opens nationwide membership, and its CD and savings specials often rank nationally.",
+   "products_brief": "Savings and certificates, plus checking, auto loans, and mortgages.",
+   "blurb": "Blue FCU, born at Warren Air Force Base, says anyone can join: a $10 opening deposit establishes membership ($5) and supports the Blue Foundation ($5).",
    "pros": [
-    "Anyone can join for a $5 donation",
-    "Nationally competitive rate specials",
+    "Anyone can join with a $10 opening deposit",
+    "Rate specials on certificates and savings",
     "Strong digital onboarding"
    ],
    "cons": [
     "Branches only in WY/CO",
     "Top rates often promotional"
    ],
-   "website": "bluefcu.com",
+   "website": "https://www.bluefcu.com",
    "best_for": "Rate shoppers anywhere wanting the cheapest open-membership path",
    "categories": [
     "savings",
     "nationwide"
+   ],
+   "verified_date": "2026-12-14",
+   "sources": [
+    "https://www.bluefcu.com/belong/who-can-join/",
+    "https://www.bluefcu.com/join/",
+    "https://www.bluefcu.com/belong/"
    ]
   },
   {
@@ -6783,8 +7099,8 @@
    "hq_city": "Ketchikan",
    "hq_state": "AK",
    "founded": 1963,
-   "members_approx": 14901,
-   "assets_b_approx": 0.25,
+   "members_approx": 14806,
+   "assets_b_approx": 0.27,
    "charter": "federal",
    "ncua_charter": 15523,
    "fom": {
@@ -6794,7 +7110,7 @@
     "join_cost": "$5 minimum deposit to a Savings (Share) Account, held as the Membership Share"
    },
    "products_brief": "Ketchikan, Alaska credit union serving coastal communities from Ketchikan to Kodiak.",
-   "blurb": "Tongass Federal Credit Union is a federal-chartered credit union based in Ketchikan, AK, organized in 1963. It reported 14,901 members and $252 million in assets to the NCUA (June 30, 2026). Membership is open to people who live, work, worship or attend school in Alaska's Southeast and Gulf Coast economic regions.",
+   "blurb": "Tongass Federal Credit Union is a federal-chartered credit union based in Ketchikan, AK, organized in 1963. It reported 14,806 members and $271 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in Alaska's Southeast and Gulf Coast economic regions.",
    "pros": [
     "$5 deposit, held as the Membership Share, makes you a member",
     "Federally insured by the NCUA"
@@ -6809,7 +7125,7 @@
    "sources": [
     "https://www.tongassfcu.com/about/membership/"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "max-cu",
@@ -6845,7 +7161,7 @@
    "sources": [
     "https://www.mymax.com/who-we-serve"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "mil-way",
@@ -6881,7 +7197,7 @@
    "sources": [
     "https://www.milway.org/membership.html"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "vantage-west",
@@ -6917,7 +7233,7 @@
    "sources": [
     "https://vantagewest.org/join-us/"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "mission-fed",
@@ -6953,7 +7269,7 @@
    "sources": [
     "https://www.missionfed.com/membership/"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "cu-of-colorado",
@@ -6967,31 +7283,31 @@
    "charter": "federal",
    "ncua_charter": 24854,
    "fom": {
-    "summary": "Current or retired employees of Colorado state, school district, college, special district and city, town or county governments and listed employers; family of eligible people or of members; and anyone who joins the Credit Union of Colorado Foundation (open to Colorado residents and Colorado businesses) with a $10 donation.",
-    "easy_path": "Colorado residents can join the Credit Union of Colorado Foundation with a $10 donation.",
-    "anyone_can_join": false,
+    "summary": "Current or retired employees of Colorado state, school district, college, special district and city, town or county governments and listed employers; family of eligible people or of members; and anyone who joins the Credit Union of Colorado Foundation, which is open to anyone who resides in or has their principal place of business in the U.S. or its territories, with a minimum $10 donation.",
+    "easy_path": "Anyone in the U.S. can join the Credit Union of Colorado Foundation with a minimum $10 donation.",
+    "anyone_can_join": true,
     "join_cost": "$5 initial deposit ($10 minimum Foundation donation if joining that way)"
    },
-   "products_brief": "Denver credit union for Colorado public employees, listed employers and Colorado residents through its Foundation.",
-   "blurb": "Credit Union of Colorado is a federal-chartered credit union based in Denver, CO, organized in 1934. It reported 171,255 members and $2.6 billion in assets to the NCUA (June 30, 2026). Membership is open to current and retired employees of its employee groups, including Colorado state and local government and schools, their families, and Colorado residents who join the Credit Union of Colorado Foundation with a $10 donation.",
+   "products_brief": "Denver credit union for Colorado public employees and listed employers, open to anyone in the U.S. through its Foundation.",
+   "blurb": "Credit Union of Colorado is a federal-chartered credit union based in Denver, CO, organized in 1934. It reported 171,255 members and $2.6 billion in assets to the NCUA (June 30, 2026). Membership is open to current and retired employees of its employee groups, including Colorado state and local government and schools, their families, and anyone in the U.S. who joins the Credit Union of Colorado Foundation with a minimum $10 donation.",
    "pros": [
     "$5 initial deposit",
-    "Colorado residents can join through a $10 Foundation donation",
+    "Anyone in the U.S. can join through a minimum $10 Foundation donation",
     "Family members of members can join",
     "Federally insured by the NCUA"
    ],
    "cons": [
-    "The Foundation route is limited to Colorado residents and Colorado businesses",
-    "No nationwide path to membership"
+    "Joining through the Foundation costs a minimum $10 donation on top of the $5 deposit"
    ],
    "website": "https://www.cuofco.org",
-   "best_for": "Colorado residents and public employees",
+   "best_for": "Colorado public employees, and anyone who joins its Foundation",
    "categories": [],
    "sources": [
     "https://www.cuofco.org/become-member",
-    "https://www.cuofco.org/credit-union-colorado-membership-eligibility"
+    "https://www.cuofco.org/credit-union-colorado-membership-eligibility",
+    "https://www.cuofcofoundation.org/donate"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "sikorsky-financial",
@@ -7028,7 +7344,7 @@
    "sources": [
     "https://www.sikorskycu.org/membership-benefits"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": null
   },
   {
    "slug": "dexsta",
@@ -7063,7 +7379,7 @@
    "sources": [
     "https://www.dexsta.com/open-an-account/"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "grow-financial",
@@ -7101,7 +7417,7 @@
     "https://www.growfinancial.org/membership/membership-perks-eligibility/",
     "https://www.growfinancial.org/contact/faqs/"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "center-parc",
@@ -7137,7 +7453,7 @@
    "sources": [
     "https://www.mycenterparc.com/about-us/membership/"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "hawaiian-financial",
@@ -7154,7 +7470,7 @@
     "summary": "Anyone who lives, works, worships or goes to school on Oahu or in Maui County, plus their spouse, children, siblings, grandparents, grandchildren, adopted children and parents, people related to an eligible member, and people living under the same roof.",
     "easy_path": "Be related to or live with an eligible member.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$5 opening deposit to a regular share account"
    },
    "products_brief": "Honolulu credit union serving Oahu and Maui County.",
    "blurb": "Hawaiian Financial Federal Credit Union is a federal-chartered credit union based in Honolulu, HI, organized in 1936. It reported 51,589 members and $1.1 billion in assets to the NCUA (June 30, 2026). Membership is open to anyone who lives, works, worships or goes to school on Oahu or in Maui County, and to their relatives and household members.",
@@ -7163,16 +7479,17 @@
     "Federally insured by the NCUA"
    ],
    "cons": [
-    "Join cost not stated on its eligibility page",
+    "$1 monthly share fee if the average daily balance is under $100",
     "No nationwide path to membership"
    ],
    "website": "https://www.hificu.com",
    "best_for": "Oahu and Maui County residents",
    "categories": [],
    "sources": [
-    "https://www.hificu.com/eligibility"
+    "https://www.hificu.com/about-us/eligibility",
+    "https://www.hificu.com/accounts/savings/share-account"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "collins-community",
@@ -7245,7 +7562,7 @@
    "sources": [
     "https://capedcu.com/about/become-a-member/"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "credit-union-1-il",
@@ -7254,8 +7571,8 @@
    "hq_city": "Lombard",
    "hq_state": "IL",
    "founded": 1958,
-   "members_approx": 172066,
-   "assets_b_approx": 2.87,
+   "members_approx": 186078,
+   "assets_b_approx": 2.77,
    "charter": "state",
    "ncua_charter": 68727,
    "fom": {
@@ -7265,7 +7582,7 @@
     "join_cost": "$5 one-time membership fee plus $5 initial deposit ($15 total through CU1EDA)"
    },
    "products_brief": "Lombard, Illinois credit union with an association path for people who don't otherwise qualify.",
-   "blurb": "Credit Union 1 is a state-chartered credit union based in Lombard, IL, organized in 1958. It reported 172,066 members and $2.9 billion in assets to the NCUA (June 30, 2026). Its online application determines eligibility, and people who are not otherwise eligible can join through the Credit Union 1 Educational Development Association for a $5 donation.",
+   "blurb": "Credit Union 1 is a state-chartered credit union based in Lombard, IL, organized in 1958. It reported 186,078 members and $2.8 billion in assets to the NCUA (September 30, 2026). Its online application determines eligibility, and people who are not otherwise eligible can join through the Credit Union 1 Educational Development Association for a $5 donation.",
    "pros": [
     "People who are not otherwise eligible can join through CU1EDA for a $5 donation",
     "The online application determines eligibility",
@@ -7284,7 +7601,7 @@
     "https://www.creditunion1.org/about/membership/",
     "https://www.creditunion1.org/media/5v5bftu3/credit_union_1_educational_development_association_disclosure.pdf"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "3rivers",
@@ -7320,7 +7637,7 @@
    "sources": [
     "https://3riversfcu.org/resources/faqs/-in-Categories,faqcategories,member-referral"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "golden-plains",
@@ -7356,7 +7673,7 @@
    "sources": [
     "https://www.gpcu.org/About-Us/Membership/Become-a-Member"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "uk-credit-union",
@@ -7393,7 +7710,7 @@
    "sources": [
     "https://www.ukcreditunion.org/join/become-a-member"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "neighbors-fcu",
@@ -7431,7 +7748,7 @@
    "sources": [
     "https://www.neighborsfcu.org/learn/membership/become-a-member"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "brightbridge",
@@ -7467,7 +7784,7 @@
    "sources": [
     "https://www.brightbridge.com/who-can-join"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "apgfcu",
@@ -7504,7 +7821,7 @@
    "sources": [
     "https://www.apgfcu.com/join-apgfcu.html"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "evergreen-cu",
@@ -7542,7 +7859,7 @@
     "https://www.egcu.org/about/faq.html",
     "https://www.egcu.org/personal/personal-savings/share-savings.html"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "msgcu",
@@ -7578,7 +7895,7 @@
    "sources": [
     "https://www.msgcu.org/join-msgcu"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "magnifi-financial",
@@ -7614,7 +7931,7 @@
    "sources": [
     "https://mymagnifi.org/membership/index.html"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   },
   {
    "slug": "singing-river",
@@ -7650,7 +7967,7 @@
    "sources": [
     "https://www.srfcu.org/about/become-a-member"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-14"
   }
  ]
 }

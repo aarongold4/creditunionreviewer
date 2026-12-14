@@ -30,6 +30,7 @@ WEBSITE_OVERRIDES = {
     68442: "https://www.peopleschoicecreditunion.com",
     3391: "https://www.richlandfederalcreditunion.com",
     61336: "https://www.community-credit-union.org",
+    7573: "https://www.cofcu.org",
 }
 
 # NCUA's call-report CITY field is cut at 15 characters; full names confirmed on mapping.ncua.gov.
@@ -50,7 +51,11 @@ CITY_OVERRIDES = {
 }
 
 # Display-name fixes for NCUA's 35-character, all-caps legal names (keyed by charter).
-NAME_OVERRIDES = {}
+NAME_OVERRIDES = {
+    18550: "RTP Federal Credit Union",
+    68750: "UBI Financial Credit Union",
+    24223: "USF Federal Credit Union",
+}
 # Whole-name fixes keyed by the NCUA CU_NAME string (state-independent).
 LEGAL_OVERRIDES = {
     "SOOPER CU DBA CLIMB CU": "Climb Credit Union",

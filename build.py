@@ -917,6 +917,39 @@ def main():
     _au_count = len(_au)
     _au_left_txt = (", ".join(_au_left_out[:-1]) + " and " + _au_left_out[-1]) if len(_au_left_out) > 1 else "".join(_au_left_out)
 
+    # ---------- Data-driven table for the mortgage-points guide ----------
+    # MORTGAGE_TERMS: the points or fees attached to the 30-year fixed APR we record for each
+    # credit union, read on its own site at MORTGAGE_CHECKED. Only credit unions listed here
+    # appear; the APR always comes from rates.json and drops out if flagged unverified.
+    MORTGAGE_CHECKED = "2026-12-14"
+    MORTGAGE_TERMS = {
+        "navy-federal": ("0.750 points", "The only 30-year fixed row on its rates page"),
+        "golden-1": ("-0.250 points (a credit)", "The only 30-year fixed row; rates as of Dec. 11, 2026"),
+        "consumers": ("0 points", "Rates effective Dec. 11, 2026"),
+        "america-first": ("0.625 points", "No zero-point 30-year row is published"),
+        "security-service": ("0 points", "Power Mortgage row; another 30-year row carries a 1% origination fee"),
+        "connexus": ("1-point origination fee", "The only 30-year row it publishes includes the fee"),
+        "becu": ("0 points", ""),
+        "dcu": ("0 points", ""),
+        "rbfcu": ("0 points, no origination fee", ""),
+        "first-tech": ("0 points", ""),
+    }
+    _mg = sorted((c for c in RATED if c.get("status") != "closed"
+                  and c["slug"] in MORTGAGE_TERMS
+                  and c["rates"].get("mortgage_30_apr") is not None
+                  and "mortgage_30_apr" not in (c["rates"].get("unverified_fields") or [])),
+                 key=lambda c: c["rates"]["mortgage_30_apr"])
+    _mg_rows = "".join(
+        f'<tr><td><a href="../reviews/{_c["slug"]}/index.html">{_c["name"]}</a></td>'
+        f'<td>{_c["rates"]["mortgage_30_apr"]:.3f}%</td>'
+        f'<td>{MORTGAGE_TERMS[_c["slug"]][0]}</td>'
+        f'<td>{MORTGAGE_TERMS[_c["slug"]][1]}</td></tr>' for _c in _mg)
+    MORTGAGE_TABLE = ('<div class="table-wrap"><table><thead><tr><th>Credit union</th><th>30-year fixed APR we record</th>'
+                      '<th>Points or fee in that quote</th><th>Note</th></tr></thead><tbody>'
+                      + _mg_rows + "</tbody></table></div>")
+    _mg_count = len(_mg)
+    _mg_pts = sum(1 for _c in _mg if not MORTGAGE_TERMS[_c["slug"]][0].startswith("0 points"))
+
     simple_pages = {
         "cost-to-join-credit-union": ("What It Costs to Join a Credit Union: Share Deposits, Fees and Donations", True, f"""<p class="lede">Joining a credit union usually costs a few dollars, not a few hundred. But the up-front amount is made of different pieces depending on the credit union: a share deposit you keep, a one-time membership fee you don't, or a small donation to a partner charity or association that makes you eligible in the first place.</p>
 <h2>The three pieces of a join cost</h2>
@@ -939,6 +972,26 @@ def main():
 <p>Yes, at a federally insured credit union. Share accounts are covered by the NCUA's National Credit Union Share Insurance Fund up to $250,000 per share owner, per insured credit union, per ownership category. Fees and donations are payments, not deposits, so they are not insured. See our <a href="../ncua-insurance/index.html">NCUA insurance guide</a>.</p>
 <h2>The bottom line</h2>
 <p>Wherever the table above gives the full amount, the up-front cost is under $50, and much of it is a deposit you keep. A few credit unions don't state every piece (some leave out the share deposit or the membership cost), so check their join pages before you apply. Read the join page for which piece is a fee, which is a donation, and which is your own money. For the full list of open-membership options, see <a href="../anyone-can-join/index.html">credit unions anyone can join</a>.</p>"""),
+        "credit-union-mortgage-points": ("Why Credit Union Mortgage APRs Don't Line Up: Points and Fees, Explained", True, f"""<p class="lede">Two credit unions can advertise 30-year mortgage APRs a few tenths apart and still be quoting very different deals. The difference is usually points: money you pay at closing to get a lower rate. Here is how points work, and which quotes from the big credit unions we track include them.</p>
+<h2>What a point is</h2>
+<p>One discount point costs 1% of the loan amount, paid at closing, in exchange for a lower interest rate. On a $400,000 loan, one point is $4,000. Lenders also quote fractions of a point (0.625 points on that loan is $2,500) and sometimes negative points, which are a credit toward your closing costs in exchange for a slightly higher rate. An origination fee works the same way in the math: it is a percentage of the loan you pay up front.</p>
+<h2>Why the APR moves with points</h2>
+<p>The APR folds the interest rate and certain up-front costs, including points and origination fees, into one yearly figure. So a quote with points shows an APR above its interest rate, and a quote with a credit can show an APR at or below it. That makes the APR a better comparison than the rate alone, but only if you also know what each lender assumed you would pay at closing. Two APRs built on different points are not the same deal.</p>
+<h2>What the big credit unions are quoting</h2>
+<p>We read the 30-year fixed quote on each credit union's own website and re-checked it on {MORTGAGE_CHECKED}. Where a credit union publishes a row with no points and no origination fee, we record that one; where it publishes only rows with points or a fee, we record the row with the fewest. Of the {_mg_count} quotes below, {_mg_pts} include points, a fee or a credit:</p>
+{MORTGAGE_TABLE}
+<p class="note">Advertised mortgage rates assume a specific loan amount, down payment, credit score and property, and they change daily. Your own quote will differ. Credit unions whose 30-year rate we could not read from their own site (some load rates only in a quote tool or by ZIP code) are left out.</p>
+<h2>Should you pay points?</h2>
+<p>Paying points makes sense when you will keep the loan long enough for the lower payment to repay what you spent. Divide the cost of the points by how much they cut your monthly payment to get your break-even month. As an illustration only: if $4,000 in points lowered your payment by $80 a month, you would need 50 months to come out ahead. If you expect to sell or refinance before then, a no-point loan is usually the better deal.</p>
+<ul>
+<li><strong>Ask every lender for the same quote.</strong> Request the rate and APR at zero points, and at one point, for the same loan amount and lock period.</li>
+<li><strong>Read the Loan Estimate.</strong> Points and origination charges appear in section A of the Loan Estimate, so you can compare lenders line by line.</li>
+<li><strong>Watch for credits.</strong> A quote with negative points lowers your cash at closing but leaves you a higher rate for the life of the loan.</li>
+</ul>
+<h2>Can you join?</h2>
+<p>Several of these credit unions have a path anyone in the US can use. See <a href="../anyone-can-join/index.html">credit unions anyone can join</a>, our list of the <a href="../best-credit-unions-for-mortgages/index.html">best credit unions for mortgages</a>, and our <a href="../mortgage-calculator/index.html">mortgage calculator</a>.</p>
+<h2>The bottom line</h2>
+<p>Don't compare mortgage APRs without checking the points behind them. Ask each credit union for a zero-point quote and a quote with points, work out your break-even month, and confirm the current rate on the credit union's own site before you apply.</p>"""),
         "credit-union-auto-loan-rates": ("Credit Union New-Car Loan Rates Right Now: What the Big Names Charge", True, f"""<p class="lede">Credit unions have a reputation for cheap car loans, but the starting rates vary more than most shoppers expect. Here is the lowest new-car APR each of the big credit unions we track advertises on its own website, and what the gap means in dollars.</p>
 <h2>New-car loan rates at {_au_count} large credit unions</h2>
 <p>We read each rate on the credit union's own website and re-checked it on {AUTO_CHECKED}. Each figure is the lowest "as low as" APR the credit union lists for a new vehicle, with the term and conditions it comes with. The payment column is our arithmetic for a $30,000 loan over 60 months at that APR. It puts the rates on one scale, but the floors are not all for the same term, so treat it as a rough guide.</p>
@@ -1171,6 +1224,7 @@ def main():
             "cookies": "Cookie Policy for CreditUnionReviewer.com: the essential, analytics, and advertising cookies we use and how to control them.",
             "disclaimer": "Disclaimer for CreditUnionReviewer.com: not financial advice, rate accuracy, advertiser disclosure, and NCUA insurance notes.",
             "cost-to-join-credit-union": "What it actually costs to join a credit union: share deposits, one-time membership fees, and the donations or association dues behind anyone-can-join paths, with a table for every open-membership credit union we cover.",
+            "credit-union-mortgage-points": "How discount points and origination fees change a mortgage APR, which 30-year quotes at the big credit unions include them, and how to work out whether paying points is worth it.",
             "credit-union-auto-loan-rates": "The lowest new-car loan APR each big credit union advertises on its own site, what a $30,000 loan costs at each rate, and how to get the best rate.",
             "credit-union-rewards-checking": "Which credit unions pay the most on rewards checking, the monthly requirements and balance caps behind each rate, and how to tell whether it is worth it for you.",
             "standard-vs-promo-certificates": "Why the standard certificate at many credit unions pays a fraction of the advertised special, which credit unions we found doing it, and the conditions to check first.",

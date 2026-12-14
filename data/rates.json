@@ -25,7 +25,7 @@
    "cd_60": 4.15,
    "auto_new_apr": 4.19,
    "card_apr_low": 10.49,
-   "mortgage_30_apr": 6.924,
+   "mortgage_30_apr": 6.797,
    "checking_note": "Flagship Checking pays 0.35% APY from $1,500, rising with balance.",
    "unverified_fields": [],
    "cd_special": {
@@ -99,7 +99,7 @@
    "cd_60": 1.15,
    "auto_new_apr": 5.89,
    "card_apr_low": 12.74,
-   "mortgage_30_apr": 7.219,
+   "mortgage_30_apr": 7.193,
    "checking_note": "Free checking with no monthly fee; minimal APY.",
    "unverified_fields": [],
    "cd_special": {
@@ -120,7 +120,7 @@
    "cd_60": 3.55,
    "auto_new_apr": 5.24,
    "card_apr_low": 11.74,
-   "mortgage_30_apr": 6.75,
+   "mortgage_30_apr": 6.637,
    "checking_note": "Premium Checking pays 0.05% APY at its lowest tier, rising with balance.",
    "unverified_fields": [],
    "cd_special": {
@@ -459,7 +459,7 @@
    "cd_60": 3.75,
    "auto_new_apr": 5.19,
    "card_apr_low": null,
-   "mortgage_30_apr": 6.91,
+   "mortgage_30_apr": 7.037,
    "checking_note": "Xtraordinary Checking pays 4.50% APY on balances up to $25,000 (0.25% above that) in months you make 15 debit card purchases or $500 in debit spending, have a $500 direct deposit or ACH deposit, and get eStatements; no dividend in a month you miss.",
    "unverified_fields": [],
    "cd_special": {

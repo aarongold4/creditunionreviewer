@@ -127,13 +127,15 @@
   },
   {
    "id": "mortgage-points-apr",
-   "title": "Why One Credit Union Mortgage Shows Three Different APRs: Points, Explained",
+   "title": "Why Credit Union Mortgage APRs Don't Line Up: Points and Fees, Explained",
    "why_now": "SchoolsFirst's 12/6/2026 rate sheet lists a 30-year fixed at 7.19% APR with 0 points, 7.04% with 1 point and 7.45% with a -1 point credit; Navy Federal, Golden 1 and America First quote APRs with 0.125-0.75 points. Readers comparing our mortgage column need the explainer.",
-   "status": "drafted",
+   "status": "published",
    "added": "2026-12-07",
    "updated": "2026-12-14",
    "draft_pr": "https://github.com/aarongold4/creditunionreviewer/pull/6",
-   "slug": "credit-union-mortgage-points"
+   "slug": "credit-union-mortgage-points",
+   "published": "2026-12-14",
+   "published_url": "https://creditunionreviewer.com/credit-union-mortgage-points/"
   },
   {
    "id": "alliant-vs-penfed-certificates-2026",

@@ -129,9 +129,11 @@
    "id": "mortgage-points-apr",
    "title": "Why One Credit Union Mortgage Shows Three Different APRs: Points, Explained",
    "why_now": "SchoolsFirst's 12/6/2026 rate sheet lists a 30-year fixed at 7.19% APR with 0 points, 7.04% with 1 point and 7.45% with a -1 point credit; Navy Federal, Golden 1 and America First quote APRs with 0.125-0.75 points. Readers comparing our mortgage column need the explainer.",
-   "status": "idea",
+   "status": "drafted",
    "added": "2026-12-07",
-   "updated": "2026-12-07"
+   "updated": "2026-12-14",
+   "draft_pr": "https://github.com/aarongold4/creditunionreviewer/pull/6",
+   "slug": "credit-union-mortgage-points"
   },
   {
    "id": "alliant-vs-penfed-certificates-2026",
@@ -148,6 +150,30 @@
    "status": "idea",
    "added": "2026-12-07",
    "updated": "2026-12-07"
+  },
+  {
+   "id": "year-end-member-rebates",
+   "title": "Credit Unions That Pay You Back: Year-End Rebates, Bonus Dividends and Profit Payouts",
+   "why_now": "December is payout season: Robins Financial says it is returning more than $20 million through its annual Member Rebate (deposited Dec. 8, 2026); DFCU Financial says it has returned more than $511 million over 20 years; Desert Financial says members were awarded $122 million over 9 years; CommunityAmerica's Profit Payout is approved by its board each year and not guaranteed. Each has different eligibility rules.",
+   "status": "idea",
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "certificate-rates-moved-december",
+   "title": "Big Credit Union Certificate Rates Moved This Month: Who Raised, Who Cut",
+   "why_now": "The 2026-12-14 audit found SECU NC's 12-month certificate up from 4.00% to 4.80%, Navy Federal's 5-year up from 3.85% to 4.15%, Mountain America's 60-month at 5.00% on its standard schedule, while Lake Michigan's 36-month fell from 3.70% to 3.35% and its 9-month special ended. rate_history.json now has weekly snapshots to chart the moves.",
+   "status": "idea",
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "relationship-bonus-rates",
+   "title": "Relationship Rates: When a Credit Union Pays More Because You Bank There",
+   "why_now": "Several top rates now hinge on a relationship: Lake Michigan's VIP bonus adds 0.25% to certificates (12-month 4.06% vs 4.31%), BECU's Member Advantage CD and checking rates need Member Advantage accounts, and Navy Federal's Special EasyStart (4.65%) needs checking and direct deposit. Shoppers comparing headline rates miss these conditions.",
+   "status": "idea",
+   "added": "2026-12-14",
+   "updated": "2026-12-14"
   }
  ]
 }

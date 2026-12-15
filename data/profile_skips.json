@@ -118,6 +118,20 @@
    "state": "MO",
    "reason": "No eligibility page on vcu.com: site says only 'Membership eligibility required'; /membership, /join, /eligibility return 404; member agreement refers only to 'field of membership'",
    "date": "2026-12-11"
+  },
+  {
+   "charter": 24927,
+   "name": "Credit Union of New Jersey",
+   "state": "NJ",
+   "reason": "No readable eligibility page: cunj.org/home/home/enroll could not be fetched, and its application page and employer-group form state no eligibility rules",
+   "date": "2026-12-15"
+  },
+  {
+   "charter": 15741,
+   "name": "Trona Valley Community Federal Credit Union",
+   "state": "WY",
+   "reason": "Site says only 'live, work, worship, or study in our field of membership' without naming the area; 2026 bylaws refer to a charter section that is not published",
+   "date": "2026-12-15"
   }
  ]
 }

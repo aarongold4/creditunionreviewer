@@ -132,6 +132,20 @@
    "state": "WY",
    "reason": "Site says only 'live, work, worship, or study in our field of membership' without naming the area; 2026 bylaws refer to a charter section that is not published",
    "date": "2026-12-15"
+  },
+  {
+   "charter": 13737,
+   "name": "Arkansas Best Federal Credit Union",
+   "state": "AR",
+   "reason": "Its about, resources and accounts pages on abfcu.org do not say who can join",
+   "date": "2026-12-16"
+  },
+  {
+   "charter": 68376,
+   "name": "Frontier Credit Union",
+   "state": "ID",
+   "reason": "Its site says only that membership covers 'specific counties' without naming them; the welcome page states no eligibility rules",
+   "date": "2026-12-16"
   }
  ]
 }

@@ -146,6 +146,13 @@
    "state": "ID",
    "reason": "Its site says only that membership covers 'specific counties' without naming them; the welcome page states no eligibility rules",
    "date": "2026-12-16"
+  },
+  {
+   "charter": 24941,
+   "name": "GECU Federal Credit Union",
+   "state": "TX",
+   "reason": "gecu.com pages return no readable text, and its 2023 bylaws only refer to the charter for who can join",
+   "date": "2026-12-17"
   }
  ]
 }

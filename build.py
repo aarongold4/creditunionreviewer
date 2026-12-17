@@ -202,7 +202,7 @@ MATCHUPS = [
      "faqs": [
         {"q": "Can anyone join Navy Federal?", "a": "No. Navy Federal requires a connection to the armed forces, DoD, or a family/household member who is already eligible. If you don't have that tie, PenFed is the closer open-membership alternative."},
         {"q": "Is PenFed as good as Navy Federal?", "a": "For civilians, effectively yes — PenFed offers competitive rates and full-service products to anyone in the US. Navy Federal has a larger member-benefit ecosystem geared to the military community."}]},
-    {"a": "penfed", "b": "alliant", "hint": "The two biggest nationwide, anyone-can-join picks",
+    {"a": "penfed", "b": "alliant", "hint": "Two big nationwide, anyone-can-join picks",
      "intro": "PenFed and Alliant are the two credit unions most often recommended to people who want a great institution without an employer or location requirement. Both let anyone in the US join.",
      "pick_a": "you want a broad product lineup, including mortgages and a full loan menu, plus a physical branch presence in some areas. PenFed is the more traditional full-service option.",
      "pick_b": "you bank entirely online and want a clean digital experience with a consistently high savings rate and no monthly fees. Alliant is built digital-first.",
@@ -921,13 +921,15 @@ def main():
     # MORTGAGE_TERMS: the points or fees attached to the 30-year fixed APR we record for each
     # credit union, read on its own site at MORTGAGE_CHECKED. Only credit unions listed here
     # appear; the APR always comes from rates.json and drops out if flagged unverified.
-    MORTGAGE_CHECKED = "2026-12-14"
+    MORTGAGE_CHECKED = "between December 14 and December 17, 2026"
     MORTGAGE_TERMS = {
         "navy-federal": ("0.750 points", "Conventional 30-year row; its footnote says the quote includes a 1.00% loan origination fee, which may be waived for a 0.25% higher rate"),
         "golden-1": ("0.125 points", "30-year fixed conforming purchase row; no zero-point purchase row; rates as of Dec. 14, 2026"),
         "america-first": ("0.625 points", "No zero-point 30-year row is published"),
-        "becu": ("-0.250 points (a credit)", "No zero-point 30-year conforming row on its rate sheet"),
-        "dcu": ("0 points", "No origination fee shown"),
+        "becu": ("-0.250 points (a credit)", "No zero-point 30-year conforming row on its rate sheet; points read Dec. 14, APR read Dec. 17, 2026"),
+        "dcu": ("0 points", "Purchase row; no origination fee shown"),
+        "rbfcu": ("0 points", "Conventional 30-year row; 0% origination fee"),
+        "consumers": ("0 points", "No origination fee shown"),
         "first-tech": ("0 points", "No origination fee shown"),
     }
     _mg = sorted((c for c in RATED if c.get("status") != "closed"
@@ -978,7 +980,7 @@ def main():
 <h2>Why the APR moves with points</h2>
 <p>The APR folds the interest rate and certain up-front costs, including points and origination fees, into one yearly figure. So a quote with points shows an APR further above its interest rate, and a quote with a lender credit narrows that gap. That makes the APR a better comparison than the rate alone, but only if you also know what each lender assumed you would pay at closing. Two APRs built on different points are not the same deal.</p>
 <h2>What the big credit unions are quoting</h2>
-<p>We read the 30-year fixed quote on each credit union's own website and re-checked it on {MORTGAGE_CHECKED}. Where a credit union publishes a row with no points and no origination fee, we record that one; where it publishes only rows with points or a fee, we record the row with the fewest. Of the {_mg_count} quotes below, {_mg_pts} include points, a fee or a credit:</p>
+<p>We read the 30-year fixed quote on each credit union's own website and re-checked it {MORTGAGE_CHECKED}. Where a credit union publishes a row with no points and no origination fee, we record that one; where it publishes only rows with points or a fee, we record the row with the fewest. Of the {_mg_count} quotes below, {_mg_pts} include points, a fee or a credit:</p>
 {MORTGAGE_TABLE}
 <p class="note">Advertised mortgage rates assume a specific loan amount, down payment, credit score and property, and they change daily. Your own quote will differ. Credit unions whose 30-year rate we could not read from their own site (some load rates only in a quote tool or by ZIP code) are left out.</p>
 <h2>Should you pay points?</h2>

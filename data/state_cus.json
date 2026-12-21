@@ -1,7 +1,7 @@
 {
  "source": "NCUA 5300 Call Report quarterly data",
  "quarter": "2026-09",
- "generated": "2026-12-17",
+ "generated": "2026-12-21",
  "per_state": 15,
  "totals": {
   "TX": 376,
@@ -6506,7 +6506,7 @@
     "founded": 1953,
     "members": 74163,
     "assets": 1570307450,
-    "website": "https://www.vibecu.com"
+    "website": "https://vibecu.com"
    },
    {
     "charter": 68631,

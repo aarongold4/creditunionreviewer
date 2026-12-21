@@ -321,8 +321,10 @@ for c in CUS:
     c["rates"] = RATES.get(c["slug"])
 RATED = [c for c in CUS if c["rates"]]
 # Lowest representative new-auto APR among rated CUs, for the calculator default.
-CALC_DEFAULT_APR = min((c["rates"]["auto_new_apr"] for c in RATED), default=5.49)
-MTG_DEFAULT_APR = min((c["rates"]["mortgage_30_apr"] for c in RATED), default=6.50)
+CALC_DEFAULT_APR = min((c["rates"]["auto_new_apr"] for c in RATED if c["rates"].get("auto_new_apr") is not None
+                        and "auto_new_apr" not in (c["rates"].get("unverified_fields") or [])), default=5.49)
+MTG_DEFAULT_APR = min((c["rates"]["mortgage_30_apr"] for c in RATED if c["rates"].get("mortgage_30_apr") is not None
+                       and "mortgage_30_apr" not in (c["rates"].get("unverified_fields") or [])), default=6.50)
 
 # Rate history layer -> per-CU series + sparkline + trend arrows.
 HIST = json.loads((ROOT / "data" / "rate_history.json").read_text())
@@ -602,8 +604,8 @@ def main():
     }
     render(
         "home.html", "index.html",
-        title="Credit Union Reviewer — Honest Reviews of 100 US Credit Unions (2026)",
-        meta_description="Plain-English reviews of 100 US credit unions: who can actually join, real pros and cons, and the credit unions anyone in America can join. Updated 2026.",
+        title=f"Credit Union Reviewer — Honest Reviews of {len(CUS)} US Credit Unions (2026)",
+        meta_description=f"Plain-English reviews of {len(CUS)} US credit unions: who can actually join, real pros and cons, and the credit unions anyone in America can join. Updated 2026.",
         depth=0, schemas=[home_schema],
         cu_count=len(CUS), acj_count=len(ACJ),
         acj_featured=[c for c in ACJ if c["slug"] in ("penfed", "alliant", "consumers", "blue-fcu")],
@@ -642,7 +644,7 @@ def main():
         {"q": "Is joining a credit union through a charity donation legitimate?",
          "a": "Completely. Federal credit union rules allow membership through affiliated associations, and the donations fund real nonprofits. The credit union usually processes the donation during account opening — it's a standard, regulator-approved practice."},
         {"q": "What's the cheapest credit union anyone can join?",
-         "a": "Blue Federal Credit Union's path is among the cheapest: a one-time $5 donation to the Blue Foundation. Several others, including PenFed, currently require no donation at all — just open a share account."},
+         "a": "Several, including PenFed, require no donation at all — just open a share account with a small deposit. Where a donation is required it is usually small: Blue Federal Credit Union, for example, asks for a $10 opening deposit, of which $5 establishes membership and $5 supports the Blue Foundation."},
         {"q": "Do I have to keep donating to stay a member?",
          "a": "No. The donation is one-time. Once you're a member, you stay a member as long as you keep your share account open (usually a $5 minimum balance), even if you move or change jobs."},
         {"q": "Will joining multiple credit unions hurt my credit?",
@@ -750,7 +752,7 @@ def main():
         url = f"{BASE_URL}/reviews/{cu['slug']}/"
         kind = "Review" if cu["tier"] == "full" else "Review & Profile"
         desc = (f"{cu['name']} review: who can join, rates and products, pros and cons, "
-                f"and NCUA insurance details. {cu['fom']['easy_path']}")[:158]
+                f"and NCUA insurance details. {cu['fom'].get('easy_path') or ''}").strip()[:158]
         render(
             "review.html", path,
             title=f"{cu['name']} {kind} (2026): Membership, Rates, Pros & Cons",
@@ -921,13 +923,13 @@ def main():
     # MORTGAGE_TERMS: the points or fees attached to the 30-year fixed APR we record for each
     # credit union, read on its own site at MORTGAGE_CHECKED. Only credit unions listed here
     # appear; the APR always comes from rates.json and drops out if flagged unverified.
-    MORTGAGE_CHECKED = "between December 14 and December 17, 2026"
+    MORTGAGE_CHECKED = "between December 14 and December 21, 2026"
     MORTGAGE_TERMS = {
         "navy-federal": ("0.750 points", "Conventional 30-year row; its footnote says the quote includes a 1.00% loan origination fee, which may be waived for a 0.25% higher rate"),
-        "golden-1": ("0.125 points", "30-year fixed conforming purchase row; no zero-point purchase row; rates as of Dec. 14, 2026"),
-        "america-first": ("0.625 points", "No zero-point 30-year row is published"),
-        "becu": ("-0.250 points (a credit)", "No zero-point 30-year conforming row on its rate sheet; points read Dec. 14, APR read Dec. 17, 2026"),
-        "dcu": ("0 points", "Purchase row; no origination fee shown"),
+        "golden-1": ("0.125 points", "30-year fixed conforming purchase row; no zero-point purchase row; rates as of Dec. 18, 2026"),
+        "america-first": ("0.375 points", "Lowest-points 30-year row; no zero-point 30-year row is published (rates effective Dec. 18, 2026)"),
+        "becu": ("-0.250 points (a credit)", "No zero-point 30-year conforming row on its rate sheet; points read Dec. 14 (not shown on Dec. 21), APR read Dec. 21, 2026; BECU says its fixed-rate mortgages carry no origination fee"),
+        "dcu": ("-0.125 points (a credit)", "Purchase row; no zero-point purchase row on Dec. 21, 2026"),
         "rbfcu": ("0 points", "Conventional 30-year row; 0% origination fee"),
         "consumers": ("0 points", "No origination fee shown"),
         "first-tech": ("0 points", "No origination fee shown"),
@@ -1326,6 +1328,7 @@ def main():
     render(
         "guides_index.html", "guides/index.html",
         title="Credit Union Roundups & Guides | Credit Union Reviewer",
+        cu_count=len(CUS),
         meta_description="The best credit unions for CDs, auto loans, checking, savings, mortgages, small business, and more — plus our core guides to joining and NCUA insurance.",
         depth=1,
         schemas=[breadcrumb_schema([{"name": "Home", "href": ""},

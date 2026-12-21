@@ -37,7 +37,7 @@
   </table>
   </div>
   {% if cat.key == "cd-rates" %}<p class="table-note">Ranked by standard 12-month certificate rates. "Best special" is the highest promotional certificate each credit union advertised on its own site as of {{ rates_as_of }}; specials often have odd terms, minimums or new-money rules and can end at any time. A dash means we found no special or could not read one on its site.</p>{% endif %}
-  {% if cat.rate_col %}<p class="table-note">Rates as of {{ rates_as_of }}, representative — verify before acting. <a href="../rates/index.html">Full rate tables →</a></p>{% endif %}
+  {% if cat.rate_col %}<p class="table-note">Rates as of {{ rates_as_of }}, checked on each credit union's own site — verify before acting. <a href="../rates/index.html">Full rate tables →</a></p>{% endif %}
 
   {% for cu in picks %}
   <section class="rank-entry" id="{{ cu.slug }}">

@@ -31,7 +31,7 @@ WEBSITE_OVERRIDES = {
     3391: "https://www.richlandfederalcreditunion.com",
     61336: "https://www.community-credit-union.org",
     7573: "https://www.cofcu.org",
-    61522: "https://vibecu.com",  
+    61522: "https://vibecu.com",  # www.vibecu.com returned 404 on 2026-12-21
 }
 
 # NCUA's call-report CITY field is cut at 15 characters; full names confirmed on mapping.ncua.gov.

@@ -148,10 +148,12 @@
   {
    "id": "new-money-certificates",
    "title": "New-Money-Only Certificate Specials: What Counts as 'New Money' at Golden 1, Connexus, Patelco and More",
-   "why_now": "This week's best specials mostly require funds not already on deposit: Golden 1's 11-month 4.35%, Connexus's 15-month 4.90% ($5,000 new money) and Patelco's 7-month 4.25%. Each defines 'new money' differently (Golden 1: not on deposit in the prior 30 days).",
-   "status": "idea",
+   "why_now": "The 2026-12-21 audit re-read every certificate special on the credit unions' own sites: 3 of 12 current specials (Connexus 4.90%, Golden 1 4.35%, Patelco 4.25%) require new money, and each pays 1.15 to 2.15 points more than the same credit union's standard 12-month certificate. The table is generated from rates.json, so it always matches the review pages.",
+   "status": "drafted",
    "added": "2026-12-07",
-   "updated": "2026-12-07"
+   "updated": "2026-12-07",
+   "draft_branch": "draft/new-money-certificates",
+   "drafted": "2026-12-21"
   },
   {
    "id": "year-end-member-rebates",
@@ -176,6 +178,34 @@
    "status": "idea",
    "added": "2026-12-14",
    "updated": "2026-12-14"
+  },
+  {
+   "id": "mortgage-rates-not-published",
+   "title": "Why Some Big Credit Unions Don't Publish Mortgage Rates (and How to Get a Real Quote)",
+   "why_now": "The 2026-12-21 audit found Wright-Patt and Idaho Central publish no 30-year rate (quote tools or loan officers only), and several others hide rates behind widgets or ZIP codes.",
+   "status": "idea",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "credit-union-mergers-2027-watch",
+   "title": "Credit Union Mergers Pending for 2027: Consumers + Scott, UFCU + MSUFCU, Metro + Members Plus",
+   "why_now": "Verified on the credit unions' own sites: Consumers/Scott (expected June 1, 2027), UFCU/MSUFCU (summer 2027, needs UFCU member vote), and Credit Union 1 finishing its MAC FCU conversion Feb. 1, 2027.",
+   "status": "idea",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "free-association-join-paths",
+   "title": "Credit Unions That Pay Your Way In: Free Association and Foundation Memberships",
+   "why_now": "Own-site checks this month confirmed credit unions that cover the association or foundation cost for you (Alliant, Patelco, Lighthouse, Bayer Heritage via ACC, Redstone via its AUSA chapter, ESL); readers can join at no extra cost where those paths apply.",
+   "status": "idea",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "high-yield-savings-at-credit-unions",
+   "title": "Credit Union Savings Accounts That Beat 0.25%: Where the Real Yield Is",
+   "why_now": "The audit found separate higher-yield savings products the base-rate tables miss: Lake Michigan Max Savings 1.75%, DCU Advantage Savings 3.00%, ICCU High-Yield Online Savings 3.40%, Alliant 3.01% (all on their own sites, 2026-12-21).",
+   "status": "idea",
+   "added": "2026-12-21"
   }
  ]
 }

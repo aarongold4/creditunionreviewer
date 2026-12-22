@@ -7,7 +7,7 @@ Build: `python3 build.py`.  Deploy: push to `main` → GitHub Action builds and
 force-pushes `dist/` to the `deploy` branch → Hostinger Git deployment serves it.
 Never edit `dist/` by hand. Never add uppercase `{{TOKEN}}` placeholders — the
 deploy safety check rejects any `{{...}}` in the built site, and site settings
-(ga4_id, gsc_token, bing_token, form_action) live in `data/meta.json`.
+(ga4_id, gsc_token, bing_token) live in `data/meta.json`.
 
 ## Standing rule from Aaron (every session, scheduled or not)
 1. **Check everything systematically.** Every credit union, every rate, every
@@ -68,7 +68,9 @@ human/data re-verification, never for a code or design rebuild.
   anyone in the US. Unstated costs are "Not stated". No superlatives, branch counts or product claims
   the sources don't state. Rebranded CUs: "Brand (NCUA name)" with the brand's site. Unreadable
   pages go to `data/profile_skips.json` (retry after 14 days).
-- `meta.json` — verified_date, affiliate_mode, update_frequency, and the four settings.
+- `meta.json` — verified_date, affiliate_mode, update_frequency, and the three settings.
+- **No forms (2026-12-22):** the contact form was removed after Google Safe Browsing flagged the site as
+  "Deceptive pages". Do not add any form, sign-up or login without Aaron's explicit approval.
 
 ## update.py (what the weekly Action runs)
 Audits freshness + bonus/promo expiry, best-effort rate monitor vs `rate_sources.json`,

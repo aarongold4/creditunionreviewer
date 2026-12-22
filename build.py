@@ -1150,7 +1150,7 @@ def main():
 <p>We don't accept payment for placement in our rankings. We don't let affiliate relationships (disclosed on every page where they exist) influence scores. We don't copy press releases. And we don't pretend to be comprehensive: with over 4,000 credit unions in America, we focus on the 100 most significant and most joinable.</p>
 <h2>Verification and updates</h2>
 <p>Each data page carries a "last verified" date. Rates change weekly at some institutions, so we treat our rate descriptions as directional and always tell you to confirm current numbers before opening an account. Membership requirements, donation amounts, and fee schedules are re-checked on a rolling basis.</p>
-<p>Questions about our process? <a href="../contact/index.html">Contact us</a>.</p>"""),
+<p>See also our <a href="../contact/index.html">contact page</a>.</p>"""),
         "how-we-make-money": ("How We Make Money", True, """
 <p>CreditUnionReviewer.com is reader-supported. Full transparency on how this site pays for itself:</p>
 <h2>Display advertising</h2>
@@ -1170,22 +1170,19 @@ def main():
 </div></div>
 <h2>What we believe</h2>
 <p>Three things. Credit unions are underrated and under-covered. Membership eligibility is far easier than most people assume — and telling people exactly how to get in is the single most useful thing a site like this can do. And honest coverage means saying when a bank is the better choice, which we do.</p>
-<p>See our <a href="../methodology/index.html">methodology</a> and <a href="../how-we-make-money/index.html">how we make money</a> for the details, or <a href="../contact/index.html">get in touch</a>.</p>"""),
+<p>See our <a href="../methodology/index.html">methodology</a> and <a href="../how-we-make-money/index.html">how we make money</a> for the details.</p>"""),
         "contact": ("Contact Us", False, """
-<p>Spotted an outdated rate, a changed membership requirement, or an error in a review? That's exactly the kind of message we want. We read everything, prioritize data corrections, and update pages with a fresh verification date.</p>
-<form class="contact-form" action="{{FORM_ACTION}}" method="POST">
-  <p><label for="name">Name</label><br><input type="text" id="name" name="name" required style="width:100%;padding:0.6rem;border:1px solid var(--line);border-radius:8px;font-family:inherit;"></p>
-  <p><label for="email">Email</label><br><input type="email" id="email" name="email" required style="width:100%;padding:0.6rem;border:1px solid var(--line);border-radius:8px;font-family:inherit;"></p>
-  <p><label for="message">Message</label><br><textarea id="message" name="message" rows="6" required style="width:100%;padding:0.6rem;border:1px solid var(--line);border-radius:8px;font-family:inherit;"></textarea></p>
-  <p><button type="submit" class="btn btn-primary" style="border:none;cursor:pointer;">Send message</button></p>
-</form>
+<p>This site does not currently accept messages. We removed our contact form on December 22, 2026, and there is no form, sign-up or login anywhere on CreditUnionReviewer.com.</p>
+<p><strong>We never ask for personal or account information.</strong> If a page, email or caller claims to be Credit Union Reviewer and asks for your name, password, account number or Social Security number, it is not us.</p>
+<p>Need help with an account or application? Use the phone number or website printed on your card or statement, or look the credit union up in the <a href="https://mapping.ncua.gov/">NCUA's official credit union locator</a>.</p>
+<p>Credit Union Reviewer is an independent publication. We are not a credit union or a bank, and we are not affiliated with the NCUA.</p>
 <p class="note">We can't provide individualized financial advice, account support for any credit union, or assistance with membership applications — contact the institution directly for those.</p>"""),
         "privacy": ("Privacy Policy", False, """
-<p><em>Effective date: June 7, 2026</em></p>
+<p><em>Effective date: December 22, 2026</em></p>
 <p>This Privacy Policy describes how CreditUnionReviewer.com ("we," "us") handles information when you visit this site.</p>
 <h2>Information we collect</h2>
 <p><strong>Analytics data.</strong> We use Google Analytics to understand aggregate site usage: pages visited, approximate location, device type, and referral source. This data is collected via cookies and similar technologies and does not directly identify you.</p>
-<p><strong>Contact form submissions.</strong> If you contact us, we receive the name, email address, and message you provide. We use it only to respond to you.</p>
+<p><strong>No forms.</strong> This site has no contact form, sign-up or login, so we do not collect your name or email address.</p>
 <p><strong>Advertising data.</strong> We use Google AdSense and may use other third-party advertising vendors. <strong>Google and other third-party vendors use cookies to serve ads based on a user's prior visits to this website and other websites.</strong> Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet. These partners have their own privacy policies governing their data use.</p>
 <h2>What we don't collect</h2>
 <p>We never ask for or store financial account numbers, Social Security numbers, or credit information. Any site claiming to be us and requesting such information is fraudulent. When you click through to a credit union or bank, their privacy policy governs from that point.</p>
@@ -1197,7 +1194,7 @@ def main():
 <h2>Children</h2>
 <p>This site is not directed at children under 13, and we do not knowingly collect their information.</p>
 <h2>Changes and contact</h2>
-<p>We may update this policy; the effective date above reflects the latest revision. Questions: use our <a href="../contact/index.html">contact form</a>.</p>"""),
+<p>We may update this policy; the effective date above reflects the latest revision. See our <a href="../contact/index.html">contact page</a>.</p>"""),
         "terms": ("Terms of Use", False, """
 <p><em>Effective date: June 7, 2026</em></p>
 <h2>Acceptance</h2>
@@ -1215,7 +1212,7 @@ def main():
 <h2>Changes</h2>
 <p>We may revise these terms at any time by updating this page. Continued use after changes constitutes acceptance.</p>"""),
         "cookies": ("Cookie Policy", False, """
-<p><em>Effective date: June 7, 2026</em></p>
+<p><em>Effective date: December 22, 2026</em></p>
 <p>This Cookie Policy explains how CreditUnionReviewer.com uses cookies and similar technologies, and how you can control them. It supplements our <a href="../privacy/index.html">Privacy Policy</a>.</p>
 <h2>What cookies are</h2>
 <p>Cookies are small text files a website stores on your device. They let a site remember actions and preferences (like your cookie choice) and help us understand how the site is used. Similar technologies include local storage and pixels.</p>
@@ -1226,7 +1223,7 @@ def main():
 <h2>Your choices</h2>
 <p>You can block or delete cookies in your browser settings. You can opt out of Google Analytics with Google's <a href="https://tools.google.com/dlpage/gaoptout">browser add-on</a>, and opt out of personalized advertising at <a href="https://adssettings.google.com">adssettings.google.com</a> (Google Ads Settings), <a href="https://www.aboutads.info">aboutads.info</a> (Digital Advertising Alliance), and <a href="https://www.youronlinechoices.eu">youronlinechoices.eu</a> (EU). Opting out does not remove ads; it makes them less tailored. See our <a href="../privacy/index.html">Privacy Policy</a> for how Google and other vendors use advertising cookies.</p>
 <h2>Changes</h2>
-<p>We may update this policy; the effective date above reflects the latest revision. Questions: use our <a href="../contact/index.html">contact form</a>.</p>
+<p>We may update this policy; the effective date above reflects the latest revision. See our <a href="../contact/index.html">contact page</a>.</p>
 <p class="note">This is a general, good-faith cookie notice. If you operate in a strict-consent jurisdiction (EU/UK) or your ad network requires a certified consent management platform, pair this with an IAB-TCF-compliant CMP before relying on it for legal compliance.</p>"""),
         "disclaimer": ("Disclaimer", False, """
 <p><em>Effective date: June 7, 2026</em></p>
@@ -1253,24 +1250,13 @@ def main():
     }
 
     for slug, (h1, byline, body) in simple_pages.items():
-        # Fill the contact form action from meta.json; if unset, degrade the form
-        # to a mailto so no dead/placeholder form (or {{TOKEN}}) ships.
-        if "{{FORM_ACTION}}" in body:
-            if FORM_ACTION:
-                body = body.replace("{{FORM_ACTION}}", FORM_ACTION)
-            else:
-                body = body.replace(
-                    '<form class="contact-form" action="{{FORM_ACTION}}" method="POST">',
-                    '<form class="contact-form" action="https://formsubmit.co/el/placeholder" '
-                    'method="POST" onsubmit="return false" aria-disabled="true">')
-                body = body.replace("{{FORM_ACTION}}", "")
         path = f"{slug}/index.html"
         url = f"{BASE_URL}/{slug}/"
         descs = {
             "methodology": "How Credit Union Reviewer evaluates credit unions: the five-factor checklist, verification process, and what money never buys in our rankings.",
             "how-we-make-money": "Full transparency: how CreditUnionReviewer.com earns revenue through ads and affiliate links — and why money never influences our rankings.",
             "about": "About Credit Union Reviewer: independent, plain-English credit union reviews written for members, not banks. Meet the editor and our editorial principles.",
-            "contact": "Contact Credit Union Reviewer — report outdated rates, changed membership requirements, or errors in our reviews.",
+            "contact": "Contact information for Credit Union Reviewer, an independent publication. We have no forms or logins and never ask for personal or account information.",
             "privacy": "Privacy policy for CreditUnionReviewer.com: what we collect, what we never collect, and your choices.",
             "terms": "Terms of use for CreditUnionReviewer.com, including our not-financial-advice and accuracy disclaimers.",
             "cookies": "Cookie Policy for CreditUnionReviewer.com: the essential, analytics, and advertising cookies we use and how to control them.",

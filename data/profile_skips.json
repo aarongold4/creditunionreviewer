@@ -1,55 +1,6 @@
 {
  "skips": [
   {
-   "charter": 17642,
-   "name": "ALL IN Federal Credit Union",
-   "state": "AL",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 68700,
-   "name": "Potlatch No. 1 Financial Credit Union",
-   "state": "ID",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 1682,
-   "name": "Liberty Federal Credit Union",
-   "state": "IN",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 60062,
-   "name": "Credit Union of America",
-   "state": "KS",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 9589,
-   "name": "Barksdale Federal Credit Union",
-   "state": "LA",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 14565,
-   "name": "Maine Savings Federal Credit Union",
-   "state": "ME",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 68536,
-   "name": "Genisys Credit Union",
-   "state": "MI",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
    "charter": 60103,
    "name": "First Community Credit Union",
    "state": "ND",
@@ -153,6 +104,13 @@
    "state": "TX",
    "reason": "gecu.com pages return no readable text, and its 2023 bylaws only refer to the charter for who can join",
    "date": "2026-12-17"
+  },
+  {
+   "charter": 1682,
+   "name": "Liberty Federal Credit Union",
+   "state": "IN",
+   "reason": "No readable eligibility page: libertyfcu.org home, open-an-account, about-us, share-types and the name-change article state no field of membership; the application site accounts.libertyfcu.org could not be fetched",
+   "date": "2026-12-22"
   }
  ]
 }

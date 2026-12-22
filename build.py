@@ -954,6 +954,35 @@ def main():
     _mg_open_sent = (f"Of the credit unions in the table, {_mg_open_txt} {'has' if len(_mg_open) == 1 else 'have'} a membership path anyone in the US can use. See "
                      if _mg_open else "See ")
 
+    # ---------- Data-driven table for the new-money certificates guide ----------
+    # Every row comes from rates.json: a cd_special whose condition (read on the credit union's
+    # own site) says new money is required, re-confirmed within NM_MAX_AGE_DAYS of the rates as-of date.
+    NM_MAX_AGE_DAYS = 14
+    _nm_asof = date.fromisoformat(RATES_AS_OF)
+    _nm = sorted((c for c in RATED if c.get("status") != "closed"
+                  and (c["rates"].get("cd_special") or {}).get("apy") is not None
+                  and "new money" in (c["rates"]["cd_special"].get("condition") or "").lower()
+                  and (_nm_asof - date.fromisoformat(c["rates"]["cd_special"].get("as_of") or "2000-01-01")).days <= NM_MAX_AGE_DAYS),
+                 key=lambda c: -c["rates"]["cd_special"]["apy"])
+    def _nm_std(c):
+        v = c["rates"].get("cd_12")
+        if v is None or "cd_12" in (c["rates"].get("unverified_fields") or []):
+            return "Not confirmed"
+        return f"{v:.2f}%"
+    _nm_rows = "".join(
+        f'<tr><td><a href="../reviews/{_c["slug"]}/index.html">{_c["name"]}</a></td>'
+        f'<td>{_c["rates"]["cd_special"]["apy"]:.2f}%</td>'
+        f'<td>{_c["rates"]["cd_special"]["term"]}</td>'
+        f'<td>{_c["rates"]["cd_special"].get("min_deposit") or "Not stated"}</td>'
+        f'<td>{_c["rates"]["cd_special"]["condition"]}</td>'
+        f'<td>{_nm_std(_c)}</td></tr>' for _c in _nm)
+    NM_TABLE = ('<div class="table-wrap"><table><thead><tr><th>Credit union</th><th>Special APY</th><th>Term</th>'
+                '<th>Minimum</th><th>What the credit union says</th><th>Its standard 12-month APY</th></tr></thead><tbody>'
+                + _nm_rows + "</tbody></table></div>")
+    _nm_count = len(_nm)
+    _nm_specials_total = sum(1 for c in RATED if c.get("status") != "closed" and (c["rates"].get("cd_special") or {}).get("apy") is not None
+                             and (_nm_asof - date.fromisoformat(c["rates"]["cd_special"].get("as_of") or "2000-01-01")).days <= NM_MAX_AGE_DAYS)
+
     simple_pages = {
         "cost-to-join-credit-union": ("What It Costs to Join a Credit Union: Share Deposits, Fees and Donations", True, f"""<p class="lede">Joining a credit union usually costs a few dollars, not a few hundred. But the up-front amount is made of different pieces depending on the credit union: a share deposit you keep, a one-time membership fee you don't, or a small donation to a partner charity or association that makes you eligible in the first place.</p>
 <h2>The three pieces of a join cost</h2>
@@ -976,6 +1005,25 @@ def main():
 <p>Yes, at a federally insured credit union. Share accounts are covered by the NCUA's National Credit Union Share Insurance Fund up to $250,000 per share owner, per insured credit union, per ownership category. Fees and donations are payments, not deposits, so they are not insured. See our <a href="../ncua-insurance/index.html">NCUA insurance guide</a>.</p>
 <h2>The bottom line</h2>
 <p>Wherever the table above gives the full amount, the up-front cost is under $50, and much of it is a deposit you keep. A few credit unions don't state every piece (some leave out the share deposit or the membership cost), so check their join pages before you apply. Read the join page for which piece is a fee, which is a donation, and which is your own money. For the full list of open-membership options, see <a href="../anyone-can-join/index.html">credit unions anyone can join</a>.</p>"""),
+        "new-money-certificates": ("New-Money Certificate Specials: What 'New Money' Means and How to Qualify", True, f"""<p class="lede">Some of the best certificate specials at big credit unions come with a catch in the fine print: the deposit has to be <em>new money</em>. Here is what that means, which specials we track carry the rule, and how to make sure your deposit counts.</p>
+<h2>What "new money" means</h2>
+<p>A new-money special is a promotional certificate rate that only applies to funds the credit union doesn't already hold. Moving savings you already keep at the same credit union into the special usually won't qualify. Credit unions use these offers to attract deposits from other banks, so the definition is about where the money was before you opened the certificate.</p>
+<p>Each credit union defines it in its own terms. Some set a look-back window, so money that was on deposit there within a recent period doesn't count. Others simply say the funds must not already be at the credit union, or require only part of the deposit to be new. Read the exact wording on the credit union's own rate page before you move money.</p>
+<h2>The new-money specials we track right now</h2>
+<p>Of the {_nm_specials_total} certificate specials we track at the credit unions we review in full, {_nm_count} carry a new-money condition on the credit union's own site. Each was re-read on the credit union's website (rates as of {RATES_AS_OF}). The last column shows the same credit union's standard 12-month certificate rate, so you can see what the rule is worth.</p>
+{NM_TABLE}
+<p class="note">Specials change often and can end without notice. A rate shown here applies to the term and minimum listed; confirm the current rate, the exact new-money rule and any maximum on the credit union's own site before you open a certificate. See all specials and standard rates on our <a href="../rates/index.html">rates page</a>.</p>
+<h2>How to make sure your deposit counts</h2>
+<ul>
+<li><strong>Fund it from another institution.</strong> The simplest way to meet a new-money rule is to move the deposit from a bank or credit union where it sits today, by transfer or check.</li>
+<li><strong>Don't pre-stage the money.</strong> If you move funds into your savings account first and open the certificate later, a look-back rule can disqualify them. Open the certificate with the incoming funds, or ask how the credit union handles it.</li>
+<li><strong>Check the minimum and how it is opened.</strong> Some specials need a larger opening deposit than standard certificates, and some can only be opened in a branch or by phone.</li>
+<li><strong>Know what happens at maturity.</strong> Promotional rates usually last only for the first term. Many certificates renew automatically into a standard certificate, which can pay much less, so put the maturity date in your calendar.</li>
+</ul>
+<h2>Is the money insured?</h2>
+<p>Yes, at a federally insured credit union. Certificates are share accounts covered by the NCUA's National Credit Union Share Insurance Fund up to $250,000 per share owner, per insured credit union, per ownership category. See our <a href="../ncua-insurance/index.html">guide to NCUA insurance</a>.</p>
+<h2>The bottom line</h2>
+<p>A new-money special can pay well above the same credit union's standard certificate, but only on money that comes from somewhere else. Read the credit union's own definition, fund the certificate directly from another institution, and plan for the rate to drop at maturity. Our guide to <a href="../standard-vs-promo-certificates/index.html">standard vs. promotional certificates</a> explains why the gap exists.</p>"""),
         "credit-union-mortgage-points": ("Why Credit Union Mortgage APRs Don't Line Up: Points and Fees, Explained", True, f"""<p class="lede">Two credit unions can advertise 30-year mortgage APRs a few tenths apart and still be quoting very different deals. The difference is usually points: money you pay at closing to get a lower rate. Here is how points work, and which quotes from the big credit unions we track include them.</p>
 <h2>What a point is</h2>
 <p>One discount point costs 1% of the loan amount, paid at closing, in exchange for a lower interest rate. On a $400,000 loan, one point is $4,000. Lenders also quote fractions of a point (0.625 points on that loan is $2,500) and sometimes negative points, which are a credit toward your closing costs in exchange for a slightly higher rate. An origination fee works the same way in the math: it is a percentage of the loan you pay up front.</p>
@@ -1228,6 +1276,7 @@ def main():
             "cookies": "Cookie Policy for CreditUnionReviewer.com: the essential, analytics, and advertising cookies we use and how to control them.",
             "disclaimer": "Disclaimer for CreditUnionReviewer.com: not financial advice, rate accuracy, advertiser disclosure, and NCUA insurance notes.",
             "cost-to-join-credit-union": "What it actually costs to join a credit union: share deposits, one-time membership fees, and the donations or association dues behind anyone-can-join paths, with a table for every open-membership credit union we cover.",
+            "new-money-certificates": "What a new-money certificate special is, which specials at the big credit unions require new money, how each defines it, and how to make sure your deposit qualifies.",
             "credit-union-mortgage-points": "How discount points and origination fees change a mortgage APR, which 30-year quotes at the big credit unions include them, and how to work out whether paying points is worth it.",
             "credit-union-auto-loan-rates": "The lowest new-car loan APR each big credit union advertises on its own site, what a $30,000 loan costs at each rate, and how to get the best rate.",
             "credit-union-rewards-checking": "Which credit unions pay the most on rewards checking, the monthly requirements and balance caps behind each rate, and how to tell whether it is worth it for you.",

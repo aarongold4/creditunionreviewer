@@ -1,62 +1,6 @@
 {
  "skips": [
   {
-   "charter": 60103,
-   "name": "First Community Credit Union",
-   "state": "ND",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 24917,
-   "name": "Cobalt Federal Credit Union",
-   "state": "NE",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 68613,
-   "name": "One Nevada Credit Union",
-   "state": "NV",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 8116,
-   "name": "Teachers Federal Credit Union",
-   "state": "NY",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 67278,
-   "name": "Coastal1 Credit Union",
-   "state": "RI",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 24962,
-   "name": "Virginia Federal Credit Union",
-   "state": "VA",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 24405,
-   "name": "Vermont Federal Credit Union",
-   "state": "VT",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
-   "charter": 66642,
-   "name": "Community First Credit Union",
-   "state": "WI",
-   "reason": "eligibility page not readable or incomplete on first pass",
-   "date": "2026-12-08"
-  },
-  {
    "charter": 14692,
    "name": "OnPath Federal Credit Union",
    "state": "LA",
@@ -111,6 +55,13 @@
    "state": "IN",
    "reason": "No readable eligibility page: libertyfcu.org home, open-an-account, about-us, share-types and the name-change article state no field of membership; the application site accounts.libertyfcu.org could not be fetched",
    "date": "2026-12-22"
+  },
+  {
+   "charter": 67278,
+   "name": "Coastal1 Credit Union",
+   "state": "RI",
+   "reason": "no membership or eligibility statement on any readable coastal1.org page; likely membership URLs return a Cloudflare challenge",
+   "date": "2026-12-23"
   }
  ]
 }

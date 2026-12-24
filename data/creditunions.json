@@ -12506,6 +12506,968 @@
     "https://www.campcofcu.com/faqs"
    ],
    "verified_date": "2026-12-23"
+  },
+  {
+   "slug": "spirit-of-alaska",
+   "name": "Spirit of Alaska Credit Union (Spirit of Alaska Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Fairbanks",
+   "hq_state": "AK",
+   "founded": 1960,
+   "members_approx": 9191,
+   "assets_b_approx": 0.2,
+   "charter": "federal",
+   "ncua_charter": 13583,
+   "fom": {
+    "summary": "People who live, work or worship in the Fairbanks North Star Borough; employees and students of schools and higher-education institutions north of the Alaska Range (and their retirees); alumni of colleges in its field of membership; members of Golden Valley Electric Association; and immediate family of current members.",
+    "easy_path": "Live, work or worship in the Fairbanks North Star Borough, or be an immediate family member of a current member.",
+    "anyone_can_join": false,
+    "join_cost": "$5 membership share in savings"
+   },
+   "products_brief": "Fairbanks, Alaska credit union serving the Fairbanks North Star Borough and school communities north of the Alaska Range.",
+   "blurb": "Spirit of Alaska Credit Union (Spirit of Alaska Federal Credit Union) is a federal-chartered credit union based in Fairbanks, AK, organized in 1960. It reported 9,191 members and $199 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work or worship in the Fairbanks North Star Borough, school employees and students north of the Alaska Range, Golden Valley Electric Association members, and immediate family of members.",
+   "pros": [
+    "$5 membership share",
+    "Immediate family members of members can join",
+    "Online account opening",
+    "Golden Valley Electric Association members are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "No path open to anyone nationwide",
+    "Eligibility centers on the Fairbanks North Star Borough and the area north of the Alaska Range"
+   ],
+   "website": "https://spiritofak.com",
+   "best_for": "Fairbanks-area residents and Interior Alaska school communities",
+   "categories": [],
+   "sources": [
+    "https://spiritofak.com/become-a-member/",
+    "https://spiritofak.com/savings-accounts/"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "alabama-one",
+   "name": "Alabama One Credit Union",
+   "tier": "regional",
+   "hq_city": "Tuscaloosa",
+   "hq_state": "AL",
+   "founded": 1951,
+   "members_approx": 97116,
+   "assets_b_approx": 1.52,
+   "charter": "state",
+   "ncua_charter": 68595,
+   "fom": {
+    "summary": "People who live, work, worship or attend school in 41 listed Alabama counties; members, employees and family of Alabama rural electric cooperatives; Select Employee Group employees and their immediate family; employees and residents of Alabama State care facilities; people affiliated with State of Alabama health programs; and relatives of current members.",
+    "easy_path": "Live, work, worship or attend school in one of the 41 listed Alabama counties, or be related to a current member.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum opening deposit in Basic Savings"
+   },
+   "products_brief": "Tuscaloosa, Alabama credit union serving 41 Alabama counties and select employer groups.",
+   "blurb": "Alabama One Credit Union is a state-chartered credit union based in Tuscaloosa, AL, organized in 1951. It reported 97,116 members and $1.5 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in 41 Alabama counties, certain employer, rural-electric-cooperative and State of Alabama groups, and relatives of current members.",
+   "pros": [
+    "$5 minimum opening deposit for membership savings",
+    "No monthly fee on Basic Savings",
+    "Relatives of current members can join",
+    "Members of Alabama rural electric cooperatives are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "No path open to anyone nationwide",
+    "Eligibility is limited to listed Alabama counties and groups"
+   ],
+   "website": "https://www.alabamaone.org",
+   "best_for": "Residents of its 41 Alabama counties",
+   "categories": [],
+   "sources": [
+    "https://www.alabamaone.org/join",
+    "https://www.alabamaone.org/product/savings-accounts"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "uark",
+   "name": "UARK Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Fayetteville",
+   "hq_state": "AR",
+   "founded": 1965,
+   "members_approx": 7026,
+   "assets_b_approx": 0.08,
+   "charter": "federal",
+   "ncua_charter": 16946,
+   "fom": {
+    "summary": "People who live, work, worship, attend school, own a business or volunteer in the City of Fayetteville, Arkansas; employees of a UARK Preferred Business or Select Employee Group; immediate family of existing members; and people who become a Humane Society of the Ozarks member with a $25 donation.",
+    "easy_path": "Live, work, study or volunteer in Fayetteville, or become a Humane Society of the Ozarks member with a $25 donation.",
+    "anyone_can_join": false,
+    "join_cost": "$5 share savings deposit; $25 Humane Society of the Ozarks donation if joining that way"
+   },
+   "products_brief": "Fayetteville, Arkansas credit union serving the Fayetteville community and partner employers.",
+   "blurb": "UARK Federal Credit Union is a federal-chartered credit union based in Fayetteville, AR, organized in 1965. It reported 7,026 members and $82 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, attend school, own a business or volunteer in Fayetteville, Arkansas, employees of partner businesses, family of members, and people who join the Humane Society of the Ozarks with a $25 donation.",
+   "pros": [
+    "$5 share savings deposit",
+    "Donation path through the Humane Society of the Ozarks ($25)",
+    "Immediate family members of members can join",
+    "Online membership application",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Its pages do not say the Humane Society path is open nationwide",
+    "Non-US citizens, non-US residents and applicants under 18 must join at a branch"
+   ],
+   "website": "https://www.uarkfcu.com",
+   "best_for": "Fayetteville, Arkansas residents",
+   "categories": [],
+   "sources": [
+    "https://www.uarkfcu.com/join-us",
+    "https://www.uarkfcu.com/blog/how-to-join-uark-fcu-membership"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "truwest",
+   "name": "TruWest Credit Union",
+   "tier": "regional",
+   "hq_city": "Scottsdale",
+   "hq_state": "AZ",
+   "founded": 1952,
+   "members_approx": 92621,
+   "assets_b_approx": 1.73,
+   "charter": "state",
+   "ncua_charter": 63832,
+   "fom": {
+    "summary": "People who live, work, own a business or attend school in Maricopa, Pinal, Pima or Yavapai County, Arizona, or Travis or Williamson County, Texas; listed relatives of current members (including in-laws and step-relatives); and surviving spouses of deceased members.",
+    "easy_path": "Live, work, own a business or attend school in one of its listed Arizona or Texas counties, or be a listed relative of a member.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum membership deposit in Share Savings"
+   },
+   "products_brief": "Scottsdale, Arizona credit union serving four Arizona counties and Travis and Williamson counties, Texas.",
+   "blurb": "TruWest Credit Union is a state-chartered credit union based in Scottsdale, AZ, organized in 1952. It reported 92,621 members and $1.7 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, own a business or attend school in Maricopa, Pinal, Pima or Yavapai County, Arizona, or Travis or Williamson County, Texas, and to relatives of current members.",
+   "pros": [
+    "$5 minimum membership deposit",
+    "No monthly service fee on Share Savings",
+    "Relatives of members can join, including in-laws and step-relatives",
+    "Online application",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "No path open to anyone nationwide",
+    "Eligibility is limited to six counties in Arizona and Texas"
+   ],
+   "website": "https://www.truwest.org",
+   "best_for": "Residents of its listed Arizona and Texas counties",
+   "categories": [],
+   "sources": [
+    "https://truwest.org/about/join-now/",
+    "https://truwest.org/accounts/savings-accounts/"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "chevron-fcu",
+   "name": "Chevron Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Concord",
+   "hq_state": "CA",
+   "founded": 1935,
+   "members_approx": 139927,
+   "assets_b_approx": 5.38,
+   "charter": "federal",
+   "ncua_charter": 24326,
+   "fom": {
+    "summary": "Employees and retirees of Chevron Corporation, its wholly owned subsidiaries and select affiliates, Chevron-branded jobbers and dealers, select contractors and sponsor companies; people who live, work, worship or attend school in select areas of San Francisco or Frederick County, Maryland; family and household members of eligible people; and anyone who joins one of its nonprofit partner associations.",
+    "easy_path": "If you don't qualify otherwise, join the Financial Fitness Association when you apply; Chevron FCU pays the first-year $8 fee.",
+    "anyone_can_join": true,
+    "join_cost": "$25 initial deposit in Primary Share Savings ($50 joint); first-year $8 Financial Fitness Association fee paid by the credit union"
+   },
+   "products_brief": "Concord, California credit union for Chevron employees, retirees and affiliates, with an association path open to others.",
+   "blurb": "Chevron Federal Credit Union is a federal-chartered credit union based in Concord, CA, organized in 1935. It reported 139,927 members and $5.4 billion in assets to the NCUA (September 30, 2026). Anyone who doesn't otherwise qualify can join by joining one of its nonprofit partner associations, such as the Financial Fitness Association, whose first-year fee the credit union pays.",
+   "pros": [
+    "Partner-association path for anyone who doesn't otherwise qualify",
+    "Chevron FCU pays the first-year $8 Financial Fitness Association fee",
+    "Family and household members of eligible people can join",
+    "Online membership application",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$25 initial deposit ($50 for joint memberships)",
+    "Financial Fitness Association membership is $8 a year after the first year"
+   ],
+   "website": "https://www.chevronfcu.org",
+   "best_for": "Chevron employees and retirees, and anyone willing to join a partner association",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.chevronfcu.org/become-a-member/membership-eligibility",
+    "https://www.chevronfcu.org/become-a-member/join-today",
+    "https://www.chevronfcu.org/become-a-member/nonprofit-partner-associations/financial-fitness-association"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "air-academy",
+   "name": "Air Academy Credit Union (Air Academy Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Colorado Springs",
+   "hq_state": "CO",
+   "founded": 1955,
+   "members_approx": 46366,
+   "assets_b_approx": 0.85,
+   "charter": "federal",
+   "ncua_charter": 10600,
+   "fom": {
+    "summary": "Active-duty and retired military servicemembers and their families, health care professionals, employees of its Select Employee Groups, people living or working in a qualifying geographic area, and employees and students (and their families) of listed school districts such as Academy 20 and Colorado Springs 11. It says you don't have to be in the military to join.",
+    "easy_path": "Qualify through military service, a health care job, a Select Employee Group, a listed school district or its qualifying area, then apply online.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Colorado Springs, Colorado credit union serving military members, health care professionals and listed school districts.",
+   "blurb": "Air Academy Credit Union (Air Academy Federal Credit Union) is a federal-chartered credit union based in Colorado Springs, CO, organized in 1955. It reported 46,366 members and $855 million in assets to the NCUA (September 30, 2026). Membership is open to military servicemembers and their families, health care professionals, Select Employee Group employees, people in its qualifying area, and families of listed school districts.",
+   "pros": [
+    "Military membership not required",
+    "Families of military members and of school-district employees and students can join",
+    "Online application",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Its join page does not define the qualifying geographic area",
+    "No path open to anyone nationwide"
+   ],
+   "website": "https://www.aacu.com",
+   "best_for": "Military families, health care workers and listed school-district communities",
+   "categories": [],
+   "sources": [
+    "https://www.aacu.com/join.html",
+    "https://www.aacu.com/join"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "waypoint",
+   "name": "Waypoint Credit Union (Waypoint Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Norwich",
+   "hq_state": "CT",
+   "founded": 1936,
+   "members_approx": 52113,
+   "assets_b_approx": 0.68,
+   "charter": "federal",
+   "ncua_charter": 1148,
+   "fom": {
+    "summary": "Most people join by opening a share savings account, which enrolls them in the American Consumer Council (ACC) with dues paid by Waypoint. People who live, work, worship or attend school in 19 qualifying census tracts in New London County, Connecticut also qualify.",
+    "easy_path": "Open a share savings account; Waypoint enrolls you in the American Consumer Council at no cost.",
+    "anyone_can_join": false,
+    "join_cost": "$5 opening deposit online (as little as one cent in a branch); ACC dues paid by Waypoint"
+   },
+   "products_brief": "Norwich, Connecticut credit union with an American Consumer Council path to membership.",
+   "blurb": "Waypoint Credit Union (Waypoint Federal Credit Union) is a federal-chartered credit union based in Norwich, CT, organized in 1936. It reported 52,113 members and $678 million in assets to the NCUA (September 30, 2026). Membership comes with free American Consumer Council enrollment when you open a share savings account, or through 19 census tracts in New London County, Connecticut.",
+   "pros": [
+    "$5 opens an account online; as little as one cent in a branch",
+    "American Consumer Council dues paid by Waypoint",
+    "Online application",
+    "Minors can join with a parent or guardian as co-owner",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Its page does not say the ACC path is open nationwide",
+    "Photo ID and SSN or taxpayer ID required"
+   ],
+   "website": "https://waypointcu.org",
+   "best_for": "New London County residents and people joining through the American Consumer Council",
+   "categories": [],
+   "sources": [
+    "https://waypointcu.org/member-resources/become-a-member/"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "eagle-one",
+   "name": "Eagle One Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Claymont",
+   "hq_state": "DE",
+   "founded": 1935,
+   "members_approx": 9388,
+   "assets_b_approx": 0.09,
+   "charter": "federal",
+   "ncua_charter": 464,
+   "fom": {
+    "summary": "People who live, work (or regularly conduct business in), worship or attend school in specified areas of Philadelphia, Camden, Delaware and New Castle counties; Philadelphia District and Lancaster postal employees and retirees and their immediate family; Philadelphia Post Office letter carriers; select employer groups; and immediate family or household members of current members.",
+    "easy_path": "Live, work, worship or attend school in its listed community areas, or be a relative or household member of a member.",
+    "anyone_can_join": false,
+    "join_cost": "$6 initial deposit into primary savings"
+   },
+   "products_brief": "Claymont, Delaware credit union serving parts of the Philadelphia, Camden, Delaware and New Castle county areas and Philadelphia-area postal workers.",
+   "blurb": "Eagle One Federal Credit Union is a federal-chartered credit union based in Claymont, DE, organized in 1935. It reported 9,388 members and $88 million in assets to the NCUA (September 30, 2026). Membership is open to people in parts of Philadelphia, Camden, Delaware and New Castle counties, Philadelphia-area postal workers and retirees, select employer groups, and members' families and households.",
+   "pros": [
+    "$6 initial share deposit",
+    "Immediate family and household members of members can join",
+    "Online application",
+    "Business memberships for eligible owners",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "No path open to anyone nationwide"
+   ],
+   "website": "https://www.eagleonefcu.org",
+   "best_for": "Philadelphia and northern Delaware residents and postal employees",
+   "categories": [],
+   "sources": [
+    "https://www.eagleonefcu.org/about-eagle-one"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "community-first-fl",
+   "name": "Community First Credit Union of Florida",
+   "tier": "regional",
+   "hq_city": "Jacksonville",
+   "hq_state": "FL",
+   "founded": 1961,
+   "members_approx": 199182,
+   "assets_b_approx": 3.2,
+   "charter": "state",
+   "ncua_charter": 67290,
+   "fom": {
+    "summary": "People who live, work or attend school in 19 listed Florida counties (including Duval, Orange and Palm Beach) or live or work in 8 listed Georgia counties (Brantley, Charlton, Clinch, Coffee, Glynn, Pierce, Ware, Wayne); employees of select employer groups; and relatives of existing or eligible members.",
+    "easy_path": "Live, work or attend school in one of its listed Florida counties, or be a relative of a member.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum initial deposit in Share Savings"
+   },
+   "products_brief": "Jacksonville, Florida credit union serving 19 Florida counties and 8 Georgia counties.",
+   "blurb": "Community First Credit Union of Florida is a state-chartered credit union based in Jacksonville, FL, organized in 1961. It reported 199,182 members and $3.2 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work or attend school in 19 Florida counties, people who live or work in 8 southeast Georgia counties, select employer groups, and relatives of members.",
+   "pros": [
+    "$5 minimum deposit",
+    "Relatives of existing or eligible members can join",
+    "Online application",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "No path open to anyone nationwide",
+    "A US SSN or ITIN is required to apply online"
+   ],
+   "website": "https://www.communityfirstfl.org",
+   "best_for": "Residents of its Florida and southeast Georgia counties",
+   "categories": [],
+   "sources": [
+    "https://www.communityfirstfl.org/connect/become-a-member"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "coosa-valley",
+   "name": "Coosa Valley Credit Union",
+   "tier": "regional",
+   "hq_city": "Rome",
+   "hq_state": "GA",
+   "founded": 1954,
+   "members_approx": 52625,
+   "assets_b_approx": 0.79,
+   "charter": "state",
+   "ncua_charter": 68683,
+   "fom": {
+    "summary": "People who live or work in Bartow, Catoosa, Chattooga, Cherokee, Cobb, Dade, Floyd, Gordon, Haralson, Paulding, Polk, Walker or Whitfield County, Georgia, and family members of current members.",
+    "easy_path": "Live or work in one of its 13 Georgia counties and open an account with a $30 deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$30: $5 one-time membership fee plus $25 share in primary savings"
+   },
+   "products_brief": "Rome, Georgia credit union, formerly General Electric Federal Credit Union, serving 13 Georgia counties.",
+   "blurb": "Coosa Valley Credit Union is a state-chartered credit union based in Rome, GA, organized in 1954. It reported 52,625 members and $792 million in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in 13 northwest Georgia counties and to family members of current members.",
+   "pros": [
+    "Family members of current members can join",
+    "No appointment needed to open an account in a branch",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$5 one-time membership fee plus $25 share",
+    "Its join page describes in-person account opening only",
+    "No path open to anyone nationwide"
+   ],
+   "website": "https://www.mycvcu.org",
+   "best_for": "Residents and workers in its 13 Georgia counties",
+   "categories": [],
+   "sources": [
+    "https://www.mycvcu.org/membership",
+    "https://www.mycvcu.org/become-a-member",
+    "https://www.mycvcu.org/join"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "gather",
+   "name": "Gather Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Lihue",
+   "hq_state": "HI",
+   "founded": 1954,
+   "members_approx": 41286,
+   "assets_b_approx": 0.94,
+   "charter": "federal",
+   "ncua_charter": 9381,
+   "fom": {
+    "summary": "Anyone who lives, works, worships, attends school or operates a business on the islands of Kauai or Ni'ihau.",
+    "easy_path": "Live, work, worship, attend school or run a business on Kauai or Ni'ihau, then open a Share Savings account.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum deposit plus a one-time $1 membership fee"
+   },
+   "products_brief": "Lihue, Hawaii credit union serving the islands of Kauai and Ni'ihau.",
+   "blurb": "Gather Federal Credit Union is a federal-chartered credit union based in Lihue, HI, organized in 1954. It reported 41,286 members and $943 million in assets to the NCUA (September 30, 2026). Membership is open to anyone who lives, works, worships, attends school or operates a business on Kauai or Ni'ihau.",
+   "pros": [
+    "$5 minimum deposit",
+    "One-time $1 membership fee",
+    "Share Savings account can be opened online",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Membership limited to people connected to Kauai or Ni'ihau",
+    "No path open to anyone nationwide"
+   ],
+   "website": "https://www.gatherfcu.org",
+   "best_for": "People who live, work or study on Kauai or Ni'ihau",
+   "categories": [],
+   "sources": [
+    "https://www.gatherfcu.org/about/become-a-member"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "scott-cu",
+   "name": "Scott Credit Union",
+   "tier": "regional",
+   "hq_city": "Edwardsville",
+   "hq_state": "IL",
+   "founded": 1943,
+   "members_approx": 131224,
+   "assets_b_approx": 1.83,
+   "charter": "state",
+   "ncua_charter": 66370,
+   "fom": {
+    "summary": "Anyone living or working in one of the 32 Illinois and Missouri counties it serves (including St. Charles County, St. Louis County and St. Louis City, MO); Scott AFB military, civilian and authorized personnel; employees and retirees of listed employers and members of listed groups; and immediate family of eligible members.",
+    "easy_path": "Live or work in one of the 32 Illinois and Missouri counties it serves and open a membership share savings account.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum savings balance; no membership fee"
+   },
+   "products_brief": "Edwardsville, Illinois credit union serving 32 counties in Illinois and Missouri. Scott Credit Union and Consumers Credit Union (Lake Forest, IL) announced their intent to combine on October 1, 2026, pending regulatory and member approval.",
+   "blurb": "Scott Credit Union is a state-chartered credit union based in Edwardsville, IL, organized in 1943. It reported 131,224 members and $1.8 billion in assets to the NCUA (September 30, 2026). Anyone who lives or works in the 32 Illinois and Missouri counties it serves can join, as can Scott AFB personnel, employees of listed employers and groups, and immediate family of eligible members.",
+   "pros": [
+    "$5 minimum savings balance",
+    "No membership fee",
+    "Immediate family members of eligible members can join",
+    "Online application",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Membership tied to its Illinois/Missouri service area, Scott AFB or listed employers and groups",
+    "Announced combination with Consumers Credit Union (Lake Forest, IL) is pending; scu.org expects it to take effect June 1, 2027"
+   ],
+   "website": "https://www.scu.org",
+   "best_for": "Metro East and St. Louis-area residents and Scott AFB personnel",
+   "categories": [],
+   "sources": [
+    "https://www.scu.org/membership/",
+    "https://www.scu.org/ccu-merger/",
+    "https://www.scu.org/consumers-credit-union-and-scott-credit-union-announce-intent-to-combine-creating-greater-value-for-members-and-communities/"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "heartland-ks",
+   "name": "Heartland Credit Union",
+   "tier": "regional",
+   "hq_city": "Hutchinson",
+   "hq_state": "KS",
+   "founded": 1948,
+   "members_approx": 42082,
+   "assets_b_approx": 0.74,
+   "charter": "state",
+   "ncua_charter": 62031,
+   "fom": {
+    "summary": "Anyone who lives, works or worships in any of the 52 Kansas counties it serves, plus employees and retirees of select employer groups and their family members.",
+    "easy_path": "Live, work or worship in one of its 52 Kansas counties, then open a Prime Share Savings account with $25.",
+    "anyone_can_join": false,
+    "join_cost": "$25 Prime Share Savings deposit"
+   },
+   "products_brief": "Hutchinson, Kansas credit union serving 52 Kansas counties and select employer groups.",
+   "blurb": "Heartland Credit Union is a state-chartered credit union based in Hutchinson, KS, organized in 1948. It reported 42,082 members and $741 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work or worship in any of the 52 Kansas counties it serves, and to employees and retirees of select employer groups and their family members.",
+   "pros": [
+    "Live, work or worship eligibility across 52 Kansas counties",
+    "Family members of select-employer employees and retirees can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$25 Prime Share Savings deposit",
+    "Its site does not list the 52 counties or the employer groups",
+    "No path open to anyone nationwide"
+   ],
+   "website": "https://www.hcu.coop",
+   "best_for": "People in its Kansas service counties",
+   "categories": [],
+   "sources": [
+    "https://www.hcu.coop/"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "members-heritage",
+   "name": "Members Heritage Credit Union",
+   "tier": "regional",
+   "hq_city": "Lexington",
+   "hq_state": "KY",
+   "founded": 1960,
+   "members_approx": 55537,
+   "assets_b_approx": 0.6,
+   "charter": "state",
+   "ncua_charter": 68661,
+   "fom": {
+    "summary": "People who live, work, worship, attend school or have family members in 22 counties of Kentucky's Bluegrass or Gateway Districts: Anderson, Bath, Bourbon, Boyle, Clark, Estill, Fayette, Franklin, Garrard, Harrison, Jessamine, Lincoln, Madison, Menifee, Mercer, Montgomery, Morgan, Nicholas, Powell, Rowan, Scott and Woodford.",
+    "easy_path": "Live, work, worship, attend school or have family in one of the 22 counties, then deposit $5 into share savings.",
+    "anyone_can_join": false,
+    "join_cost": "$5 share savings deposit"
+   },
+   "products_brief": "Lexington, Kentucky credit union serving 22 counties in Kentucky's Bluegrass and Gateway Districts.",
+   "blurb": "Members Heritage Credit Union is a state-chartered credit union based in Lexington, KY, organized in 1960. It reported 55,537 members and $599 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, attend school or have family members in 22 counties in Kentucky's Bluegrass and Gateway Districts.",
+   "pros": [
+    "$5 share savings deposit",
+    "Having family in the 22-county area qualifies you",
+    "Join online or at a branch",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Membership limited to 22 Kentucky counties",
+    "No path open to anyone nationwide"
+   ],
+   "website": "https://www.membersheritage.org",
+   "best_for": "Central and eastern Kentucky residents",
+   "categories": [],
+   "sources": [
+    "https://www.membersheritage.org/join-mhcu"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "onpath",
+   "name": "OnPath Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Metairie",
+   "hq_state": "LA",
+   "founded": 1961,
+   "members_approx": 101631,
+   "assets_b_approx": 1.51,
+   "charter": "federal",
+   "ncua_charter": 14692,
+   "fom": {
+    "summary": "A family member or roommate who banks with OnPath; working for or retiring from one of its business partners; living, working, worshiping, attending school or frequently doing business in certain Louisiana parishes; or, if none of those apply, a $5 donation to the OnPath Foundation. OnPath says membership is open to individuals nationwide.",
+    "easy_path": "Make a one-time $5 donation to the OnPath Foundation.",
+    "anyone_can_join": true,
+    "join_cost": "$5 one-time donation to the OnPath Foundation (if you don't qualify another way); minimum deposit not stated"
+   },
+   "products_brief": "Metairie, Louisiana credit union, open nationwide through a $5 OnPath Foundation donation.",
+   "blurb": "OnPath Federal Credit Union is a federal-chartered credit union based in Metairie, LA, organized in 1961. It reported 101,631 members and $1.5 billion in assets to the NCUA (September 30, 2026). Anyone in the US can join with a one-time $5 donation to the OnPath Foundation; family and roommates of members, business-partner employees and people in certain Louisiana parishes also qualify.",
+   "pros": [
+    "Anyone in the US can join with a $5 OnPath Foundation donation",
+    "Family members and roommates of members can join",
+    "Online application",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$5 donation required if you don't qualify another way",
+    "Applicants must be 18 or open a joint account with an adult"
+   ],
+   "website": "https://www.beonpath.org",
+   "best_for": "Southeast Louisiana residents, and anyone nationwide willing to make a $5 donation",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.beonpath.org/banking-services",
+    "https://www.beonpath.org/blog/how-to-open-a-checking-account-online"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "greylock",
+   "name": "Greylock Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Pittsfield",
+   "hq_state": "MA",
+   "founded": 1935,
+   "members_approx": 114880,
+   "assets_b_approx": 1.77,
+   "charter": "federal",
+   "ncua_charter": 24560,
+   "fom": {
+    "summary": "You qualify if you or an immediate family or household member lives, works, worships, volunteers or attends school in its qualified regions (it names Berkshire County, MA and Hudson, NY), works for a Greylock Partner Organization, or is already a member. You can also qualify by joining one of its Affiliated Membership Groups, which it says is free of charge.",
+    "easy_path": "Have an immediate family or household member who is a Greylock member, or live or work in its qualified regions.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum deposit to join at a branch"
+   },
+   "products_brief": "Pittsfield, Massachusetts credit union serving Berkshire County, MA and Hudson, NY.",
+   "blurb": "Greylock Federal Credit Union is a federal-chartered credit union based in Pittsfield, MA, organized in 1935. It reported 114,880 members and $1.8 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, volunteer or attend school in its qualified regions around Berkshire County, MA and Hudson, NY, employees of partner organizations, and immediate family and household members of eligible people.",
+   "pros": [
+    "$5 minimum deposit to join at a branch",
+    "Immediate family and household members of members can join",
+    "Online application",
+    "Online eligibility check",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Its pages do not list the qualified regions or partner organizations",
+    "Its pages do not say the Affiliated Membership Group path is open nationwide"
+   ],
+   "website": "https://www.greylock.org",
+   "best_for": "Berkshire County and Hudson, NY-area residents",
+   "categories": [],
+   "sources": [
+    "https://www.greylock.org/go-greylock/credit-union-membership/who-can-join.html",
+    "https://membercheck.greylock.org/"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "esfcu",
+   "name": "Educational Systems Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Greenbelt",
+   "hq_state": "MD",
+   "founded": 1955,
+   "members_approx": 85458,
+   "assets_b_approx": 1.42,
+   "charter": "federal",
+   "ncua_charter": 10696,
+   "fom": {
+    "summary": "Employees (including contractor-paid staff), students and parents of public school systems in Anne Arundel, Calvert, Caroline, Charles, Dorchester, Frederick, Howard, Montgomery, Prince George's, St. Mary's and Talbot counties, Maryland; employees, students, parents and alumni of listed colleges and universities; people who live or work in St. Mary's County; Howard University Hospital employees; immediate family of eligible people; and people with an education connection who join its Support Education Foundation.",
+    "easy_path": "Be an immediate family member of an eligible person, or join the Support Education Foundation if you have a school, college or education-organization connection.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Greenbelt, Maryland credit union serving Maryland school systems, colleges and education communities.",
+   "blurb": "Educational Systems Federal Credit Union is a federal-chartered credit union based in Greenbelt, MD, organized in 1955. It reported 85,458 members and $1.4 billion in assets to the NCUA (September 30, 2026). Membership is open to employees, students and parents of 11 Maryland county public school systems and listed colleges, people who live or work in St. Mary's County, people with an education connection who join its Support Education Foundation, and immediate family of eligible people.",
+   "pros": [
+    "Immediate family members of eligible people can join",
+    "Parents and students of covered school systems qualify",
+    "Education-connected people can join through the Support Education Foundation",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Membership tied to education connections or St. Mary's County",
+    "Its eligibility page does not state the join cost"
+   ],
+   "website": "https://www.esfcu.org",
+   "best_for": "Maryland educators, students and their families",
+   "categories": [],
+   "sources": [
+    "https://www.esfcu.org/about/membership/eligibility",
+    "https://www.esfcu.org/about/membership/member-benefits",
+    "https://www.esfcu.org/about/community-involvement/support-education"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "university-cu-me",
+   "name": "University Credit Union",
+   "tier": "regional",
+   "hq_city": "Orono",
+   "hq_state": "ME",
+   "founded": 1967,
+   "members_approx": 30252,
+   "assets_b_approx": 0.55,
+   "charter": "state",
+   "ncua_charter": 63133,
+   "fom": {
+    "summary": "People who live, worship, attend school or work in the rural district of 11 Maine counties (Androscoggin, Cumberland, Franklin, Hancock, Kennebec, Knox, Oxford, Penobscot, Somerset, Waldo, Washington) and businesses there; employees, students and alumni of the University of Maine System, Maine Maritime Academy and other listed schools; members of the Maine Consumer Council (a chapter of the American Consumer Council); and immediate family of eligible people.",
+    "easy_path": "Live, work, worship or attend school in one of its listed Maine counties, or be a student, employee or alum of the University of Maine System.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Orono, Maine credit union serving the University of Maine System community and 11 Maine counties.",
+   "blurb": "University Credit Union is a state-chartered credit union based in Orono, ME, organized in 1967. It reported 30,252 members and $554 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or study in 11 Maine counties, University of Maine System and Maine Maritime Academy students, staff and alumni, Maine Consumer Council members, and their immediate families.",
+   "pros": [
+    "University of Maine System and Maine Maritime Academy alumni can join",
+    "Immediate family members of eligible people can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility is tied to Maine counties and listed schools",
+    "Its pages do not say the Maine Consumer Council path is open nationwide",
+    "Join cost and minimum deposit not stated"
+   ],
+   "website": "https://www.ucumaine.com",
+   "best_for": "University of Maine community and central and coastal Maine residents",
+   "categories": [],
+   "sources": [
+    "https://www.ucumaine.com/eligibility/",
+    "https://ucumaine.com/membership-eligibility"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "city-county-cu",
+   "name": "City & County Credit Union",
+   "tier": "regional",
+   "hq_city": "Saint Paul",
+   "hq_state": "MN",
+   "founded": 1928,
+   "members_approx": 61905,
+   "assets_b_approx": 1.16,
+   "charter": "state",
+   "ncua_charter": 60255,
+   "fom": {
+    "summary": "People who live, work, worship or go to school in a qualifying Minnesota or Wisconsin county; employees or retirees of the City of Saint Paul, Ramsey County or General Mills, Inc. (nationwide); and immediate family or household members of current members.",
+    "easy_path": "Live, work, worship or go to school in a qualifying Minnesota or Wisconsin county.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Saint Paul, Minnesota credit union serving qualifying Minnesota and Wisconsin counties and City of Saint Paul, Ramsey County and General Mills employees.",
+   "blurb": "City & County Credit Union is a state-chartered credit union based in Saint Paul, MN, organized in 1928. It reported 61,905 members and $1.2 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or study in qualifying Minnesota and Wisconsin counties, City of Saint Paul, Ramsey County and General Mills employees and retirees, and family or household members of current members.",
+   "pros": [
+    "General Mills employees and retirees qualify nationwide",
+    "Immediate family and household members of members can join",
+    "Online application",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Geographic eligibility limited to qualifying Minnesota and Wisconsin counties",
+    "Join cost and minimum deposit not stated"
+   ],
+   "website": "https://www.cccu.com",
+   "best_for": "Twin Cities-area residents and City of Saint Paul, Ramsey County or General Mills employees",
+   "categories": [],
+   "sources": [
+    "https://www.cccu.com/open-an-account/membership-eligibility",
+    "https://www.cccu.com/open-an-account"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "infuze",
+   "name": "Infuze Credit Union (Infuze Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Fort Leonard Wood",
+   "hq_state": "MO",
+   "founded": 1954,
+   "members_approx": 36164,
+   "assets_b_approx": 0.47,
+   "charter": "federal",
+   "ncua_charter": 24974,
+   "fom": {
+    "summary": "People who live, work (or regularly do business), worship or attend school in one of 27 listed Missouri communities (including Fort Leonard Wood, Springfield, Rolla, Branson and Lebanon) and their family members; employees of its Preferred Partners; and people who join the American Consumer Council, whose cost Infuze covers.",
+    "easy_path": "Live, work, worship or attend school in an eligible Missouri community, or join the American Consumer Council at no cost to you.",
+    "anyone_can_join": false,
+    "join_cost": "$5 savings deposit; American Consumer Council cost covered by Infuze"
+   },
+   "products_brief": "Fort Leonard Wood, Missouri credit union serving 27 Missouri communities and employees of its Preferred Partners.",
+   "blurb": "Infuze Credit Union (Infuze Federal Credit Union) is a federal-chartered credit union based in Fort Leonard Wood, MO, organized in 1954. It reported 36,164 members and $468 million in assets to the NCUA (September 30, 2026). Membership is open to people tied to 27 listed Missouri communities and their families, employees of Preferred Partners, and others through the American Consumer Council, which Infuze pays for.",
+   "pros": [
+    "$5 savings deposit to join",
+    "American Consumer Council membership cost covered by Infuze",
+    "Family members of eligible people qualify",
+    "Online account opening",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Its pages do not say the American Consumer Council path is open nationwide",
+    "Community eligibility limited to listed Missouri towns"
+   ],
+   "website": "https://www.infuzecu.org",
+   "best_for": "Fort Leonard Wood, Springfield and other listed Missouri communities",
+   "categories": [],
+   "sources": [
+    "https://www.infuzecu.org/eligible-communities",
+    "https://members.infuzecu.org/eligibility/",
+    "https://www.infuzecu.org/american-consumer-council",
+    "https://www.infuzecu.org/connect/contact/become-a-member"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "magnolia-fcu",
+   "name": "Magnolia Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Jackson",
+   "hq_state": "MS",
+   "founded": 1935,
+   "members_approx": 20785,
+   "assets_b_approx": 0.18,
+   "charter": "federal",
+   "ncua_charter": 224,
+   "fom": {
+    "summary": "Anyone who lives, works, worships or attends school in the prescribed underserved communities of listed Mississippi counties (Hinds, Madison, Rankin, Simpson, Copiah, Scott, Leake, Pike, Yazoo) and Texas counties (Potter, Randall); credit union employees; community volunteers; and immediate family or household members of current members.",
+    "easy_path": "Live, work, worship or attend school in an eligible underserved community in its listed Mississippi or Texas counties.",
+    "anyone_can_join": false,
+    "join_cost": "No membership fee; minimum deposit not stated"
+   },
+   "products_brief": "Jackson, Mississippi credit union serving underserved communities in central Mississippi and Potter and Randall counties, Texas.",
+   "blurb": "Magnolia Federal Credit Union is a federal-chartered credit union based in Jackson, MS, organized in 1935. It reported 20,785 members and $182 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in prescribed underserved communities in nine Mississippi counties and two Texas counties, and to family or household members of current members.",
+   "pros": [
+    "No membership fee",
+    "Immediate family and household members of members can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Geographic eligibility limited to underserved communities in listed counties",
+    "Minimum opening deposit not stated"
+   ],
+   "website": "https://www.magfedcu.org",
+   "best_for": "Residents of its listed Mississippi and Texas communities",
+   "categories": [],
+   "sources": [
+    "https://magfedcu.org/become-a-member/"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "intrepid",
+   "name": "Intrepid Credit Union",
+   "tier": "regional",
+   "hq_city": "Helena",
+   "hq_state": "MT",
+   "founded": 1936,
+   "members_approx": 19035,
+   "assets_b_approx": 0.31,
+   "charter": "state",
+   "ncua_charter": 68495,
+   "fom": {
+    "summary": "People who live, work or worship in 19 listed Montana counties (Broadwater, Cascade, Deer Lodge, Gallatin, Jefferson, Lewis and Clark, Powell, Silver Bow, Yellowstone, Stillwater, Sweet Grass, Park, Madison, Beaverhead, Ravalli, Granite, Missoula, Lake, Flathead); immediate family of current members; active or veteran military who live or are stationed in Montana; Montana Dental Association members; and people who work regularly in the health care industry.",
+    "easy_path": "Live, work or worship in one of its listed Montana counties, or be immediate family of a current member.",
+    "anyone_can_join": false,
+    "join_cost": "$20 minimum deposit in regular share savings"
+   },
+   "products_brief": "Helena, Montana credit union serving 19 Montana counties.",
+   "blurb": "Intrepid Credit Union is a state-chartered credit union based in Helena, MT, organized in 1936. It reported 19,035 members and $311 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work or worship in 19 listed Montana counties, immediate family of members, Montana-based active or veteran military, Montana Dental Association members and health care industry workers.",
+   "pros": [
+    "Membership can be opened online",
+    "Immediate family of a current member qualifies",
+    "Health care industry workers and Montana Dental Association members qualify",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$20 minimum share savings deposit",
+    "No path open to anyone nationwide"
+   ],
+   "website": "https://www.intrepidcu.org",
+   "best_for": "People living, working or worshipping in its listed Montana counties",
+   "categories": [],
+   "sources": [
+    "https://www.intrepidcu.org/about-us/become-a-member.html"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "marine-federal",
+   "name": "Marine Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Jacksonville",
+   "hq_state": "NC",
+   "founded": 1959,
+   "members_approx": 76661,
+   "assets_b_approx": 1.13,
+   "charter": "federal",
+   "ncua_charter": 12977,
+   "fom": {
+    "summary": "Active or retired U.S. Armed Forces members, DoD and Non-Appropriated Fund civilians (including those associated with MCB Camp Lejeune, MCAS New River and MCB Quantico), eligible dependents and survivors, immediate family and household members, and employees of participating business affiliates. People who don't fit those groups can qualify with a $25 donation to the Marine Corps Scholarship Foundation.",
+    "easy_path": "Make a $25 donation to the Marine Corps Scholarship Foundation if you don't qualify another way.",
+    "anyone_can_join": true,
+    "join_cost": "$5 par value share; $25 Marine Corps Scholarship Foundation donation if joining that way"
+   },
+   "products_brief": "Jacksonville, North Carolina credit union serving military members, DoD civilians and their families, with a donation path open to others.",
+   "blurb": "Marine Federal Credit Union is a federal-chartered credit union based in Jacksonville, NC, organized in 1959. It reported 76,661 members and $1.1 billion in assets to the NCUA (September 30, 2026). Anyone who doesn't qualify through military service, family or a business affiliate can join with a $25 donation to the Marine Corps Scholarship Foundation.",
+   "pros": [
+    "$25 Marine Corps Scholarship Foundation donation path for people outside its other groups",
+    "$5 par value share",
+    "Accounts can be opened online",
+    "Immediate family and household members qualify",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "The donation option is not available for business and organization accounts",
+    "Opening deposit must be funded by card or an existing US bank account"
+   ],
+   "website": "https://www.marinefederal.org",
+   "best_for": "Military members, DoD civilians and their families, and anyone willing to make a $25 donation",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.marinefederal.org/join-us",
+    "https://www.marinefederal.org/open-an-account"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "dakota-west",
+   "name": "Dakota West Credit Union",
+   "tier": "regional",
+   "hq_city": "Watford City",
+   "hq_state": "ND",
+   "founded": 1941,
+   "members_approx": 7337,
+   "assets_b_approx": 0.32,
+   "charter": "state",
+   "ncua_charter": 62380,
+   "fom": {
+    "summary": "Residents living within a 50-mile radius of Bowman, Grenora, Mohall, New Town, Turtle Lake or Washburn, or within a 75-mile radius of New England or Watford City, North Dakota. Members who later move away remain members.",
+    "easy_path": "Live within 50 miles of Bowman, Grenora, Mohall, New Town, Turtle Lake or Washburn, or within 75 miles of New England or Watford City.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Watford City, North Dakota credit union serving residents near eight western North Dakota towns.",
+   "blurb": "Dakota West Credit Union is a state-chartered credit union based in Watford City, ND, organized in 1941. It reported 7,337 members and $323 million in assets to the NCUA (September 30, 2026). Membership is open to residents within 50 miles of Bowman, Grenora, Mohall, New Town, Turtle Lake or Washburn, or within 75 miles of New England or Watford City.",
+   "pros": [
+    "Online membership application",
+    "Members who move away keep their membership",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility is by residence only; its page names no work, employer or family path",
+    "Join cost and minimum deposit not stated"
+   ],
+   "website": "https://www.dakotawestcu.com",
+   "best_for": "Residents of western North Dakota near its listed towns",
+   "categories": [],
+   "sources": [
+    "https://dakotawestcu.com/member-services/",
+    "https://dakotawestcu.com/savings-accounts/"
+   ],
+   "verified_date": "2026-12-24"
+  },
+  {
+   "slug": "nebraska-energy",
+   "name": "Nebraska Energy Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Columbus",
+   "hq_state": "NE",
+   "founded": 1944,
+   "members_approx": 12234,
+   "assets_b_approx": 0.33,
+   "charter": "federal",
+   "ncua_charter": 24286,
+   "fom": {
+    "summary": "Employees of entities in the electrical power generation, transmission and distribution industry in Nebraska, South Dakota, Wyoming and Colorado, and their immediate and extended family; employees of Nebraska municipalities; students of Nebraska Lineman or Wind and Solar School; retirees and board members of approved organizations; and employees of companies providing products or services to Nebraska's electrical power industry.",
+    "easy_path": "Be family of an eligible person, or work for a Nebraska municipality.",
+    "anyone_can_join": false,
+    "join_cost": "$25 minimum savings balance"
+   },
+   "products_brief": "Columbus, Nebraska credit union serving electrical power industry employees, Nebraska municipal employees and their families.",
+   "blurb": "Nebraska Energy Federal Credit Union is a federal-chartered credit union based in Columbus, NE, organized in 1944. It reported 12,234 members and $326 million in assets to the NCUA (September 30, 2026). Membership is open to electrical power industry employees in Nebraska, South Dakota, Wyoming and Colorado, their immediate and extended family, Nebraska municipal employees, and several related groups.",
+   "pros": [
+    "Extended family members qualify, not only immediate family",
+    "Employees of any Nebraska municipality qualify",
+    "Students of Nebraska Lineman or Wind and Solar School qualify",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "$25 minimum savings balance",
+    "No path open to anyone nationwide"
+   ],
+   "website": "https://www.ne-fcu.org",
+   "best_for": "Electrical power industry and Nebraska municipal employees and their families",
+   "categories": [],
+   "sources": [
+    "https://www.ne-fcu.org/learn/join-now",
+    "https://www.ne-fcu.org/save/savings"
+   ],
+   "verified_date": "2026-12-24"
   }
  ]
 }

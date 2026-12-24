@@ -62,6 +62,34 @@
    "state": "RI",
    "reason": "no membership or eligibility statement on any readable coastal1.org page; likely membership URLs return a Cloudflare challenge",
    "date": "2026-12-23"
+  },
+  {
+   "charter": 65078,
+   "name": "Community Choice Credit Union",
+   "state": "IA",
+   "reason": "comchoicecu.org/unbank/become-a-member and /unbank/open-an-account list the Iowa counties it serves but state no eligibility rule (live/work, family, deposit)",
+   "date": "2026-12-24"
+  },
+  {
+   "charter": 65722,
+   "name": "Freedom Northwest Credit Union",
+   "state": "ID",
+   "reason": "fnwcu.org/about-us/join-us says only to call about its field of membership; the disclosures refer to a common bond defined in unpublished Articles of Incorporation",
+   "date": "2026-12-24"
+  },
+  {
+   "charter": 68248,
+   "name": "Forum Credit Union",
+   "state": "IN",
+   "reason": "No page on forumcu.com states its field of membership (FAQ, new-to-forum, OpenAccount, savings, history pages read); several pages could not be fetched",
+   "date": "2026-12-24"
+  },
+  {
+   "charter": 62172,
+   "name": "Consumers Credit Union",
+   "state": "MI",
+   "reason": "consumerscu.org/membership-eligibility could not be fetched; the about page says only that its field of membership 'includes nearly everyone'",
+   "date": "2026-12-24"
   }
  ]
 }

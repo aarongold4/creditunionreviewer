@@ -32,6 +32,11 @@ WEBSITE_OVERRIDES = {
     61336: "https://www.community-credit-union.org",
     7573: "https://www.cofcu.org",
     61522: "https://vibecu.com",  # www.vibecu.com returned 404 on 2026-12-21
+    # www. host fails to connect or TLS handshake (2026-12-24); the bare domain loads the credit union's site.
+    4746: "https://nhfcu.org",
+    66710: "https://heartlandcu.org",
+    63899: "https://members1cu.com",
+    64462: "https://nshcu.virtualcu.net",
 }
 
 # NCUA's call-report CITY field is cut at 15 characters; full names confirmed on mapping.ncua.gov.

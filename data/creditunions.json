@@ -1,8 +1,8 @@
 {
  "meta": {
-  "last_verified": "2026-12-21",
+  "last_verified": "2026-12-24",
   "schema_version": "1.1",
-  "count": 331,
+  "count": 356,
   "sources": "Credit union websites (membership and rate pages) and NCUA Credit Union Locator records (charter, HQ, status, members, assets); ncua_charter holds each NCUA charter number.",
   "author": "Nathan Blake"
  },
@@ -32,7 +32,7 @@
    },
    "rates_note": "Certificate specials and auto loan rates regularly beat national bank averages; verify current APYs on navyfederal.org before deciding.",
    "pros": [
-    "Largest credit union in the country with 350+ branches, many on or near bases worldwide",
+    "Largest credit union in the country with 360+ branches, many on or near bases worldwide",
     "Certificate specials and auto rates regularly among the best available anywhere",
     "Generous family eligibility — one service member can open the door for parents, grandparents, siblings, children and grandchildren",
     "24/7 phone support staffed for military time zones"
@@ -165,7 +165,7 @@
    "charter": "federal",
    "ncua_charter": 24212,
    "fom": {
-    "summary": "Current and retired employees of California public and private schools, colleges, and education-related organizations, plus immediate family members of existing members.",
+    "summary": "California school employees and retirees, employees of companies that primarily serve eligible California schools or districts, college students in eligible education programs with a student-teaching requirement, plus immediate family members of existing members.",
     "easy_path": null,
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit"
@@ -211,10 +211,10 @@
    "charter": "state",
    "ncua_charter": 62604,
    "fom": {
-    "summary": "Anyone who lives, works, worships or goes to school in Washington or select Oregon and Idaho counties; employees, volunteers or retirees of BECU, Boeing or any credit union, and their family; and members or donors of its partner associations (UW and WSU alumni associations, KEXP, Sea Hawkers, GoWest Foundation, BECU Foundation). BECU says that if none apply you can still apply, and it may donate to a qualifying association on your behalf.",
+    "summary": "Anyone who lives, works, worships or goes to school in Washington or select Oregon and Idaho counties; employees, volunteers or retirees of BECU, Boeing or any credit union, and their family; members or donors of its partner associations (UW and WSU alumni associations, KEXP, Sea Hawkers, GoWest Foundation, BECU Foundation); and South Carolina residents who visit BECU's North Charleston Neighborhood Financial Center and donate $1 or more to the BECU Foundation. BECU says that if none apply you can still apply, and it may donate to a qualifying association on your behalf.",
     "easy_path": "Washington residency is the wide-open door — no employer connection needed despite the name.",
     "anyone_can_join": false,
-    "join_cost": "Free: BECU says membership is free and starts when you open your first savings account (no minimum balance)"
+    "join_cost": "Free: BECU says membership is free and starts when you open your first savings account; its rate schedule says savings accounts opened online may require a $5 minimum opening deposit."
    },
    "products": {
     "checking": "Free checking with no monthly fees; Checking with Member Advantage pays a higher rate on the first $500",
@@ -321,20 +321,20 @@
    },
    "rates_note": "Certificate flexibility (bump and add-on options) is a differentiator; verify current APYs at americafirst.com.",
    "pros": [
-    "$1 membership deposit and broad six-state eligibility",
+    "$1 membership deposit and broad Mountain West eligibility (Utah, Nevada, Arizona, Idaho, New Mexico, plus parts of Oregon and California)",
     "Add-on and bump-rate certificates are unusually flexible",
     "Strong auto loan rates across the Mountain West",
     "Large branch and ATM network in Utah and Nevada"
    ],
    "cons": [
-    "No path to join from outside the six-state footprint",
+    "No path to join from outside its Mountain West footprint unless family, household or an employer group qualifies you",
     "Base savings rate is low — yields live in certificates",
     "Branch density drops quickly outside Utah/Nevada"
    ],
    "editorial": [
     "America First is the Mountain West's dominant credit union, with a footprint spanning six states and a $1 membership share that makes it one of the cheapest financial institutions in America to join. In Utah it is functionally a default banking choice, with branch density rivaling any bank.",
     "Its most underrated products are its flexible certificates. Add-on certificates let you keep contributing after opening — rare in the industry and ideal for savers building toward a goal at a locked rate — while bump options hedge against rising rates. For disciplined savers this flexibility can beat a slightly higher headline APY elsewhere.",
-    "Auto lending is the other pillar, with pricing that consistently undercuts regional banks. The main limitation is simply geography: live outside the six-state zone with no qualifying family member, and America First is off the table."
+    "Auto lending is the other pillar, with pricing that consistently undercuts regional banks. The main limitation is simply geography: live outside its Mountain West footprint with no qualifying family member, and America First is off the table."
    ],
    "website": "https://www.americafirst.com",
    "best_for": "Mountain West residents and certificate ladder builders",
@@ -368,7 +368,7 @@
    "rates_note": "Alliant prices deposits against online banks, not branch banks; verify current APYs at alliantcreditunion.org.",
    "pros": [
     "Effectively open to anyone in the US — Alliant even pays the qualifying association fee",
-    "High-yield savings and checking rates that compete with the best online banks",
+    "High-yield savings (3.01% APY from $100) that competes with online banks; checking pays a modest 0.25% APY",
     "No overdraft fees and generous ATM rebates",
     "Polished, genuinely good mobile app"
    ],
@@ -403,10 +403,10 @@
    "charter": "federal",
    "ncua_charter": 24692,
    "fom": {
-    "summary": "People who live, work, worship, or attend school in qualifying areas of Utah, Idaho, Montana, Arizona, Nevada, and New Mexico; employees of select groups; and family of members. Membership in a partner association can also qualify residents of its footprint states.",
-    "easy_path": "Within its six-state footprint, association membership (small one-time fee) covers nearly everyone who doesn't otherwise qualify.",
+    "summary": "People who live, work or go to school in Mountain America's eligible communities (it lists branches in Utah, Arizona, Idaho, Nevada and Montana), relatives and household members of members, and employees, volunteers or members of a Select Employer Group or affiliated association.",
+    "easy_path": "Within its footprint, most people qualify by residence; otherwise an employer group or affiliated association, or a relative who is a member, can get you in.",
     "anyone_can_join": false,
-    "join_cost": "$1 minimum deposit; small association fee if joining that way"
+    "join_cost": "$1 minimum deposit to open primary savings"
    },
    "products": {
     "checking": "Free and rewards checking tiers",
@@ -423,12 +423,12 @@
    ],
    "cons": [
     "Aggressive growth means a more sales-forward culture than typical credit unions",
-    "Outside the Mountain West there's no way in",
+    "Outside its five-state footprint you need a family member, household member or employer-group or association link",
     "Fee schedule is longer than minimalist rivals like Alliant"
    ],
    "editorial": [
     "Mountain America is the fastest-growing of the big Mountain West credit unions and the most commercially ambitious — it advertises heavily, opens branches aggressively, and runs a business-banking operation that rivals community banks. Members get a full-service institution that doesn't make you go elsewhere for any major product.",
-    "That ambition shows up in the member experience both ways. The technology and branch coverage are excellent, and its certificate specials are genuinely worth tracking. But the culture is more sales-oriented than the sleepy local CU stereotype — expect to be offered products. Eligibility is broad within Utah, Idaho, Montana, Arizona, Nevada, and New Mexico, including an association route, but it remains a regional institution by design."
+    "That ambition shows up in the member experience both ways. The technology and branch coverage are excellent, and its certificate specials are genuinely worth tracking. But the culture is more sales-oriented than the sleepy local CU stereotype — expect to be offered products. Eligibility is broad in the communities it serves across Utah, Arizona, Idaho, Nevada and Montana, with employer-group, association and family routes, but it remains a regional institution by design."
    ],
    "website": "https://www.macu.com",
    "best_for": "Mountain West households wanting one full-service institution",
@@ -464,7 +464,7 @@
    "rates_note": "Auto pricing and the no-annual-fee cash-back card are the headline products; checking pays only a token APY. Verify rates at rbfcu.org.",
    "pros": [
     "Free checking with no minimum balance games",
-    "CashBack Rewards card pays a flat 2% with no annual fee — rare at any institution",
+    "World Cash Back Mastercard pays unlimited 2% cash back with no annual fee",
     "Consistently low Texas auto loan pricing",
     "$1 membership share"
    ],
@@ -501,15 +501,15 @@
     "join_cost": "$5 minimum deposit"
    },
    "products": {
-    "checking": "Free checking with early payday and no monthly fees",
+    "checking": "Free checking with no monthly fees, plus a High Yield Checking option (7.00% APY on the first $500 with $2,000 in monthly deposits)",
     "savings": "Share savings plus money markets; rates are fair",
-    "cds": "Certificates with seasonal specials",
+    "cds": "Certificates from $500 (Smart Start from $50), with an 18-month term currently paying the top rate",
     "loans": "Low auto rates, mortgages, and credit cards (APRs from 15.75%)"
    },
-   "rates_note": "Suncoast's pricing edge is on auto loans; its credit card APRs now start at 15.75% (secured card). Verify at suncoast.com.",
+   "rates_note": "Suncoast's pricing edge is on auto loans; its credit card APRs now start at 15.75% (Rewards Platinum and Share Secured Visa). Verify at suncoast.com.",
    "pros": [
     "Largest credit union in Florida with broad county-based eligibility",
-    "Donates a slice of debit card activity to local education foundations",
+    "Donates four cents per debit card use to the Suncoast Credit Union Foundation for local youth programs and scholarships",
     "Consistently sharp auto loan pricing",
     "Big branch network across the Florida peninsula"
    ],
@@ -792,12 +792,12 @@
     "Truly open nationwide membership with a simple $5 deposit",
     "Promotional certificate terms that can compete nationally",
     "Strong home equity and mortgage operation",
-    "Long Island and Queens branches for locals"
+    "Long Island and New York City branches for locals"
    ],
    "cons": [
-    "Branches are on Long Island plus one in Queens — everyone else is online-only",
+    "Branches are on Long Island and in New York City (Queens and Manhattan); everyone else banks online or through Co-op shared branches",
     "Rename from Bethpage to FourLeaf may confuse searchers",
-    "Checking rate tiers require activity hoops"
+    "Free Checking's 0.40% APY requires eStatements, a direct deposit and 10 debit card purchases every month"
    ],
    "editorial": [
     "FourLeaf Federal Credit Union — the former Bethpage FCU, renamed — is Long Island's biggest credit union and one of the few large ones with a completely open national charter: $5 opens a share account from any state, no donation or association required. That simplicity has made it a national favorite, though today the competitive deposit rates are in its promotional certificate terms; standard certificates and the money market pay far less.",
@@ -877,7 +877,7 @@
     "checking": "Max Checking pays a high APY on balances up to $15,000 — one of the largest rewards-checking caps anywhere",
     "savings": "Standard savings plus money markets",
     "cds": "Certificates with regular specials",
-    "loans": "Top-3 credit union mortgage lender nationally; strong autos and HELOCs"
+    "loans": "Mortgages, auto loans and HELOCs"
    },
    "rates_note": "Max Checking's high rate on up to $15,000 (with activity requirements) is among the best rewards checking deals in the US; verify at lmcu.org.",
    "pros": [
@@ -887,7 +887,7 @@
     "Dual Michigan/Florida branch footprint"
    ],
    "cons": [
-    "Max Checking requires direct deposit, logins, and 10 debit transactions monthly",
+    "Max Checking requires a direct deposit or ACH deposit, 10 debit or credit card purchases, 4 online or mobile logins and eStatements every month",
     "Outside MI/FL you're online-only",
     "Base savings rate is forgettable"
    ],
@@ -1008,7 +1008,7 @@
     "join_cost": "$5 minimum deposit"
    },
    "products": {
-    "checking": "Truly free checking with early payday",
+    "checking": "Truly free checking (Totally Fair Checking: no monthly fee or minimum balance)",
     "savings": "Share savings plus money markets; consistent saver programs",
     "cds": "Certificates with fair, steady pricing",
     "loans": "Autos, mortgages, and small-dollar loan alternatives to payday lending"
@@ -1053,7 +1053,7 @@
     "join_cost": "$0 to member: Patelco funds the $1 savings deposit and first-year FFA dues"
    },
    "products": {
-    "checking": "Free checking, plus an interest checking option",
+    "checking": "Free checking, Interest Checking, and Plus Checking ($6.95 a month with ATM fee rebates)",
     "savings": "Regular and ScoreUp savings (currently a flat minimal APY at all tiers)",
     "cds": "Certificates with frequent specials",
     "loans": "Autos, mortgages, HELOCs sized for Bay Area values"
@@ -1104,15 +1104,15 @@
     "cds": "Certificates, plus a 'Brighter Day' savings account with a higher rate on a capped balance",
     "loans": "Autos, mortgages, cards, and significant member business lending"
    },
-   "rates_note": "Redstone runs frequent certificate promotions; verify at redfcu.org.",
+   "rates_note": "Redstone sets its certificate rates weekly; verify at redfcu.org.",
    "pros": [
     "Alabama's largest credit union, anchored to Huntsville's aerospace economy",
     "Large branch network across north Alabama and into Tennessee",
-    "Frequent certificate specials",
+    "Weekly-set certificate rates, plus Starter and No-Penalty certificates",
     "Thousands of Membership Partner organizations, plus a free AUSA chapter path"
    ],
    "cons": [
-    "Outside the AL/TN region there's no way in",
+    "Branches and mortgages are limited to the AL/TN region (mortgages on AL and TN property, limited GA)",
     "Everyday rates are middling between promos",
     "Fee schedule is longer than minimalist peers"
    ],
@@ -1146,14 +1146,14 @@
    },
    "products": {
     "checking": "Xtraordinary Checking with a high APY on balances up to $25,000 with activity requirements",
-    "savings": "Standard savings plus strong money markets",
+    "savings": "Standard savings plus a tiered money market (1.95% APY from $20,000)",
     "cds": "Standard certificates with a $5,000 minimum, plus limited-time specials",
     "loans": "Autos, RVs and powersports specialty lending, mortgages"
    },
    "rates_note": "Connexus rewards checking (up to $25,000 cap) and its CDs are perennial national leaderboard entries; verify at connexuscu.org.",
    "pros": [
     "Anyone in the US can join for a one-time $5 association fee",
-    "Rewards checking pays a leading APY on up to $25,000 — the highest cap in the category",
+    "Xtraordinary Checking pays 4.50% APY on balances up to $25,000 when monthly requirements are met",
     "Its limited-time certificate special is nationally competitive",
     "Strong specialty lending (RVs, boats, powersports)"
    ],
@@ -1336,13 +1336,13 @@
    "charter": "federal",
    "ncua_charter": 10920,
    "fom": {
-    "summary": "Anyone who lives or works in Arkansas, plus family of members.",
+    "summary": "Anyone who lives or works in Arkansas, or has a family member who is a member; employees or members of more than 700 partner employers and organizations (including some outside Arkansas).",
     "easy_path": "Statewide Arkansas eligibility — anyone in the state can join.",
     "anyone_can_join": false,
-    "join_cost": "$5 minimum deposit"
+    "join_cost": "$5 membership deposit in a share savings account (must keep a $5 balance); the American Consumer Council's one-time $10 fee is paid by Arkansas Federal"
    },
-   "products_brief": "Statewide eligibility, free checking, competitive auto loans, and growing digital tools.",
-   "blurb": "Arkansas Federal is the state's largest credit union and one of the simplest to join — any Arkansas resident qualifies. It competes hard on auto lending and keeps checking free, making it the natural first comparison against Arkansas banks.",
+   "products_brief": "Statewide Arkansas eligibility, Everyday Checking with no minimum balance (avoid the $3 paper-statement fee with eStatements), and free online and mobile banking.",
+   "blurb": "Arkansas Federal is the largest credit union headquartered in Arkansas by assets reported to the NCUA (September 30, 2026), and it is open to anyone who lives or works in Arkansas, with a $5 membership deposit. Its Everyday Checking has no minimum balance, and the $3 monthly paper-statement fee is avoided with eStatements.",
    "pros": [
     "Open to all Arkansans",
     "Sharp auto loan pricing in-state"
@@ -1353,7 +1353,12 @@
    ],
    "website": "https://www.afcu.org",
    "best_for": "Arkansas residents",
-   "categories": []
+   "categories": [],
+   "sources": [
+    "https://www.afcu.org/membership/",
+    "https://www.afcu.org/spend-and-save/checking/"
+   ],
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "wescom",
@@ -1631,7 +1636,7 @@
     "summary": "Anyone who lives, works, worships, or attends school in any of 59 of Florida's 67 counties.",
     "easy_path": "59 of Florida's 67 counties qualify.",
     "anyone_can_join": false,
-    "join_cost": "$1 membership share ($50 minimum to open Regular Savings)"
+    "join_cost": "$50 minimum deposit to open Regular Savings"
    },
    "products_brief": "Fast-growing central Florida CU: free checking, plus interest checking with waivable monthly fees, big branch buildout, full lending.",
    "blurb": "MIDFLORIDA has expanded aggressively along the I-4 corridor and down the Gulf coast, pairing free checking with one of Florida's larger CU branch networks. A pragmatic full-service pick between Tampa and Orlando.",
@@ -1646,7 +1651,7 @@
    "website": "https://www.midflorida.com",
    "best_for": "I-4 corridor Floridians",
    "categories": [],
-   "verified_date": "2026-12-10",
+   "verified_date": "2026-12-24",
    "sources": [
     "https://www.midflorida.com/become-a-member",
     "https://www.midflorida.com/about-us/service-area",
@@ -2476,12 +2481,10 @@
    "website": "https://www.whitefishcu.com",
    "best_for": "Western and central Montanans, especially rural borrowers",
    "categories": [],
-   "verified_date": "2026-12-10",
+   "verified_date": "2026-12-24",
    "sources": [
-    "https://www.whitefishcu.com/Your-Credit-Union/About-Us/Join-us",
     "https://www.whitefishcu.com/Accounts/Savings/Savings-Account",
-    "https://www.whitefishcu.com/Your-Credit-Union/About-Us/Credit-Union-Difference",
-    "https://www.cutimes.com/amp/2025/07/25/whitefish-cu-expands-fom-adding-16-montana-counties/"
+    "https://www.whitefishcu.com/Your-Credit-Union/About-Us/Credit-Union-Difference"
    ]
   },
   {
@@ -3406,7 +3409,7 @@
     "summary": "Black Hills says \"Everyone is eligible to apply\" for membership, and once you join you stay a member even if you are nowhere near its South Dakota and Montana branches.",
     "easy_path": "Anyone can apply online; branches are in South Dakota and Montana.",
     "anyone_can_join": true,
-    "join_cost": "$5 share deposit"
+    "join_cost": "$5 minimum deposit to Regular Savings, funded by BHFCU"
    },
    "products_brief": "Checking, savings, ag and business lending, mortgages, and auto loans across South Dakota.",
    "blurb": "Black Hills FCU serves South Dakota and Montana, says everyone is eligible to apply, and has a lending book that reflects the state's ranching and small-business economy.",
@@ -3424,7 +3427,7 @@
    "categories": [
     "small-business"
    ],
-   "verified_date": "2026-12-10",
+   "verified_date": "2026-12-24",
    "sources": [
     "https://www.bhfcu.com/join/get-started/membership-is-easy",
     "https://www.bhfcu.com/Join",
@@ -3459,7 +3462,7 @@
     "Eligibility concentrated in TN/VA Tri-Cities",
     "Limited national accessibility"
    ],
-   "website": "ecu.org",
+   "website": "https://www.ecu.org",
    "best_for": "Tri-Cities residents who want a CU that literally pays you back",
    "categories": [
     "cd-rates"
@@ -3764,7 +3767,7 @@
    "charter": "federal",
    "ncua_charter": 11307,
    "fom": {
-    "summary": "Anyone who lives, works, worships, or attends school in select Northern Virginia counties, plus school-community ties.",
+    "summary": "Anyone who lives, works, worships, volunteers or attends school in its Northern Virginia community area; faculty, staff, students and immediate families of 13 listed public school systems, and of George Mason University, Northern Virginia Community College and Shenandoah University (alumni too); immediate family and household members of members.",
     "easy_path": "Broad Northern Virginia community eligibility.",
     "anyone_can_join": false,
     "join_cost": "$5 share deposit"
@@ -3780,12 +3783,12 @@
     "NoVA eligibility only",
     "No relation to the tech company (worth saying out loud)"
    ],
-   "website": "applefcu.org",
+   "website": "https://www.applefcu.org",
    "best_for": "Northern Virginia savers and educators",
    "categories": [
     "cd-rates"
    ],
-   "verified_date": "2026-12-10",
+   "verified_date": "2026-12-24",
    "sources": [
     "https://www.applefcu.org/join-now",
     "https://www.applefcu.org/membership",
@@ -4987,7 +4990,7 @@
     "https://www.pffcu.org/membership/become-a-member/",
     "https://www.pffcu.org/membership/pffcu-member-bonus-payout/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "south-carolina-federal",
@@ -5396,7 +5399,7 @@
     "summary": "People who live, work, worship, attend school or regularly do business in Coconino, Gila, La Paz, Maricopa, Mohave, Navajo, Pima, Pinal, Yavapai or Yuma counties in Arizona, family or household members of members, and people who donate at least $15 to Local First Arizona.",
     "easy_path": "A donation of at least $15 to Local First Arizona, or any connection to one of the ten listed counties.",
     "anyone_can_join": false,
-    "join_cost": "Not stated ($15 minimum Local First Arizona donation if joining by donation)"
+    "join_cost": "No minimum opening deposit on the Savings Account ($15 minimum Local First Arizona donation if joining by donation)"
    },
    "products_brief": "Phoenix, Arizona credit union serving ten Arizona counties.",
    "blurb": "Arizona Financial Credit Union is a state-chartered credit union based in Phoenix, AZ, organized in 1936. It reported 187,788 members and $3.9 billion in assets to the NCUA (September 30, 2026). Membership is open to people connected to ten Arizona counties, their families, and people who donate at least $15 to Local First Arizona.",
@@ -5407,17 +5410,17 @@
     "Federally insured by the NCUA"
    ],
    "cons": [
-    "Its pages do not say whether the donation path is open outside Arizona",
-    "Pages read do not state a minimum deposit to join"
+    "Its pages do not say whether the donation path is open outside Arizona"
    ],
    "website": "https://www.arizonafinancial.org",
    "best_for": "Residents of Phoenix, Tucson and other listed Arizona counties",
    "categories": [],
    "sources": [
     "https://www.arizonafinancial.org/about-arizona-financial-credit-union-azfcu",
-    "https://www.arizonafinancial.org/open-account"
+    "https://www.arizonafinancial.org/open-account",
+    "https://www.arizonafinancial.org/savings-account"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "logix",
@@ -5453,7 +5456,7 @@
    "sources": [
     "https://www.logixbanking.com/about-us/become-a-member"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "elevations",
@@ -5491,7 +5494,7 @@
     "https://www.elevationscu.com/resources/become-a-member",
     "https://www.elevationscu.com/resources/faqs"
    ],
-   "verified_date": "2026-12-09"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "charter-oak",
@@ -5524,9 +5527,9 @@
    "best_for": "People in New London and Windham counties, Connecticut",
    "categories": [],
    "sources": [
-    "https://charteroak.org/membership/"
+    "https://charteroak.org/become-a-member/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "tidemark",
@@ -5562,9 +5565,9 @@
    "sources": [
     "https://www.tidemarkfcu.org/who-can-join/",
     "https://www.tidemarkfcu.org/membership/",
-    "https://tidemarkfcu.org/earn/savings-account"
+    "https://www.tidemarkfcu.org/savings/savings-account/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "campus-usa",
@@ -5601,7 +5604,7 @@
    "sources": [
     "https://campuscu.com/about/member-benefits/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "georgia-united",
@@ -5638,7 +5641,7 @@
    "sources": [
     "https://gucu.org/open-an-account/become-a-member"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "aloha-pacific",
@@ -5712,7 +5715,7 @@
    "sources": [
     "https://www.dupaco.com/about/join"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "westmark",
@@ -5748,7 +5751,7 @@
    "sources": [
     "https://www.westmark.org/membership/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "state-farm-fcu",
@@ -5784,7 +5787,7 @@
    "sources": [
     "https://www.statefarmfcu.com/about-us/become-a-member/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "indiana-members",
@@ -5801,7 +5804,7 @@
     "summary": "Anyone who lives or works in listed counties in Central Indiana, Southern Indiana or parts of Northern Kentucky, plus their immediate family.",
     "easy_path": "Live or work in an eligible Indiana or Northern Kentucky county.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$5 minimum balance to open and maintain Membership Savings"
    },
    "products_brief": "Indianapolis, Indiana credit union serving Central and Southern Indiana and parts of Northern Kentucky.",
    "blurb": "Indiana Members Credit Union is a state-chartered credit union based in Indianapolis, IN, organized in 1956. It reported 167,554 members and $3.6 billion in assets to the NCUA (September 30, 2026). Anyone who lives or works in Central Indiana, Southern Indiana or parts of Northern Kentucky can join.",
@@ -5811,16 +5814,16 @@
     "Federally insured by the NCUA"
    ],
    "cons": [
-    "Not open outside its Indiana and Northern Kentucky service area",
-    "Join deposit amount not stated on its site"
+    "Not open outside its Indiana and Northern Kentucky service area"
    ],
    "website": "https://www.imcu.com",
    "best_for": "People in Central and Southern Indiana and Northern Kentucky",
    "categories": [],
    "sources": [
-    "https://www.imcu.com/connect/about-us"
+    "https://www.imcu.com/connect/about-us",
+    "https://www.imcu.com/personal/accounts/savings"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "mazuma",
@@ -5855,7 +5858,7 @@
    "sources": [
     "https://www.mazuma.org/join-us"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "l-and-n",
@@ -5891,7 +5894,7 @@
     "https://www.lnfcu.com/about-lnfcu",
     "https://www.lnfcu.com/savings-accounts"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "workers-cu",
@@ -5929,7 +5932,7 @@
     "https://www.wcu.com/become-a-member",
     "https://www.wcu.com/docs/default-source/disclaimers-disclosures/federal-field-of-membership-for-members-2024_10-24_final.pdf?sfvrsn=3bc028c1_1"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "tower-fcu",
@@ -5964,10 +5967,9 @@
    "best_for": "People with a sponsor, partner-employer or family tie, or willing to make a $35 donation",
    "categories": [],
    "sources": [
-    "https://www.towerfcu.org/eligibility/",
     "https://www.towerfcu.org/about/membership"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "maine-state",
@@ -6001,9 +6003,10 @@
    "best_for": "Central and southern Maine residents and Maine state employees and retirees",
    "categories": [],
    "sources": [
-    "https://www.mainestatecu.org/get-started/"
+    "https://www.mainestatecu.org/get-started/",
+    "https://www.mainestatecu.org/checking-and-savings/savings/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "united-fcu",
@@ -6056,7 +6059,7 @@
    "charter": "state",
    "ncua_charter": 68651,
    "fom": {
-    "summary": "People who live, work, worship, volunteer, go to school or do business in listed Minnesota and Wisconsin counties, immediate family of members, employees of listed partner organizations, and those who meet none of these by making a one-time $10 donation to the Blaze Foundation.",
+    "summary": "People who live, work, worship, volunteer, go to school or do business in listed Minnesota and Wisconsin counties, immediate family of members, employees and members of listed partner organizations, members of the University of Minnesota Alumni Association, and those who meet none of these by making a one-time $10 donation to the Blaze Foundation.",
     "easy_path": "A one-time $10 donation to the Blaze Foundation if no other path applies.",
     "anyone_can_join": false,
     "join_cost": "$10 Share Savings opening deposit ($10 Blaze Foundation donation if joining by donation)"
@@ -6080,7 +6083,7 @@
     "https://blazecu.com/about/join-blaze",
     "https://blazecu.com/personal/save/savings-accounts"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "multipli",
@@ -6117,7 +6120,7 @@
     "https://multiplicu.com/join-multipli/",
     "https://multiplicu.com/savings/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "navigator",
@@ -6152,10 +6155,10 @@
    "best_for": "Gulf Coast residents and Ingalls Shipbuilding employees and retirees",
    "categories": [],
    "sources": [
-    "https://navigatorcu.org/membership",
+    "https://navigatorcu.org/about-navigator/why-navigator/",
     "https://navigatorcu.org/savings/savings-account/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "altana",
@@ -6192,7 +6195,7 @@
    "sources": [
     "https://altanafcu.org/join-us/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "allegacy",
@@ -6227,11 +6230,10 @@
    "best_for": "North Carolina residents and employees of Allegacy partner companies",
    "categories": [],
    "sources": [
-    "https://www.allegacy.org/become-a-member/",
-    "https://www.allegacy.org/family-referrals/",
+    "https://allegacy.org/about/membership",
     "https://allegacy.org/sites/default/files/2026-04/truth-in-savings.pdf"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "town-and-country-nd",
@@ -6267,7 +6269,7 @@
     "https://www.townandcountry.org/about/membership/open-an-account",
     "https://www.townandcountry.org/about/about/whats-a-credit-union/become-a-member"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "metro-omaha",
@@ -6305,7 +6307,7 @@
     "https://metrofcu.org/get-started/metro",
     "https://www.metrofcu.org/accounts"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "triangle",
@@ -6322,7 +6324,7 @@
     "summary": "People who work or live in Hillsborough, Merrimack, Belknap, Rockingham or Cheshire County, NH, or Franklin, Worcester, Middlesex or Essex County, MA.",
     "easy_path": "Live or work in one of its nine New Hampshire and Massachusetts counties.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$25 initial deposit (Primary Savings)"
    },
    "products_brief": "Nashua, New Hampshire credit union serving nine New Hampshire and Massachusetts counties.",
    "blurb": "Triangle Credit Union is a state-chartered credit union based in Nashua, NH, organized in 1939. It reported 53,052 members and $864 million in assets to the NCUA (September 30, 2026). Membership is open to people who work or live in five listed New Hampshire counties and four listed Massachusetts counties.",
@@ -6342,7 +6344,7 @@
    "sources": [
     "https://www.trianglecu.org/about-us/join-triangle/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "financial-resources",
@@ -6380,7 +6382,7 @@
    "sources": [
     "https://myfinancialresources.org/home/about-us/membership/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "del-norte",
@@ -6416,7 +6418,7 @@
    "sources": [
     "https://www.dncu.com/join/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "great-basin",
@@ -6454,7 +6456,7 @@
     "https://www.greatbasin.org/about/open-an-account/",
     "https://www.greatbasin.org/merger-faqs/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "broadview",
@@ -6491,7 +6493,7 @@
     "https://www.broadviewfcu.com/about-us/membership-eligibility/",
     "https://www.broadviewfcu.com/acc/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "seven-seventeen",
@@ -6529,7 +6531,7 @@
     "https://www.717cu.com/membership-and-share-account-agreement-and-disclosure",
     "https://www.717cu.com/personal/checking-savings/checking/checking-faqs"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "weokie",
@@ -6566,7 +6568,7 @@
     "https://www.weokie.org/open-an-account",
     "https://www.weokie.org/accounts/membership-savings"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "rivermark",
@@ -6602,7 +6604,7 @@
    "sources": [
     "https://www.rivermarkcu.org/discover/join"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "trumark",
@@ -6640,7 +6642,7 @@
     "https://www.trumarkonline.org/credit-union-eligibility/",
     "https://www.trumark.com/personal/open-an-account"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "greenwood",
@@ -6681,7 +6683,7 @@
     "https://greenwoodcu.org/about/frequently-asked-questions/",
     "https://greenwoodcu.org/about-us/member/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "srp",
@@ -6718,7 +6720,7 @@
     "https://srpfcu.org/become-a-member/",
     "https://srpfcu.org/bank/accounts/savings-accounts/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "levo",
@@ -6755,7 +6757,7 @@
     "https://www.levo.org/become-a-member",
     "https://www.levo.org/heritage"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "ascend",
@@ -6793,7 +6795,7 @@
     "https://ascend.org/eligibility",
     "https://ascend.org/faq/does-it-cost-anything-to-join-ascend"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "eecu",
@@ -6830,7 +6832,7 @@
    "sources": [
     "https://eecu.org/about-us/about-eecu/membership-requirements"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "canyon-view",
@@ -6867,7 +6869,7 @@
     "https://www.canyonviewcu.com/membership/join",
     "https://www.canyonviewcu.com/membership/become-a-member"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "northwest-fcu",
@@ -6884,7 +6886,7 @@
     "summary": "Employees of partner businesses, employees, volunteers or members of partner organizations, employees and retirees of listed U.S. government agencies, and immediate family and household members of members.",
     "easy_path": "Work for, volunteer with or belong to one of its listed partner organizations.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$1 initial deposit in Primary Savings"
    },
    "products_brief": "Herndon, Virginia credit union serving partner employers, organizations and listed federal agencies.",
    "blurb": "Northwest Federal Credit Union is a federal-chartered credit union based in Herndon, VA, organized in 1947. It reported 264,659 members and $4.6 billion in assets to the NCUA (September 30, 2026). Membership is open to employees of partner businesses, employees, volunteers and members of partner organizations, employees and retirees of listed federal agencies, and members' families and households.",
@@ -6895,17 +6897,17 @@
     "Federally insured by the NCUA"
    ],
    "cons": [
-    "Requires a tie to a listed employer, organization or agency, or to a member",
-    "Its membership pages do not state the deposit needed to join"
+    "Requires a tie to a listed employer, organization or agency, or to a member"
    ],
    "website": "https://www.nwfcu.org",
    "best_for": "Federal employees and people tied to its partner organizations",
    "categories": [],
    "sources": [
     "https://www.nwfcu.org/membership/become-a-member/",
-    "https://www.nwfcu.org/membership/"
+    "https://www.nwfcu.org/membership/",
+    "https://www.nwfcu.org/files/nwfcu-savings-accounts.pdf"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "northcountry",
@@ -6941,7 +6943,7 @@
    "sources": [
     "https://www.northcountry.org/about/explore/membership"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "numerica",
@@ -6977,7 +6979,7 @@
    "sources": [
     "https://www.numericacu.com/membership"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "uw-credit-union",
@@ -7016,7 +7018,7 @@
     "https://www.uwcu.org/about-us/become-a-member",
     "https://www.uwcu.org/savings-and-investments/savings-accounts"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "first-choice-america",
@@ -7031,12 +7033,12 @@
    "ncua_charter": 3264,
    "fom": {
     "summary": "People who work, reside, worship or attend school in Hancock, Brooke or Ohio County, WV, Jefferson County, OH, Benwood and McMechen, WV, Bellaire and Shadyside, OH, or listed Washington County, PA townships; local businesses there; community volunteers; retirees of employers in its field; spouses of deceased people in its field; and immediate family and household members.",
-    "easy_path": "Be an immediate family or household member of a member.",
+    "easy_path": "Live, work, worship or attend school in its listed West Virginia, Ohio or Pennsylvania communities.",
     "anyone_can_join": false,
     "join_cost": "$5 share deposit"
    },
    "products_brief": "Weirton, West Virginia credit union serving the Northern Panhandle and nearby Ohio and Pennsylvania communities.",
-   "blurb": "First Choice America Community Federal Credit Union is a federal-chartered credit union based in Weirton, WV, organized in 1939. It reported 30,371 members and $711 million in assets to the NCUA (September 30, 2026). Membership is open to people in listed West Virginia, Ohio and Pennsylvania communities, local businesses, community volunteers and family and household members of members.",
+   "blurb": "First Choice America Community Federal Credit Union is a federal-chartered credit union based in Weirton, WV, organized in 1939. It reported 30,371 members and $711 million in assets to the NCUA (September 30, 2026). Membership is open to people in listed West Virginia, Ohio and Pennsylvania communities, local businesses, community volunteers and immediate family and household members.",
    "pros": [
     "$5 share opens membership",
     "Community volunteers can join",
@@ -7056,7 +7058,7 @@
     "https://firstchoiceamericacu.org/saving/saving-accounts/",
     "https://firstchoiceamericacu.org/membership/fees/"
    ],
-   "verified_date": "2026-12-10"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "meridian-trust",
@@ -7509,16 +7511,16 @@
     "summary": "Anyone who lives, works, attends school or worships in 38 listed Iowa counties, 7 listed Illinois counties (Bureau, Carroll, Henry, Jo Daviess, Mercer, Rock Island, Whiteside) or 3 listed Wisconsin counties (Grant, Iowa, Lafayette).",
     "easy_path": "Live, work, attend school or worship in one of its listed counties.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$1 Membership Share account"
    },
    "products_brief": "Cedar Rapids, Iowa credit union serving listed Iowa, Illinois and Wisconsin counties.",
    "blurb": "Collins Community Credit Union is a state-chartered credit union based in Cedar Rapids, IA, organized in 1940. It reported 81,623 members and $1.5 billion in assets to the NCUA (September 30, 2026). Membership is open to anyone who lives, works, attends school or worships in its listed Iowa, Illinois and Wisconsin counties.",
    "pros": [
     "Eligibility covers listed counties in Iowa, Illinois and Wisconsin",
-    "Federally insured by the NCUA"
+    "Federally insured by the NCUA",
+    "$1 Membership Share establishes membership"
    ],
    "cons": [
-    "Join cost not stated on the page read",
     "No nationwide path to membership"
    ],
    "website": "https://www.collinscu.org",
@@ -7527,7 +7529,7 @@
    "sources": [
     "https://www.collinscu.org/about-us"
    ],
-   "verified_date": "2026-12-11"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "caped",
@@ -10746,7 +10748,7 @@
    "sources": [
     "https://www.nsfcu.org/get-involved/membership/become-a-member.html"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "all-in",
@@ -10763,7 +10765,7 @@
     "summary": "Active duty military, civilians and retirees attached to Fort Novosel, AL or the US Coast Guard Aviation Training Center in Mobile; members of the Fort Novosel/Wiregrass Chapter of the Association of the United States Army; people who live, work, worship or attend school in listed counties of Alabama, Florida, Georgia and Mississippi; relatives of current members; and employees of more than 800 businesses and organizations.",
     "easy_path": "Live, work, worship or attend school in one of its listed Alabama, Florida, Georgia or Mississippi counties, or be related to a member.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$5.00 minimum deposit to open a Savings Account"
    },
    "products_brief": "Daleville, Alabama credit union serving Fort Novosel, listed counties in four states, and partner employers.",
    "blurb": "All In Credit Union (ALL IN Federal Credit Union) is a federal-chartered credit union based in Daleville, AL, organized in 1966. It reported 218,492 members and $3.8 billion in assets to the NCUA (September 30, 2026). Membership is open to people attached to Fort Novosel and the Coast Guard Aviation Training Center in Mobile, people in listed counties of Alabama, Florida, Georgia and Mississippi, relatives of members, and employees of its partner businesses.",
@@ -10774,16 +10776,16 @@
     "Federally insured by the NCUA"
    ],
    "cons": [
-    "Its open-an-account page does not state the opening deposit",
     "Its page does not say whether the AUSA chapter path is open outside its area"
    ],
    "website": "https://allincu.com",
    "best_for": "Fort Novosel personnel and people in its listed Southeast counties",
    "categories": [],
    "sources": [
-    "https://allincu.com/why-us/open-an-account.html"
+    "https://allincu.com/why-us/open-an-account.html",
+    "https://allincu.com/save/savings.html"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "arkansas-superior",
@@ -10819,7 +10821,7 @@
    "sources": [
     "https://www.asfcu.coop/membership.html"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "pima",
@@ -10856,7 +10858,7 @@
    "sources": [
     "https://www.pimafederal.org/connect/become-a-member"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "travis",
@@ -10894,7 +10896,7 @@
     "https://www.traviscu.org/choose-travis",
     "https://www.traviscu.org/personal/open-your-new-tcu-account/"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "credit-union-of-denver",
@@ -10931,7 +10933,7 @@
    "sources": [
     "https://www.cudenver.com/About/Membership"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "nutmeg-state",
@@ -10945,7 +10947,7 @@
    "charter": "state",
    "ncua_charter": 68657,
    "fom": {
-    "summary": "People who live, work, worship, attend school or volunteer in Hartford, Middlesex, Tolland or New Haven counties or the Fairfield County towns of Bridgeport, Shelton, Stratford, Trumbull, Fairfield, Norwalk and Westport; spouses and immediate family of current or former members; and its employees. It also lists the American Consumer Council and Community Impact Fund as other ways to join.",
+    "summary": "People who live, work, worship, attend school or volunteer in Hartford, Middlesex, Tolland or New Haven counties or the Fairfield County towns of Bridgeport, Shelton, Stratford, Trumbull, Fairfield, Norwalk and Westport; spouses, immediate family and household members of current or former members; and its employees, retirees and volunteers. Its page adds: \"If none of the above applies, you are eligible for membership through our partnership programing\" with the American Consumer Council and Community Impact Fund.",
     "easy_path": "Live, work, worship, attend school or volunteer in its listed Connecticut counties and towns.",
     "anyone_can_join": false,
     "join_cost": "$5 minimum deposit to Share Savings"
@@ -10968,7 +10970,7 @@
     "https://nutmegstatefcu.org/belong/who-can-join/",
     "https://nutmegstatefcu.org/belong/become-a-member/"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "delaware-state-police",
@@ -11004,7 +11006,7 @@
    "sources": [
     "https://dspfcu.com/become-a-member"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "achieva",
@@ -11041,7 +11043,7 @@
     "https://www.achievacu.com/Home/Membership",
     "https://www.achievacu.com/FAQs/All"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "peach-state",
@@ -11079,7 +11081,7 @@
     "https://www.peachstatefcu.org/knowledge/who-can-join-peach-state",
     "https://www.peachstatefcu.org/knowledge/can-my-family-members-join-peach-state"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "university-of-hawaii",
@@ -11116,7 +11118,7 @@
     "https://www.uhfcu.com/new-account/",
     "https://www.uhfcu.com/savings/"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "community-1st",
@@ -11135,7 +11137,7 @@
     "anyone_can_join": false,
     "join_cost": "$5 deposit to share savings"
    },
-   "products_brief": "Ottumwa, Iowa credit union serving Southern and Central Iowa and northern Missouri counties.",
+   "products_brief": "Ottumwa, Iowa credit union serving Southern and Central Iowa and 14 Missouri counties.",
    "blurb": "Community 1st Credit Union is a state-chartered credit union based in Ottumwa, IA, organized in 1936. It reported 72,826 members and $1.1 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in 57 Southern and Central Iowa counties and 14 Missouri counties.",
    "pros": [
     "$5 deposit establishes membership",
@@ -11147,13 +11149,13 @@
     "Its page lists the counties only on a map"
    ],
    "website": "https://www.c1stcreditunion.com",
-   "best_for": "People in Southern and Central Iowa and northern Missouri",
+   "best_for": "People in Southern and Central Iowa and its Missouri counties",
    "categories": [],
    "sources": [
     "https://www.c1stcreditunion.com/resources/about-us/join/",
     "https://www.c1stcreditunion.com/join/"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "p1fcu",
@@ -11192,7 +11194,7 @@
     "https://www.p1fcu.org/general-questions",
     "https://www.p1fcu.org/ascend-checking"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "empeople",
@@ -11243,7 +11245,7 @@
    "charter": "state",
    "ncua_charter": 60062,
    "fom": {
-    "summary": "People employed in or retired from education in Kansas; employees of its Select Employer Groups; family of existing members; residents and employees of listed Kansas counties; and members of the American Consumer Council, which it completes at no additional cost.",
+    "summary": "People employed in or retired from education in Kansas; employees of its Select Employer Groups; family of existing members; residents and employees of listed Kansas counties; and members of the American Consumer Council (ACC). Its page says that if you do not meet one of its other requirements, it will sign you up for the ACC at no extra cost.",
     "easy_path": "Join the American Consumer Council through the credit union at no additional cost.",
     "anyone_can_join": false,
     "join_cost": "$1 share deposit; American Consumer Council at no additional cost"
@@ -11266,7 +11268,7 @@
     "https://www.cuofamerica.com/Learn-More/About-Us/Membership",
     "https://www.cuofamerica.com/Open-and-Apply"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "transcend",
@@ -11303,7 +11305,7 @@
     "https://www.transcendcu.com/connect/our-history",
     "https://www.transcendcu.com/accounts/personal-savings/regular-savings"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "barksdale",
@@ -11340,7 +11342,7 @@
     "https://www.bfcu.org/home/about-bfcu/jointoday/benefits-of-membership/membership-eligibility",
     "https://www.bfcu.org/home/personal-banking/banking/savings"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "jeanne-darc",
@@ -11375,9 +11377,9 @@
    "categories": [],
    "sources": [
     "https://www.jdcu.org/faq/who-can-join-jeanne-darc-credit-union/",
-    "https://www.jdcu.org/other-resources/faqs/membership/"
+    "https://www.jdcu.org/frequently-asked-questions-faqs/"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "first-financial-md",
@@ -11394,26 +11396,27 @@
     "summary": "Employees of companies in its field of membership and their immediate family; many educators, students, health care workers, federal employees and select partner groups; volunteers at affiliated partner groups; students at affiliated schools and colleges; and members of the Maryland Consumer Council.",
     "easy_path": "Work for one of its partner groups, or be immediate family of someone who does.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$1 Share Savings deposit, made by First Financial for all new members"
    },
    "products_brief": "Sparks, Maryland credit union for educators, health care workers, federal employees and partner groups.",
    "blurb": "First Financial Federal Credit Union (First Financial of Maryland Federal Credit Union) is a federal-chartered credit union based in Sparks, MD, organized in 1953. It reported 83,422 members and $1.5 billion in assets to the NCUA (September 30, 2026). Membership is open to employees, volunteers and students of its partner groups and schools, their immediate family members, and Maryland Consumer Council members.",
    "pros": [
     "Membership for life, even after changing jobs or relocating",
     "Immediate family of partner-group employees can join",
-    "Federally insured by the NCUA"
+    "Federally insured by the NCUA",
+    "First Financial makes the $1 Share Savings deposit for new members"
    ],
    "cons": [
-    "Its page does not state the opening deposit",
     "Its page gives no cost or nationwide statement for the Maryland Consumer Council path"
    ],
    "website": "https://www.firstfinancial.org",
    "best_for": "Maryland educators, health care workers and federal employees",
    "categories": [],
    "sources": [
-    "https://www.firstfinancial.org/membership/become-a-member/"
+    "https://www.firstfinancial.org/membership/become-a-member/",
+    "https://www.firstfinancial.org/bank/personal/savings-accounts/"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "maine-savings",
@@ -11449,7 +11452,7 @@
    "sources": [
     "https://mainesavings.com/join/"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "genisys",
@@ -11488,7 +11491,7 @@
     "https://www.genisyscu.org/join",
     "https://www.genisyscu.org/personal/savings/primary-savings"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "members-cooperative",
@@ -11557,10 +11560,9 @@
    "best_for": "People in the St. Louis metro area",
    "categories": [],
    "sources": [
-    "https://neighborscu.org/personal/savings/",
-    "https://www.neighborscu.org/home/about"
+    "https://neighborscu.org/personal/savings/"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "statewide",
@@ -11598,7 +11600,7 @@
     "https://www.statewidefcu.org/eligible-groups/",
     "https://www.statewidefcu.org/frequently-asked-questions/"
    ],
-   "verified_date": "2026-12-22"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "montana-cu",
@@ -11635,7 +11637,7 @@
     "https://www.montanacu.com/open-account/",
     "https://www.montanacu.com/checking-savings/savings/"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "skyla",
@@ -11674,7 +11676,7 @@
     "https://www.skylacu.com/about-skyla/overview",
     "https://www.skylacu.com/about-skyla/faqs/"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "first-community-nd",
@@ -11711,7 +11713,7 @@
     "https://www.myfccu.com/eligibility.html",
     "https://www.myfccu.com/about/join-fccu.html"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "cobalt",
@@ -11745,9 +11747,10 @@
    "best_for": "Omaha-area and western Iowa residents and their families",
    "categories": [],
    "sources": [
-    "https://cobaltcu.com/community/blog/how-join-credit-union"
+    "https://cobaltcu.com/community/blog/how-join-credit-union",
+    "https://cobaltcu.com/personal/how-become-member"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "holy-rosary",
@@ -11782,10 +11785,10 @@
    "best_for": "New Hampshire residents and workers",
    "categories": [],
    "sources": [
-    "https://www.hrcu.org/about/become-a-member/",
-    "https://www.hrcu.org/resources/faq/?faq_cat=general"
+    "https://www.hrcu.org/about/membership",
+    "https://www.hrcu.org/self-service/faqs?faq_cat=general"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "garden-savings",
@@ -11819,11 +11822,11 @@
    "best_for": "Employees of its partner organizations and New Jersey-area residents",
    "categories": [],
    "sources": [
-    "https://www.gardensavingsfcu.org/about-us/become-a-member.html",
+    "https://www.gardensavingsfcu.org/membership/eligibility-benefits/become-a-member.html",
     "https://www.gardensavingsfcu.org/field-of-membership.html",
     "https://www.gardensavingsfcu.org/membership/frequently-asked-questions-faq.html"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "secu-new-mexico",
@@ -11859,9 +11862,10 @@
    "best_for": "Public employees and residents of its seven New Mexico counties",
    "categories": [],
    "sources": [
-    "https://www.secunm.org/about/membership/become-a-member.html"
+    "https://www.secunm.org/about/membership/become-a-member.html",
+    "https://www.secunm.org/accounts/savings/member-savings.html"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "one-nevada",
@@ -11898,7 +11902,7 @@
    "sources": [
     "https://www.onenevada.org/open-a-new-account"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "teachers-fcu",
@@ -11912,15 +11916,14 @@
    "charter": "federal",
    "ncua_charter": 8116,
    "fom": {
-    "summary": "Its become-a-member page says \"Teachers Federal Credit Union is open to all\" and \"Everyone can bank at Teachers!\" It lists no geographic, employer or association requirement. Membership begins once Teachers verifies eligibility and you buy one $1 share.",
-    "easy_path": "Its own page says membership is open to all.",
+    "summary": "Its become-a-member page lists no eligibility criteria (it is headed \"Teachers is Smart For All\" and invites people to join by opening an account). Its account agreement says membership begins upon verification of eligibility and purchase of one $1 share.",
+    "easy_path": "Apply by opening an account; Teachers verifies eligibility. Its page names no specific requirement.",
     "anyone_can_join": false,
     "join_cost": "$1 share (minimum Membership Savings balance)"
    },
-   "products_brief": "Smithtown, New York credit union whose join page says it is open to all.",
-   "blurb": "Teachers Federal Credit Union is a federal-chartered credit union based in Smithtown, NY, organized in 1952. It reported 496,531 members and $9.9 billion in assets to the NCUA (September 30, 2026). Its become-a-member page says Teachers Federal Credit Union is open to all.",
+   "products_brief": "Smithtown, New York credit union.",
+   "blurb": "Teachers Federal Credit Union is a federal-chartered credit union based in Smithtown, NY, organized in 1952. It reported 496,531 members and $9.9 billion in assets to the NCUA (September 30, 2026). Its become-a-member page lists no eligibility criteria; Teachers verifies eligibility when you apply, and membership costs one $1 share.",
    "pros": [
-    "Join page says membership is open to all",
     "$1 membership share",
     "No monthly fee on share savings",
     "Federally insured by the NCUA"
@@ -11937,7 +11940,7 @@
     "https://www.teachersfcu.org/personal-banking/teachersfcu-schedule-of-fees-and-services.pdf",
     "https://www.teachersfcu.org/personal-banking/teachersfcu-membership-account-agreement-and-disclosures.pdf"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "telhio",
@@ -11972,10 +11975,9 @@
    "best_for": "Columbus and Cincinnati-area residents",
    "categories": [],
    "sources": [
-    "https://www.telhio.org/join",
-    "https://www.telhio.org/member-eligibility"
+    "https://www.telhio.org/join"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "westreet",
@@ -12013,7 +12015,7 @@
     "https://westreet.org/membership/",
     "https://westreet.org/about/"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "first-community-or",
@@ -12049,7 +12051,7 @@
    "sources": [
     "https://www.myfirstccu.org/page/membership"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "philadelphia-fcu",
@@ -12126,7 +12128,7 @@
     "https://www.allsouth.org/open-new-account/",
     "https://www.allsouth.org/membership-savings/"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "bluestone",
@@ -12164,7 +12166,7 @@
     "https://www.bluestonefcu.org/join-us/",
     "https://www.bluestonefcu.org/becoming-a-member-help/"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "leaders",
@@ -12203,7 +12205,7 @@
     "https://www.leaderscu.com/membership-benefits",
     "https://www.leaderscu.com/hubfs/Documents/Leaders-Rates-Consumer.pdf"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "credit-union-of-texas",
@@ -12243,7 +12245,7 @@
     "https://www.cutx.org/savings/account",
     "https://www.cutx.org/assets/files/tohyqmaP/CUTX_Member_Application.pdf"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "deseret-first",
@@ -12257,7 +12259,7 @@
    "charter": "federal",
    "ncua_charter": 24708,
    "fom": {
-    "summary": "Members of The Church of Jesus Christ of Latter-day Saints, employees of the Church or affiliated organizations, current Deseret First employees, and immediate family of eligible members. Church members and their immediate family qualify no matter where they live.",
+    "summary": "Members of The Church of Jesus Christ of Latter-day Saints, employees of the Church or affiliated organizations, current Deseret First employees, employees of its Select Employer Groups, and immediate family of eligible members. Church members and their immediate family qualify no matter where they live.",
     "easy_path": "Be a member of The Church of Jesus Christ of Latter-day Saints, anywhere in the US.",
     "anyone_can_join": false,
     "join_cost": "$5 membership share"
@@ -12279,7 +12281,7 @@
     "https://www.dfcu.com/about/membership-eligibility",
     "https://www.dfcu.com/nationwide-membership"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "virginia-cu",
@@ -12316,7 +12318,7 @@
    "sources": [
     "https://www.vacu.org/why-vacu/become-a-member"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "vermont-federal",
@@ -12354,7 +12356,7 @@
     "https://www.vermontfederal.org/savings-accounts/",
     "https://www.vermontfederal.org/about-us"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "wecu",
@@ -12392,7 +12394,7 @@
     "https://www.wecu.com/about/",
     "https://www.wecu.com/personal-banking/savings/"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "community-first-wi",
@@ -12416,7 +12418,7 @@
    "pros": [
     "No minimum age for membership",
     "$5 membership savings deposit",
-    "Covers the Fox Valley and Green Bay areas",
+    "Covers 13 northeast Wisconsin counties",
     "Federally insured by the NCUA"
    ],
    "cons": [
@@ -12424,14 +12426,14 @@
     "Not open outside its 13 Wisconsin counties"
    ],
    "website": "https://www.communityfirstcu.org",
-   "best_for": "Fox Valley and northeast Wisconsin residents",
+   "best_for": "Residents of its 13 northeast Wisconsin counties",
    "categories": [],
    "sources": [
     "https://www.communityfirstcu.org/search?page=7",
     "https://www.communityfirstcu.org/get-started",
     "https://www.communityfirstcu.org/join-us"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "long-reach",
@@ -12468,7 +12470,7 @@
     "https://lrefcu.org/membership",
     "https://lrefcu.org/faq"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "campco",
@@ -12505,7 +12507,7 @@
     "https://www.campcofcu.com/become-a-member",
     "https://www.campcofcu.com/faqs"
    ],
-   "verified_date": "2026-12-23"
+   "verified_date": "2026-12-24"
   },
   {
    "slug": "spirit-of-alaska",
@@ -12691,7 +12693,7 @@
    ],
    "cons": [
     "$25 initial deposit ($50 for joint memberships)",
-    "Financial Fitness Association membership is $8 a year after the first year"
+    "Financial Fitness Association membership is $8 a year after the first year if you keep it; staying a member isn't required"
    ],
    "website": "https://www.chevronfcu.org",
    "best_for": "Chevron employees and retirees, and anyone willing to join a partner association",
@@ -12717,13 +12719,13 @@
    "charter": "federal",
    "ncua_charter": 10600,
    "fom": {
-    "summary": "Active-duty and retired military servicemembers and their families, health care professionals, employees of its Select Employee Groups, people living or working in a qualifying geographic area, and employees and students (and their families) of listed school districts such as Academy 20 and Colorado Springs 11. It says you don't have to be in the military to join.",
+    "summary": "Active-duty and retired military servicemembers and their families, health care professionals, small business owners, employees of its Select Employee Groups, people living or working in a qualifying geographic area, and employees and students (and their families) of listed school districts such as Academy 20 and Colorado Springs 11. It says you don't have to be in the military to join.",
     "easy_path": "Qualify through military service, a health care job, a Select Employee Group, a listed school district or its qualifying area, then apply online.",
     "anyone_can_join": false,
     "join_cost": "Not stated"
    },
    "products_brief": "Colorado Springs, Colorado credit union serving military members, health care professionals and listed school districts.",
-   "blurb": "Air Academy Credit Union (Air Academy Federal Credit Union) is a federal-chartered credit union based in Colorado Springs, CO, organized in 1955. It reported 46,366 members and $855 million in assets to the NCUA (September 30, 2026). Membership is open to military servicemembers and their families, health care professionals, Select Employee Group employees, people in its qualifying area, and families of listed school districts.",
+   "blurb": "Air Academy Credit Union (Air Academy Federal Credit Union) is a federal-chartered credit union based in Colorado Springs, CO, organized in 1955. It reported 46,366 members and $855 million in assets to the NCUA (September 30, 2026). Membership is open to military servicemembers and their families, health care professionals, small business owners, Select Employee Group employees, people in its qualifying area, and families of listed school districts.",
    "pros": [
     "Military membership not required",
     "Families of military members and of school-district employees and students can join",
@@ -13139,7 +13141,7 @@
     "summary": "Employees (including contractor-paid staff), students and parents of public school systems in Anne Arundel, Calvert, Caroline, Charles, Dorchester, Frederick, Howard, Montgomery, Prince George's, St. Mary's and Talbot counties, Maryland; employees, students, parents and alumni of listed colleges and universities; people who live or work in St. Mary's County; Howard University Hospital employees; immediate family of eligible people; and people with an education connection who join its Support Education Foundation.",
     "easy_path": "Be an immediate family member of an eligible person, or join the Support Education Foundation if you have a school, college or education-organization connection.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$5 minimum balance to open a Membership Savings Account"
    },
    "products_brief": "Greenbelt, Maryland credit union serving Maryland school systems, colleges and education communities.",
    "blurb": "Educational Systems Federal Credit Union is a federal-chartered credit union based in Greenbelt, MD, organized in 1955. It reported 85,458 members and $1.4 billion in assets to the NCUA (September 30, 2026). Membership is open to employees, students and parents of 11 Maryland county public school systems and listed colleges, people who live or work in St. Mary's County, people with an education connection who join its Support Education Foundation, and immediate family of eligible people.",
@@ -13150,8 +13152,7 @@
     "Federally insured by the NCUA"
    ],
    "cons": [
-    "Membership tied to education connections or St. Mary's County",
-    "Its eligibility page does not state the join cost"
+    "Membership tied to education connections or St. Mary's County"
    ],
    "website": "https://www.esfcu.org",
    "best_for": "Maryland educators, students and their families",
@@ -13178,7 +13179,7 @@
     "summary": "People who live, worship, attend school or work in the rural district of 11 Maine counties (Androscoggin, Cumberland, Franklin, Hancock, Kennebec, Knox, Oxford, Penobscot, Somerset, Waldo, Washington) and businesses there; employees, students and alumni of the University of Maine System, Maine Maritime Academy and other listed schools; members of the Maine Consumer Council (a chapter of the American Consumer Council); and immediate family of eligible people.",
     "easy_path": "Live, work, worship or attend school in one of its listed Maine counties, or be a student, employee or alum of the University of Maine System.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$5 to open and maintain the Share Account; no membership fee"
    },
    "products_brief": "Orono, Maine credit union serving the University of Maine System community and 11 Maine counties.",
    "blurb": "University Credit Union is a state-chartered credit union based in Orono, ME, organized in 1967. It reported 30,252 members and $554 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or study in 11 Maine counties, University of Maine System and Maine Maritime Academy students, staff and alumni, Maine Consumer Council members, and their immediate families.",
@@ -13189,8 +13190,7 @@
    ],
    "cons": [
     "Eligibility is tied to Maine counties and listed schools",
-    "Its pages do not say the Maine Consumer Council path is open nationwide",
-    "Join cost and minimum deposit not stated"
+    "Its pages do not say the Maine Consumer Council path is open nationwide"
    ],
    "website": "https://www.ucumaine.com",
    "best_for": "University of Maine community and central and coastal Maine residents",
@@ -13213,10 +13213,10 @@
    "charter": "state",
    "ncua_charter": 60255,
    "fom": {
-    "summary": "People who live, work, worship or go to school in a qualifying Minnesota or Wisconsin county; employees or retirees of the City of Saint Paul, Ramsey County or General Mills, Inc. (nationwide); and immediate family or household members of current members.",
+    "summary": "People who live, work, worship or go to school in a qualifying Minnesota county (Anoka, Carver, Chisago, Dakota, Hennepin, McLeod, Meeker, Ramsey, Scott, Sherburne, Sibley, Washington, Wright) or Wisconsin county (Pierce, St. Croix), or whose immediate family member does; employees or retirees of the City of Saint Paul or Ramsey County; employees or retirees of General Mills, Inc. (nationwide) and their immediate family; and immediate family or household members of current members.",
     "easy_path": "Live, work, worship or go to school in a qualifying Minnesota or Wisconsin county.",
     "anyone_can_join": false,
-    "join_cost": "Not stated"
+    "join_cost": "$5 deposit to open a Primary Savings Account"
    },
    "products_brief": "Saint Paul, Minnesota credit union serving qualifying Minnesota and Wisconsin counties and City of Saint Paul, Ramsey County and General Mills employees.",
    "blurb": "City & County Credit Union is a state-chartered credit union based in Saint Paul, MN, organized in 1928. It reported 61,905 members and $1.2 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or study in qualifying Minnesota and Wisconsin counties, City of Saint Paul, Ramsey County and General Mills employees and retirees, and family or household members of current members.",
@@ -13227,8 +13227,7 @@
     "Federally insured by the NCUA"
    ],
    "cons": [
-    "Geographic eligibility limited to qualifying Minnesota and Wisconsin counties",
-    "Join cost and minimum deposit not stated"
+    "Geographic eligibility limited to qualifying Minnesota and Wisconsin counties"
    ],
    "website": "https://www.cccu.com",
    "best_for": "Twin Cities-area residents and City of Saint Paul, Ramsey County or General Mills employees",
@@ -13251,13 +13250,13 @@
    "charter": "federal",
    "ncua_charter": 24974,
    "fom": {
-    "summary": "People who live, work (or regularly do business), worship or attend school in one of 27 listed Missouri communities (including Fort Leonard Wood, Springfield, Rolla, Branson and Lebanon) and their family members; employees of its Preferred Partners; and people who join the American Consumer Council, whose cost Infuze covers.",
+    "summary": "People who live, work, regularly conduct business, worship or attend school in one of 27 listed Missouri communities (including Fort Leonard Wood, Springfield, Rolla, Branson and Lebanon), or whose family member does; and people who don't meet those criteria who join the American Consumer Council, whose cost Infuze covers.",
     "easy_path": "Live, work, worship or attend school in an eligible Missouri community, or join the American Consumer Council at no cost to you.",
     "anyone_can_join": false,
     "join_cost": "$5 savings deposit; American Consumer Council cost covered by Infuze"
    },
-   "products_brief": "Fort Leonard Wood, Missouri credit union serving 27 Missouri communities and employees of its Preferred Partners.",
-   "blurb": "Infuze Credit Union (Infuze Federal Credit Union) is a federal-chartered credit union based in Fort Leonard Wood, MO, organized in 1954. It reported 36,164 members and $468 million in assets to the NCUA (September 30, 2026). Membership is open to people tied to 27 listed Missouri communities and their families, employees of Preferred Partners, and others through the American Consumer Council, which Infuze pays for.",
+   "products_brief": "Fort Leonard Wood, Missouri credit union serving 27 Missouri communities, with an American Consumer Council path whose cost it covers.",
+   "blurb": "Infuze Credit Union (Infuze Federal Credit Union) is a federal-chartered credit union based in Fort Leonard Wood, MO, organized in 1954. It reported 36,164 members and $468 million in assets to the NCUA (September 30, 2026). Membership is open to people tied to 27 listed Missouri communities and their families, and to others through the American Consumer Council, which Infuze pays for.",
    "pros": [
     "$5 savings deposit to join",
     "American Consumer Council membership cost covered by Infuze",
@@ -13308,7 +13307,7 @@
     "Geographic eligibility limited to underserved communities in listed counties",
     "Minimum opening deposit not stated"
    ],
-   "website": "https://www.magfedcu.org",
+   "website": "https://magfedcu.org",
    "best_for": "Residents of its listed Mississippi and Texas communities",
    "categories": [],
    "sources": [

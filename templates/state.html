@@ -5,7 +5,7 @@
 {% block content %}
 <article class="wrap article">
   <header class="article-header">
-    <h1>Best Credit Unions in {{ state_name }} (2026)</h1>
+    <h1>Best Credit Unions in {{ state_name }} ({{ year }})</h1>
     <p class="byline">By <a href="../../about/index.html">Nathan Blake</a> · Last verified {{ last_verified }}</p>
     <p class="lede">{% if local_cus %}{{ state_name }} is home to {{ local_cus|length }} credit union{{ 's' if local_cus|length != 1 }} on our review list{% if local_cus|length > 1 %}, led by {{ local_cus[0].name }}{% endif %}. Below: the strongest local option{{ 's' if local_cus|length != 1 }}, plus nationally available credit unions any {{ state_name }} resident can join.{% else %}While no credit union headquartered in {{ state_name }} made our national list, residents have excellent options: several top-rated credit unions accept members from anywhere in the US.{% endif %}</p>
   </header>

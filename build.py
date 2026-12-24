@@ -30,7 +30,8 @@ BING_TOKEN = _META.get("bing_token", "")
 FORM_ACTION = _META.get("form_action", "")
 ADSENSE_CLIENT = _META.get("adsense_client", "")
 BUILD_VERSION = date.today().strftime("%Y%m%d")     # cache-buster only
-TODAY = date.today().isoformat()                    # for date-expiry exclusion
+TODAY = date.today().isoformat()
+YEAR = date.today().year                          # rolls page titles over at the first build of a new year                    # for date-expiry exclusion
 
 AFFILIATES = json.loads((ROOT / "data" / "affiliates.json").read_text())["offers"]
 # Single source of truth for every outbound "Visit / Open account" link (all 100
@@ -136,56 +137,56 @@ CTAS = {
 
 CATEGORIES = [
     {"key": "cd-rates", "slug": "best-credit-union-cd-rates", "rate_col": "cd_12", "rate_col_label": "12-mo CD APY",
-     "h1": "Best Credit Union CD Rates of 2026",
+     "h1": f"Best Credit Union CD Rates of {YEAR}",
      "card_title": "Best CD Rates", "product_field": "cds", "product_label": "Certificates",
      "card_blurb": "Credit unions with the strongest share-certificate rates.",
      "lede": "Credit union certificates (CDs) routinely out-yield bank CDs. These are the credit unions whose certificate rates and laddering options stand out — several open to anyone in the US.",
      "alt_heading": "Prefer an online bank CD?", "alt_body": "Online banks compete hard on CD rates and skip the membership step entirely:",
      "method": "We weight certificate APYs across common terms against national averages, favoring institutions with consistent rates rather than one-off promos, and reward easy membership."},
     {"key": "auto-loans", "slug": "best-credit-union-auto-loans", "rate_col": "auto_new_apr", "rate_col_label": "New auto APR",
-     "h1": "Best Credit Unions for Auto Loans (2026)",
+     "h1": f"Best Credit Unions for Auto Loans ({YEAR})",
      "card_title": "Best Auto Loans", "product_field": "loans", "product_label": "Lending",
      "card_blurb": "The lowest-rate, most borrower-friendly auto lenders.",
      "lede": "Auto loans are the classic credit union advantage — federal credit unions also cap most loan rates at 18%. These lenders consistently price below the market on new and used cars.",
      "alt_heading": "Shopping rates broadly?", "alt_body": "It's worth comparing an online lender alongside these credit unions:",
      "method": "We compare new- and used-auto APRs against market averages, factor in pre-approval flexibility and refinance options, and reward broad membership access."},
     {"key": "checking", "slug": "best-credit-union-checking-accounts", "rate_col": "checking_apy", "rate_col_label": "Checking APY",
-     "h1": "Best Credit Union Checking Accounts of 2026",
+     "h1": f"Best Credit Union Checking Accounts of {YEAR}",
      "card_title": "Best Checking", "product_field": "checking", "product_label": "Checking",
      "card_blurb": "Free checking and high-yield rewards checking picks.",
      "lede": "From unconditionally free checking to rewards accounts paying eye-catching APYs on balances, these credit union checking accounts beat what most banks offer.",
      "alt_heading": "Want a no-membership option?", "alt_body": "Several online checking accounts pay competitive rates with no eligibility step:",
      "method": "We score monthly fees, minimum balances, ATM access and rebates, and rewards-checking APYs (and their hoop requirements), favoring genuinely free accounts."},
     {"key": "savings", "slug": "best-credit-union-savings-accounts", "rate_col": "savings_apy", "rate_col_label": "Savings APY",
-     "h1": "Best Credit Union Savings & Money Market Accounts (2026)",
+     "h1": f"Best Credit Union Savings & Money Market Accounts ({YEAR})",
      "card_title": "Best Savings", "product_field": "savings", "product_label": "Savings",
      "card_blurb": "Top high-yield savings and money market picks.",
      "lede": "These credit unions pay savings and money market rates that compete with the best online banks — and several let anyone join.",
      "alt_heading": "Compare with online high-yield savings", "alt_body": "The top online savings accounts are strong benchmarks to compare against:",
      "method": "We rank by savings and money market APYs relative to national averages, penalize balance caps and hoops, and reward open membership."},
     {"key": "mortgages", "slug": "best-credit-unions-for-mortgages",
-     "h1": "Best Credit Unions for Mortgages & Home Loans (2026)",
+     "h1": f"Best Credit Unions for Mortgages & Home Loans ({YEAR})",
      "card_title": "Best for Mortgages", "product_field": "loans", "product_label": "Lending",
      "card_blurb": "Strong mortgage lenders, including first-time-buyer programs.",
      "lede": "Many credit unions are major local mortgage lenders with lower fees and first-time-buyer programs. These stand out for home lending.",
      "alt_heading": "Comparing lenders?", "alt_body": "Always get at least one outside quote when shopping a mortgage:",
      "method": "We look at mortgage product breadth, first-time-buyer and no-PMI programs, local lending reputation, and closing-cost competitiveness."},
     {"key": "beginners", "slug": "best-credit-unions-for-beginners",
-     "h1": "Best Credit Unions for Beginners & First Accounts (2026)",
+     "h1": f"Best Credit Unions for Beginners & First Accounts ({YEAR})",
      "card_title": "Best for Beginners", "product_field": None, "product_label": "",
      "card_blurb": "Easy to join, easy to start a savings habit.",
      "lede": "New to credit unions or opening a first real account? These are the easiest to join and the friendliest for building a savings habit, with low minimums and simple products.",
      "alt_heading": "Want zero membership steps?", "alt_body": "A no-frills online bank account is another easy starting point:",
      "method": "We favor low or no minimums, simple fee-free products, strong apps, and the easiest possible membership paths."},
     {"key": "nationwide", "slug": "best-nationwide-credit-unions",
-     "h1": "Best Nationwide Credit Unions Anyone Can Join (2026)",
+     "h1": f"Best Nationwide Credit Unions Anyone Can Join ({YEAR})",
      "card_title": "Best Nationwide", "product_field": None, "product_label": "",
      "card_blurb": "Top picks open to every American, ranked.",
      "lede": "If you want a great credit union without a location or employer requirement, start here: the strongest nationally available credit unions, all open to anyone in the US.",
      "alt_heading": "Or skip membership entirely", "alt_body": "Online banks have no membership requirement at all:",
      "method": "Among credit unions anyone can join, we rank on rates, fees, product breadth, and digital experience."},
     {"key": "small-business", "slug": "best-credit-unions-for-small-business",
-     "h1": "Best Credit Unions for Small Business (2026)",
+     "h1": f"Best Credit Unions for Small Business ({YEAR})",
      "card_title": "Best for Small Business", "product_field": None, "product_label": "",
      "card_blurb": "Business checking, lending, and merchant services.",
      "lede": "Credit unions can be a low-fee home for a small business's banking and borrowing. These offer the strongest business products.",
@@ -305,6 +306,7 @@ GLOSSARY = [
 ]
 
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=False)
+env.globals["year"] = YEAR
 
 data = json.loads((ROOT / "data" / "creditunions.json").read_text())
 CUS = data["credit_unions"]
@@ -604,7 +606,7 @@ def main():
     }
     render(
         "home.html", "index.html",
-        title=f"Credit Union Reviewer — Honest Reviews of {len(CUS)} US Credit Unions (2026)",
+        title=f"Credit Union Reviewer — Honest Reviews of {len(CUS)} US Credit Unions ({YEAR})",
         meta_description=f"Plain-English reviews of {len(CUS)} US credit unions: who can actually join, real pros and cons, and the credit unions anyone in America can join. Updated 2026.",
         depth=0, schemas=[home_schema],
         cu_count=len(CUS), acj_count=len(ACJ),
@@ -626,10 +628,10 @@ def main():
     url = BASE_URL + "/best-credit-unions/"
     render(
         "best.html", "best-credit-unions/index.html",
-        title="The 26 Best Credit Unions of 2026, Ranked | Credit Union Reviewer",
+        title=f"The 26 Best Credit Unions of {YEAR}, Ranked | Credit Union Reviewer",
         meta_description="We ranked America's best credit unions on rates, fees, accessibility, and digital banking. Includes which ones anyone in the US can join. Verified 2026.",
         depth=1, og_type="article",
-        schemas=[article_schema("The Best Credit Unions of 2026",
+        schemas=[article_schema(f"The Best Credit Unions of {YEAR}",
                                 "America's best credit unions, ranked and reviewed.", url),
                  faq_schema(best_faqs),
                  breadcrumb_schema([{"name": "Home", "href": ""},
@@ -653,7 +655,7 @@ def main():
     url = BASE_URL + "/anyone-can-join/"
     render(
         "anyone.html", "anyone-can-join/index.html",
-        title=f"{len(ACJ)} Credit Unions Anyone Can Join in 2026 (Verified List)",
+        title=f"{len(ACJ)} Credit Unions Anyone Can Join in {YEAR} (Verified List)",
         meta_description="The verified list of credit unions anyone in the US can join — open membership through small one-time donations of $5–$25. No employer or location requirements.",
         depth=1, og_type="article",
         schemas=[article_schema("Credit Unions Anyone Can Join",
@@ -680,7 +682,7 @@ def main():
     url = BASE_URL + "/credit-union-vs-bank/"
     render(
         "vsbank.html", "credit-union-vs-bank/index.html",
-        title="Credit Union vs Bank: An Honest 2026 Comparison",
+        title=f"Credit Union vs Bank: An Honest {YEAR} Comparison",
         meta_description="Credit unions beat banks on rates and fees; banks win on tech and convenience. An honest side-by-side comparison, including when a bank is the better choice.",
         depth=1, og_type="article",
         schemas=[article_schema("Credit Union vs Bank", "An honest comparison.", url),
@@ -706,7 +708,7 @@ def main():
     url = BASE_URL + "/how-to-join/"
     render(
         "howtojoin.html", "how-to-join/index.html",
-        title="How to Join a Credit Union: Field of Membership Explained (2026)",
+        title=f"How to Join a Credit Union: Field of Membership Explained ({YEAR})",
         meta_description="Field of membership, explained in plain English: employer, community, and association eligibility — plus the donation loophole that lets anyone join a credit union.",
         depth=1, og_type="article",
         schemas=[article_schema("How to Join a Credit Union",
@@ -755,7 +757,7 @@ def main():
                 f"and NCUA insurance details. {cu['fom'].get('easy_path') or ''}").strip()[:158]
         render(
             "review.html", path,
-            title=f"{cu['name']} {kind} (2026): Membership, Rates, Pros & Cons",
+            title=f"{cu['name']} {kind} ({YEAR}): Membership, Rates, Pros & Cons",
             meta_description=desc, depth=2, og_type="article",
             schemas=[article_schema(f"{cu['name']} Review", desc, url,
                                     rating=(cu["rating"]["overall"] if cu.get("rating") else None),
@@ -800,16 +802,16 @@ def main():
         more = STATE_CUS["states"].get(ab, [])
         path = f"state/{ab.lower()}/index.html"
         url = f"{BASE_URL}/state/{ab.lower()}/"
-        desc = (f"The best credit unions in {name} for 2026: "
+        desc = (f"The best credit unions in {name} for {YEAR}: "
                 + (f"{local[0]['name']} leads our picks. " if local else "")
                 + (f"Plus {len(more)} more of the largest local credit unions" if more else "Plus credit unions")
                 + " and open-membership options.")
         if len(desc) > 158:
-            desc = (f"Best credit unions in {name} (2026): our reviewed picks, "
+            desc = (f"Best credit unions in {name} ({YEAR}): our reviewed picks, "
                     f"{len(more)} more of the largest local credit unions, and open-membership options.")[:158]
         render(
             "state.html", path,
-            title=f"Best Credit Unions in {name} (2026) | Credit Union Reviewer",
+            title=f"Best Credit Unions in {name} ({YEAR}) | Credit Union Reviewer",
             meta_description=desc, depth=2, og_type="article",
             schemas=[article_schema(f"Best Credit Unions in {name}", desc, url),
                      breadcrumb_schema([{"name": "Home", "href": ""},
@@ -923,13 +925,13 @@ def main():
     # MORTGAGE_TERMS: the points or fees attached to the 30-year fixed APR we record for each
     # credit union, read on its own site at MORTGAGE_CHECKED. Only credit unions listed here
     # appear; the APR always comes from rates.json and drops out if flagged unverified.
-    MORTGAGE_CHECKED = "between December 14 and December 21, 2026"
+    MORTGAGE_CHECKED = "between December 18 and December 24, 2026"
     MORTGAGE_TERMS = {
         "navy-federal": ("0.750 points", "Conventional 30-year row; its footnote says the quote includes a 1.00% loan origination fee, which may be waived for a 0.25% higher rate"),
         "golden-1": ("0.125 points", "30-year fixed conforming purchase row; no zero-point purchase row; rates as of Dec. 18, 2026"),
-        "america-first": ("0.375 points", "Lowest-points 30-year row; no zero-point 30-year row is published (rates effective Dec. 18, 2026)"),
-        "becu": ("-0.250 points (a credit)", "No zero-point 30-year conforming row on its rate sheet; points read Dec. 14 (not shown on Dec. 21), APR read Dec. 21, 2026; BECU says its fixed-rate mortgages carry no origination fee"),
-        "dcu": ("-0.125 points (a credit)", "Purchase row; no zero-point purchase row on Dec. 21, 2026"),
+        "america-first": ("0.625 points", "Lowest-points 30-year row; no zero-point 30-year row is published (rates effective Dec. 23, 2026)"),
+        "becu": ("0.125 points", "30-year fixed conforming row on its rate sheet effective Dec. 23, 2026; no zero-point row; BECU says its fixed-rate mortgages carry no origination fee"),
+        "dcu": ("-0.125 points (a credit)", "Purchase row; no zero-point purchase row on Dec. 24, 2026"),
         "rbfcu": ("0 points", "Conventional 30-year row; 0% origination fee"),
         "consumers": ("0 points", "No origination fee shown"),
         "first-tech": ("0 points", "No origination fee shown"),
@@ -1099,7 +1101,7 @@ def main():
 <p>Look for a "specials" or "featured" section on the credit union's certificate page before choosing a term, and ask for the promotional rate if you apply at a branch. Compare against our <a href="../best-credit-union-cd-rates/index.html">best credit union CD rates</a> and the <a href="../rates/index.html">rates hub</a>. Share certificates at federally insured credit unions are covered by the NCUA up to $250,000 per share owner, per insured credit union, per ownership category; see our <a href="../ncua-insurance/index.html">NCUA insurance guide</a>.</p>
 <h2>The bottom line</h2>
 <p>At many credit unions the advertised certificate rate and the standard one are very different numbers. Check the specials, read the conditions, and plan for maturity so your money does not roll into a low standard rate.</p>"""),
-        "credit-union-mergers": ("Credit Union Mergers and Name Changes: What They Mean for Your Account (2026)", True, """<p class="lede">Credit unions merge and rename more often than most members realize. If a letter just told you your credit union is becoming part of another one, or your app suddenly shows a new logo, here is what typically changes, what doesn't, and what to check.</p>
+        "credit-union-mergers": (f"Credit Union Mergers and Name Changes: What They Mean for Your Account ({YEAR})", True, """<p class="lede">Credit unions merge and rename more often than most members realize. If a letter just told you your credit union is becoming part of another one, or your app suddenly shows a new logo, here is what typically changes, what doesn't, and what to check.</p>
 <h2>Recent mergers and renames among the credit unions we cover</h2>
 <p>We re-check every credit union on this site against its own website and the NCUA's records. As of December 2026, these are the mergers, renames and charter changes among the credit unions we cover, each confirmed on the credit union's own announcements:</p>
 <ul>
@@ -1403,9 +1405,9 @@ def main():
         a, b = by_slug[m["a"]], by_slug[m["b"]]
         path = f"compare/{m['slug']}/index.html"
         url = f"{BASE_URL}/compare/{m['slug']}/"
-        title = f"{a['name']} vs {b['name']}: 2026 Comparison | Credit Union Reviewer"
+        title = f"{a['name']} vs {b['name']}: {YEAR} Comparison | Credit Union Reviewer"
         desc = (f"{a['name']} vs {b['name']}: membership, rates, and which credit union "
-                f"is the better fit in 2026. An honest side-by-side comparison.")[:158]
+                f"is the better fit in {YEAR}. An honest side-by-side comparison.")[:158]
         render(
             "compare.html", path,
             title=title, meta_description=desc, depth=2, og_type="article",
@@ -1462,8 +1464,8 @@ def main():
     url = f"{BASE_URL}/rates/"
     render(
         "rates.html", "rates/index.html",
-        title="Credit Union Rates 2026: Savings, CDs, Checking & Auto Loans",
-        meta_description="Compare savings, money market, CD, rewards-checking, and auto loan rates across top US credit unions. Sortable tables, updated for 2026.",
+        title=f"Credit Union Rates {YEAR}: Savings, CDs, Checking & Auto Loans",
+        meta_description=f"Compare savings, money market, CD, rewards-checking, and auto loan rates across top US credit unions. Sortable tables, updated for {YEAR}.",
         depth=1, og_type="article",
         schemas=[article_schema("Credit Union Rates", "Compare deposit and loan rates across top credit unions.", url),
                  faq_schema(rates_faqs),
@@ -1488,7 +1490,7 @@ def main():
     url = f"{BASE_URL}/auto-loan-calculator/"
     render(
         "autocalc_page.html", "auto-loan-calculator/index.html",
-        title="Auto Loan Payment Calculator (2026) | Credit Union Reviewer",
+        title=f"Auto Loan Payment Calculator ({YEAR}) | Credit Union Reviewer",
         meta_description="Free auto loan calculator: estimate your monthly car payment and total interest by loan amount, term, and APR. See how a lower credit union rate saves you money.",
         depth=1, og_type="article",
         schemas=[article_schema("Auto Loan Payment Calculator", "Estimate monthly car payments and total interest.", url),
@@ -1510,7 +1512,7 @@ def main():
     url = f"{BASE_URL}/mortgage-calculator/"
     render(
         "mortgagecalc_page.html", "mortgage-calculator/index.html",
-        title="Mortgage Payment Calculator (2026) | Credit Union Reviewer",
+        title=f"Mortgage Payment Calculator ({YEAR}) | Credit Union Reviewer",
         meta_description="Free mortgage calculator: estimate your monthly principal and interest and total interest by home price, down payment, term, and rate.",
         depth=1, og_type="article",
         schemas=[article_schema("Mortgage Payment Calculator", "Estimate monthly mortgage payments and total interest.", url),

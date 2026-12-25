@@ -90,6 +90,34 @@
    "state": "MI",
    "reason": "consumerscu.org/membership-eligibility could not be fetched; the about page says only that its field of membership 'includes nearly everyone'",
    "date": "2026-12-24"
+  },
+  {
+   "charter": 911,
+   "name": "Star USA Federal Credit Union",
+   "state": "WV",
+   "reason": "star.coop could not be read: WebFetch of www.star.coop and star.coop failed (robots unreachable), direct request returned 502, and a site-restricted search found no pages",
+   "date": "2026-12-25"
+  },
+  {
+   "charter": 6237,
+   "name": "Alaska District Engineers Federal Credit Union",
+   "state": "AK",
+   "reason": "No adefcu.org page states who can join: /about gives only history (serving Corps of Engineers Alaska District employees and families); home, /accounts and /branch-services state no eligibility rules",
+   "date": "2026-12-25"
+  },
+  {
+   "charter": 24831,
+   "name": "Orion Federal Credit Union",
+   "state": "TN",
+   "reason": "orionfcu.com (Orion Financial) states eligibility only as 'where you live, where you work, where you volunteer or go to school' without naming an area; account disclosures refer to the field of membership 'as listed in our charter'",
+   "date": "2026-12-25"
+  },
+  {
+   "charter": 24934,
+   "name": "True Sky Federal Credit Union",
+   "state": "OK",
+   "reason": "trueskycu.org says its merger into Randolph-Brooks FCU (RBFCU, already reviewed) became official on 2026-10-01; not added as a separate profile. Will drop from the state tables once NCUA's next quarter no longer lists the charter",
+   "date": "2026-12-25"
   }
  ]
 }

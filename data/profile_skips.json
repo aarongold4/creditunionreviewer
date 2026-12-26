@@ -8,13 +8,6 @@
    "date": "2026-12-09"
   },
   {
-   "charter": 67804,
-   "name": "Vantage Credit Union",
-   "state": "MO",
-   "reason": "No eligibility page on vcu.com: site says only 'Membership eligibility required'; /membership, /join, /eligibility return 404; member agreement refers only to 'field of membership'",
-   "date": "2026-12-11"
-  },
-  {
    "charter": 24927,
    "name": "Credit Union of New Jersey",
    "state": "NJ",
@@ -118,6 +111,20 @@
    "state": "OK",
    "reason": "trueskycu.org says its merger into Randolph-Brooks FCU (RBFCU, already reviewed) became official on 2026-10-01; not added as a separate profile. Will drop from the state tables once NCUA's next quarter no longer lists the charter",
    "date": "2026-12-25"
+  },
+  {
+   "charter": 67804,
+   "name": "Vantage Credit Union",
+   "state": "MO",
+   "reason": "vcu.com publishes no field-of-membership statement: homepage, /why-vantage/about-us and /why-vantage/cu-fit-quiz say only 'Membership eligibility required.'; site searches (membership/eligibility/join/FAQ) found no eligibility page; membership agreement PDF (/docs/default-source/disclosures/vcu-member/m-a-agreement.pdf) blocked by robots.txt; account opening goes to a MeridianLink application, not read.",
+   "date": "2026-12-26"
+  },
+  {
+   "charter": 82,
+   "name": "First Atlantic Federal Credit Union",
+   "state": "NJ",
+   "reason": "Live fafcu.com pages return 403 (curl) or client_error (WebFetch) for /become-member, /middlesex-county, /member-savings-account, /credit-union-difference and /our-history. Only an undated stored copy of /become-member was readable (Monmouth or Ocean County, or immediate family of a member; no cost stated), and it may be out of date: fafcu.com also has a page titled 'Now Serving Middlesex County' that could not be read. Retry when the live pages load.",
+   "date": "2026-12-26"
   }
  ]
 }

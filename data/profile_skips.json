@@ -125,6 +125,13 @@
    "state": "NJ",
    "reason": "Live fafcu.com pages return 403 (curl) or client_error (WebFetch) for /become-member, /middlesex-county, /member-savings-account, /credit-union-difference and /our-history. Only an undated stored copy of /become-member was readable (Monmouth or Ocean County, or immediate family of a member; no cost stated), and it may be out of date: fafcu.com also has a page titled 'Now Serving Middlesex County' that could not be read. Retry when the live pages load.",
    "date": "2026-12-26"
+  },
+  {
+   "charter": 66595,
+   "name": "Ocean State Credit Union",
+   "state": "RI",
+   "reason": "Its site names no field of membership: oceanstatecu.org home, about and 'how to become a member' pages describe eligibility only in general terms (employer, organization or community charter) without naming any area, employer or family path",
+   "date": "2026-12-27"
   }
  ]
 }

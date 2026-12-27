@@ -15372,6 +15372,960 @@
     "https://www.cinfed.com/resources/member-services/faqs.html"
    ],
    "verified_date": "2026-12-26"
+  },
+  {
+   "slug": "oklahoma-central",
+   "name": "Oklahoma Central Credit Union",
+   "tier": "regional",
+   "hq_city": "Tulsa",
+   "hq_state": "OK",
+   "founded": 1941,
+   "members_approx": 43857,
+   "assets_b_approx": 0.75,
+   "charter": "state",
+   "ncua_charter": 62322,
+   "fom": {
+    "summary": "Oklahoma Central lists three groups under \"Who Can Join\": anyone affiliated with another credit union; employees and retirees of one of its more than 1,100 partner companies; and family members of current Oklahoma Central members. Its join page names no counties or residency requirement.",
+    "easy_path": "Work for (or retire from) one of Oklahoma Central's partner employers, be related to a current member, or be affiliated with another credit union; Oklahoma Central says there is no cost to become a member.",
+    "anyone_can_join": false,
+    "join_cost": "No membership cost (its FAQ: \"There is no cost to become a member\"); membership share deposit not stated"
+   },
+   "products_brief": "Tulsa, Oklahoma credit union serving employees of partner companies, people affiliated with another credit union, and members' families.",
+   "blurb": "Oklahoma Central Credit Union is a state-chartered credit union based in Tulsa, OK, organized in 1941. It reported 43,857 members and $752 million in assets to the NCUA (September 30, 2026). Membership is open to anyone affiliated with another credit union, employees and retirees of more than 1,100 partner companies, and family members of current members.",
+   "pros": [
+    "No cost to become a member, per its employer-membership FAQ",
+    "Family members of current members can join",
+    "People affiliated with another credit union are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "No open-to-anyone path such as a donation or association",
+    "Partner employers are not listed on its site"
+   ],
+   "website": "https://www.oklahomacentral.creditunion",
+   "best_for": "Employees of Oklahoma Central partner companies and their families",
+   "categories": [],
+   "sources": [
+    "https://www.oklahomacentral.creditunion/join-oklahoma-central",
+    "https://www.oklahomacentral.creditunion/employee-membership",
+    "https://www.oklahomacentral.creditunion/about-us",
+    "https://www.oklahomacentral.creditunion/savings"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "unitus",
+   "name": "Unitus Community Credit Union",
+   "tier": "regional",
+   "hq_city": "Tigard",
+   "hq_state": "OR",
+   "founded": 1937,
+   "members_approx": 108984,
+   "assets_b_approx": 1.82,
+   "charter": "state",
+   "ncua_charter": 63440,
+   "fom": {
+    "summary": "You can join Unitus if you or a family member live or work in the State of Washington or in one of 15 Oregon counties: Benton, Clackamas, Columbia, Deschutes, Douglas, Hood River, Jackson, Josephine, Lane, Linn, Marion, Multnomah, Polk, Washington and Yamhill. Unitus says people who live outside Washington State and those Oregon counties are eligible for a free membership with the American Consumer Council (ACC), its nonprofit partner, which qualifies them to join.",
+    "easy_path": "Live or work in Washington State or a listed Oregon county, or pick the free American Consumer Council option on the online application; the opening deposit is $15 ($5 Prime Share plus a one-time $10 membership fee).",
+    "anyone_can_join": true,
+    "join_cost": "$15 opening deposit ($5.00 Prime Share + one-time $10.00 membership fee); ACC membership is free"
+   },
+   "products_brief": "Tigard, Oregon credit union serving Washington State, 15 Oregon counties, and members elsewhere who qualify through the free American Consumer Council path.",
+   "blurb": "Unitus Community Credit Union is a state-chartered credit union based in Tigard, OR, organized in 1937. It reported 108,984 members and $1.8 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in Washington State or 15 Oregon counties and their immediate family, and people outside those areas can qualify through a free American Consumer Council membership.",
+   "pros": [
+    "People outside its area can qualify through a free American Consumer Council membership",
+    "Immediate family members of eligible people can join",
+    "Covers all of Washington State plus 15 Oregon counties",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "One-time $10 membership fee on top of the $5 Prime Share deposit"
+   ],
+   "website": "https://www.unitusccu.com",
+   "best_for": "Oregon and Washington residents, or anyone willing to join ACC for free",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.unitusccu.com/join-unitus/"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "freedom-cu-pa",
+   "name": "Freedom Credit Union",
+   "tier": "regional",
+   "hq_city": "Warminster",
+   "hq_state": "PA",
+   "founded": 1934,
+   "members_approx": 60199,
+   "assets_b_approx": 1.49,
+   "charter": "state",
+   "ncua_charter": 60275,
+   "fom": {
+    "summary": "Freedom Credit Union serves people who live, work, worship, attend school or volunteer in Bucks, Chester, Delaware, Montgomery or Philadelphia County, employees of participating Select Employee Groups, and relatives of existing members.",
+    "easy_path": "Live, work, worship, attend school or volunteer in one of the five southeastern Pennsylvania counties and open a Primary Savings Account with a $5 minimum deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum deposit in Primary Savings; no membership fee"
+   },
+   "products_brief": "Warminster, Pennsylvania credit union serving Bucks, Chester, Delaware, Montgomery and Philadelphia counties.",
+   "blurb": "Freedom Credit Union is a state-chartered credit union based in Warminster, PA, organized in 1934. It reported 60,199 members and $1.5 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, attend school or volunteer in Bucks, Chester, Delaware, Montgomery or Philadelphia County, employees of participating employer groups, and relatives of existing members.",
+   "pros": [
+    "No membership fee",
+    "$5 minimum deposit to establish membership",
+    "Relatives of existing members can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to five southeastern Pennsylvania counties, participating employers and members' relatives",
+    "No open-to-anyone path such as a donation or association"
+   ],
+   "website": "https://freedomcu.org",
+   "best_for": "Philadelphia-area residents and workers",
+   "categories": [],
+   "sources": [
+    "https://freedomcu.org/about/membership/membership-eligibility/"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "rev-fcu",
+   "name": "REV Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Charleston",
+   "hq_state": "SC",
+   "founded": 1955,
+   "members_approx": 71145,
+   "assets_b_approx": 1.39,
+   "charter": "federal",
+   "ncua_charter": 9986,
+   "fom": {
+    "summary": "You can join REV if you live, work, worship, volunteer or attend school in Berkeley, Brunswick, Charleston, Colleton, Columbus, Dorchester, New Hanover, Richmond, Scotland, Washington (OH), Wirt or Wood county, or in specific areas of the Mid-Ohio Valley of West Virginia and Ohio. Immediate family and household members (including roommates) of current members, and veterans, retired servicemembers and active-duty personnel of all branches also qualify. Anyone who doesn't qualify through those channels can qualify with a one-time $15 donation to Friend of the Foundation.",
+    "easy_path": "Make a one-time $15 donation to Friend of the Foundation if you don't qualify by location, family or military service; no minimum share deposit is stated on the membership page.",
+    "anyone_can_join": true,
+    "join_cost": "$15 one-time donation to Friend of the Foundation (if not otherwise eligible); minimum share deposit not stated"
+   },
+   "products_brief": "Charleston, South Carolina credit union serving listed Carolina, West Virginia and Ohio counties, the military, and anyone who joins through a $15 Friend of the Foundation donation.",
+   "blurb": "REV Federal Credit Union is a federal-chartered credit union based in Charleston, SC, organized in 1955. It reported 71,145 members and $1.4 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, volunteer or attend school in listed counties in the Carolinas, West Virginia and Ohio, members' immediate family and household, military personnel and veterans, and anyone else who makes a one-time $15 donation to Friend of the Foundation.",
+   "pros": [
+    "Anyone can qualify with a one-time $15 donation to Friend of the Foundation",
+    "Immediate family and household members, including roommates, of current members can join",
+    "Veterans, retired servicemembers and active-duty personnel of all branches qualify",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Minimum share deposit is not stated on its membership page"
+   ],
+   "website": "https://www.revfcu.com",
+   "best_for": "Charleston-area residents, military families, and anyone willing to make a $15 donation",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.revfcu.com/open-membership/",
+    "https://www.revfcu.com/misconceptions-of-joining-rev/"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "greater-iowa",
+   "name": "Greater Iowa Credit Union",
+   "tier": "regional",
+   "hq_city": "Ames",
+   "hq_state": "IA",
+   "founded": 1932,
+   "members_approx": 38826,
+   "assets_b_approx": 0.72,
+   "charter": "state",
+   "ncua_charter": 64203,
+   "fom": {
+    "summary": "Persons who live, work, worship or attend school in Greater Iowa's 33-county field of membership can join: Story, Polk, Dallas, Warren and Crawford (branch counties) plus Wright, Franklin, Butler, Woodbury, Ida, Sac, Calhoun, Webster, Hamilton, Hardin, Grundy, Monona, Carroll, Greene, Boone, Marshall, Tama, Harrison, Shelby, Audubon, Guthrie, Jasper, Poweshiek, Adair, Madison, Marion, Clarke and Lucas. Relatives of members or of a member's spouse, household members, members of the Iowa State University Alumni Association and the Iowa State Education Association, employees of named employers, and active, reserve and retired uniformed-services members living or stationed in Iowa also qualify.",
+    "easy_path": "Live, work, worship or attend school in one of the 33 Iowa counties and open a Primary Share Account with $5.",
+    "anyone_can_join": false,
+    "join_cost": "$5 Primary Savings deposit (membership share)"
+   },
+   "products_brief": "Ames, Iowa credit union serving a 33-county field of membership in Iowa plus listed associations and employers.",
+   "blurb": "Greater Iowa Credit Union is a state-chartered credit union based in Ames, IA, organized in 1932. It reported 38,826 members and $717 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in 33 central and western Iowa counties, their relatives and household members, members of the Iowa State University Alumni Association or Iowa State Education Association, and uniformed-services members living or stationed in Iowa.",
+   "pros": [
+    "$5 deposit establishes membership",
+    "Relatives and household members of members can join",
+    "Members of the Iowa State University Alumni Association and Iowa State Education Association are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to 33 Iowa counties or named Iowa groups",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.gicu.org",
+   "best_for": "Central Iowa residents, including the Ames and Des Moines areas",
+   "categories": [],
+   "sources": [
+    "https://www.gicu.org/gic-you/membership/become-a-member/",
+    "https://www.gicu.org/save/savings/primary/"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "service-first-sd",
+   "name": "Service First Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Sioux Falls",
+   "hq_state": "SD",
+   "founded": 1934,
+   "members_approx": 16296,
+   "assets_b_approx": 0.21,
+   "charter": "federal",
+   "ncua_charter": 77,
+   "fom": {
+    "summary": "Service First says membership is open to almost everyone who lives, works, worships or attends school in 43 counties across South Dakota, Iowa, Minnesota and Nebraska. The counties are shown on a map on its membership page and are not listed in the text.",
+    "easy_path": "Live, work, worship or attend school in one of its 43 counties in South Dakota, Iowa, Minnesota or Nebraska, then open a Share Savings account with a $5 deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 Share Savings deposit"
+   },
+   "products_brief": "Sioux Falls, South Dakota credit union serving people who live, work, worship or attend school in 43 counties across South Dakota, Iowa, Minnesota and Nebraska.",
+   "blurb": "Service First Federal Credit Union is a federal-chartered credit union based in Sioux Falls, SD, organized in 1934. It reported 16,296 members and $206 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in 43 counties across South Dakota, Iowa, Minnesota and Nebraska.",
+   "pros": [
+    "$5 Share Savings deposit makes you a member",
+    "Eligibility covers 43 counties in four states",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to 43 counties in South Dakota, Iowa, Minnesota and Nebraska",
+    "Its membership page shows the eligible counties only on a map, not in text"
+   ],
+   "website": "https://www.servicefirstfcu.org",
+   "best_for": "Sioux Falls-area residents",
+   "categories": [],
+   "sources": [
+    "https://www.servicefirstfcu.org/become-a-member",
+    "https://servicefirstfcu.org/membership",
+    "https://www.servicefirstfcu.org/save-spend/personal-savings"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "enrichment",
+   "name": "Enrichment Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Oak Ridge",
+   "hq_state": "TN",
+   "founded": 1950,
+   "members_approx": 48767,
+   "assets_b_approx": 0.99,
+   "charter": "federal",
+   "ncua_charter": 6778,
+   "fom": {
+    "summary": "Anyone who lives, works, worships or attends school in one of nine Tennessee counties can join: Anderson, Blount, Claiborne, Knox, Loudon, Morgan, Roane, Scott and Union.",
+    "easy_path": "Live, work, worship or attend school in one of its nine East Tennessee counties and apply with its online membership application; no opening deposit is stated.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Oak Ridge, Tennessee credit union serving people who live, work, worship or attend school in nine East Tennessee counties.",
+   "blurb": "Enrichment Federal Credit Union is a federal-chartered credit union based in Oak Ridge, TN, organized in 1950. It reported 48,767 members and $992 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in Anderson, Blount, Claiborne, Knox, Loudon, Morgan, Roane, Scott and Union counties in Tennessee.",
+   "pros": [
+    "Nine-county Tennessee eligibility includes Knox and Anderson counties",
+    "Online membership application",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to nine Tennessee counties",
+    "Opening deposit not stated on its membership pages"
+   ],
+   "website": "https://www.enrichmentfcu.org",
+   "best_for": "Knoxville and Oak Ridge-area residents",
+   "categories": [],
+   "sources": [
+    "https://www.enrichmentfcu.org/personal/join-us",
+    "https://www.enrichmentfcu.org/general-information-faqs"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "wellby",
+   "name": "Wellby Financial (JSC Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Houston",
+   "hq_state": "TX",
+   "founded": 1961,
+   "members_approx": 129192,
+   "assets_b_approx": 2.61,
+   "charter": "federal",
+   "ncua_charter": 14762,
+   "fom": {
+    "summary": "Wellby lists four ways to qualify: live or work in the City of Houston or any city within Galveston County; be an immediate family member of an existing member; work for a partner company or organization; or join the American Consumer Council (ACC). Its FAQ says that if you don't meet the other criteria, you can still join by becoming an ACC member, and Wellby enrolls you in ACC at no cost.",
+    "easy_path": "If you don't meet the location, family or employer criteria, Wellby enrolls you in the American Consumer Council at no cost; open a Savings account with $5.",
+    "anyone_can_join": true,
+    "join_cost": "$5 Savings account opening deposit; American Consumer Council enrollment at no cost"
+   },
+   "products_brief": "Houston, Texas credit union (JSC Federal Credit Union, doing business as Wellby Financial), open beyond Houston and Galveston County through free American Consumer Council enrollment.",
+   "blurb": "Wellby Financial (JSC Federal Credit Union) is a federal-chartered credit union based in Houston, TX, organized in 1961. It reported 129,192 members and $2.6 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in the City of Houston or any city in Galveston County, employees of partner organizations and immediate family of members, and anyone else who joins the American Consumer Council, which Wellby enrolls them in at no cost.",
+   "pros": [
+    "People who don't meet the other criteria can join through free American Consumer Council enrollment",
+    "$5 Savings account opening deposit",
+    "Immediate family and household members of members can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Location eligibility limited to the City of Houston and cities in Galveston County; others join through the American Consumer Council"
+   ],
+   "website": "https://www.wellbyfinancial.com",
+   "best_for": "Houston and Galveston County residents, and others willing to join the American Consumer Council for free",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.wellbyfinancial.com/faqs/",
+    "https://www.wellbyfinancial.com/wellby-difference/become-member/",
+    "https://www.wellbyfinancial.com/our-story/welcome/"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "granite-fcu",
+   "name": "Granite Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Salt Lake City",
+   "hq_state": "UT",
+   "founded": 1986,
+   "members_approx": 42541,
+   "assets_b_approx": 0.92,
+   "charter": "federal",
+   "ncua_charter": 24726,
+   "fom": {
+    "summary": "You qualify if you live, worship, work (or regularly conduct business in) or attend school in Salt Lake, Box Elder, Weber, Morgan, Davis, Summit, Tooele, Utah, Wasatch or Juab counties in Utah. Membership also extends to spouses of persons who died within the field of membership, credit union employees, community volunteers, members of their immediate family or household, and organizations of such persons.",
+    "easy_path": "Live, work, worship or attend school in one of its ten northern Utah counties and apply online; no opening deposit is stated.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Salt Lake City, Utah credit union serving people who live, work, worship or attend school in ten northern Utah counties.",
+   "blurb": "Granite Federal Credit Union is a federal-chartered credit union based in Salt Lake City, UT, organized in 1986. It reported 42,541 members and $924 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in Salt Lake, Box Elder, Weber, Morgan, Davis, Summit, Tooele, Utah, Wasatch and Juab counties in Utah, and their immediate family or household members.",
+   "pros": [
+    "Ten-county Utah eligibility, including Salt Lake, Utah, Davis and Weber counties",
+    "Immediate family and household members are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to ten Utah counties",
+    "Minimum share or opening deposit not stated on its pages"
+   ],
+   "website": "https://www.granite.org",
+   "best_for": "Wasatch Front residents",
+   "categories": [],
+   "sources": [
+    "https://www.granite.org/",
+    "https://www.granite.org/membership",
+    "https://www.granite.org/new-member-disclosures",
+    "https://www.granite.org/save"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "dupont-community",
+   "name": "DuPont Community Credit Union",
+   "tier": "regional",
+   "hq_city": "Waynesboro",
+   "hq_state": "VA",
+   "founded": 1959,
+   "members_approx": 126088,
+   "assets_b_approx": 2.11,
+   "charter": "state",
+   "ncua_charter": 62474,
+   "fom": {
+    "summary": "DCCU membership is open to anyone who lives, works, worships, attends school or volunteers in Augusta, Bath, Clarke, Frederick, Highland, Page, Rockbridge, Rockingham, Shenandoah or Warren counties, or the cities of Buena Vista, Harrisonburg, Lexington, Staunton, Waynesboro and Winchester, Virginia. Immediate family or household members are also eligible, as are businesses.",
+    "easy_path": "Live, work, worship, attend school or volunteer in its Shenandoah Valley area and open a savings account with $5.",
+    "anyone_can_join": false,
+    "join_cost": "$5 savings account deposit"
+   },
+   "products_brief": "Waynesboro, Virginia credit union serving people who live, work, worship, attend school or volunteer in ten counties and six cities in western and northern Virginia.",
+   "blurb": "DuPont Community Credit Union is a state-chartered credit union based in Waynesboro, VA, organized in 1959. It reported 126,088 members and $2.1 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, attend school or volunteer in ten Shenandoah Valley-area Virginia counties and six cities including Harrisonburg, Staunton, Waynesboro and Winchester, plus their immediate family or household.",
+   "pros": [
+    "$5 savings deposit to join",
+    "Immediate family and household members are eligible",
+    "Volunteering in its area also qualifies",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to its Virginia counties and cities",
+    "Applicants must be 18 or older to apply"
+   ],
+   "website": "https://www.mydccu.com",
+   "best_for": "Shenandoah Valley residents",
+   "categories": [],
+   "sources": [
+    "https://www.mydccu.com/connect/become-a-member"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "green-mountain",
+   "name": "Green Mountain Credit Union",
+   "tier": "regional",
+   "hq_city": "South Burlington",
+   "hq_state": "VT",
+   "founded": 1959,
+   "members_approx": 9558,
+   "assets_b_approx": 0.15,
+   "charter": "state",
+   "ncua_charter": 63859,
+   "fom": {
+    "summary": "Membership is open to anyone who lives, works or worships in Chittenden, Addison, Franklin, Rutland, Washington, Orange, Grand Isle, Lamoille and Windsor counties, Vermont. Active or retired employees of companies Green Mountain serves in Vermont are eligible, as are people related to a member by birth, marriage, civil union or adoption, and household members.",
+    "easy_path": "Live, work or worship in one of the nine listed Vermont counties and open a Share Savings Account with a $5 minimum deposit ($10 for a joint account).",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum Share Savings deposit ($10 for a joint account)"
+   },
+   "products_brief": "South Burlington, Vermont credit union serving residents of nine Vermont counties, employees of partner companies and members' families.",
+   "blurb": "Green Mountain Credit Union is a state-chartered credit union based in South Burlington, VT, organized in 1959. It reported 9,558 members and $150 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work or worship in nine Vermont counties (including Chittenden, Addison, Franklin and Rutland), employees of companies the credit union serves, and relatives and household members of members.",
+   "pros": [
+    "$5 minimum deposit to open an individual Share Savings Account",
+    "Relatives and household members of members can join",
+    "Free checking with no minimum balance and no per-check charge",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to nine Vermont counties, partner employers and members' families",
+    "Dividends on Share Savings are paid only on balances of $100 or more"
+   ],
+   "website": "https://www.greenmountaincu.com",
+   "best_for": "Northern and central Vermont residents",
+   "categories": [],
+   "sources": [
+    "https://www.greenmountaincu.com/membership/",
+    "https://www.greenmountaincu.com/",
+    "https://www.greenmountaincu.com/about-us/",
+    "https://www.greenmountaincu.com/wp-content/uploads/2025/06/GMCU-Website-Merger.pdf"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "hapo",
+   "name": "HAPO Community Credit Union",
+   "tier": "regional",
+   "hq_city": "Richland",
+   "hq_state": "WA",
+   "founded": 1953,
+   "members_approx": 213194,
+   "assets_b_approx": 2.98,
+   "charter": "state",
+   "ncua_charter": 68239,
+   "fom": {
+    "summary": "HAPO offers membership to anyone who, or whose family member, lives, works, worships or attends school in Washington state; who, or whose immediate family member, lives or works in 12 named Oregon counties (Clackamas, Clatsop, Columbia, Gilliam, Hood River, Morrow, Multnomah, Sherman, Umatilla, Union, Wasco, Washington); or who, or whose immediate family member, lives, works or worships in 8 named Idaho counties (Boundary, Bonner, Shoshone, Kootenai, Benewah, Lewis, Nez Perce, Latah).",
+    "easy_path": "Live, work, worship or attend school anywhere in Washington state (or have a family member who does) and open a savings account online or at a branch; HAPO's membership page describes this as needing no minimum deposit.",
+    "anyone_can_join": false,
+    "join_cost": "No minimum deposit (per HAPO's membership page description)"
+   },
+   "products_brief": "Richland, Washington credit union serving all of Washington state plus 12 Oregon and 8 Idaho counties.",
+   "blurb": "HAPO Community Credit Union is a state-chartered credit union based in Richland, WA, organized in 1953. It reported 213,194 members and $3.0 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school anywhere in Washington state, or in certain Oregon and Idaho counties, and to people whose family members qualify.",
+   "pros": [
+    "Eligibility covers all of Washington state",
+    "Family members of people who qualify can join",
+    "No minimum deposit to open the membership savings account, per HAPO's membership page",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Outside Washington, eligibility is limited to 12 Oregon and 8 Idaho counties"
+   ],
+   "website": "https://www.hapo.org",
+   "best_for": "Washington state residents",
+   "categories": [],
+   "sources": [
+    "https://www.hapo.org/hapo-about/membership",
+    "https://www.hapo.org/accounts/savings/savings-accounts"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "fox-communities",
+   "name": "Fox Communities Credit Union",
+   "tier": "regional",
+   "hq_city": "Appleton",
+   "hq_state": "WI",
+   "founded": 1937,
+   "members_approx": 144083,
+   "assets_b_approx": 3.42,
+   "charter": "state",
+   "ncua_charter": 66731,
+   "fom": {
+    "summary": "Membership is open to anyone who lives or works in Brown, Calumet, Dodge, Door, Fond du Lac, Kewaunee, Manitowoc, Milwaukee, Oconto, Outagamie, Ozaukee, Shawano, Sheboygan, Washington, Waukesha, Waupaca and Winnebago counties in Wisconsin, employees of eligible payroll-sponsored companies, and immediate family of anyone eligible. Anyone who donates $5 to support the Fox Cares Foundation can also join.",
+    "easy_path": "Donate $5 to the Fox Cares Foundation (or live or work in one of the 17 listed Wisconsin counties) and keep a $5 membership share deposit.",
+    "anyone_can_join": true,
+    "join_cost": "$5 donation to the Fox Cares Foundation (if using that path) + $5 membership share deposit"
+   },
+   "products_brief": "Appleton, Wisconsin credit union serving 17 eastern Wisconsin counties, with a $5 Fox Cares Foundation donation path open to anyone.",
+   "blurb": "Fox Communities Credit Union is a state-chartered credit union based in Appleton, WI, organized in 1937. It reported 144,083 members and $3.4 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in 17 eastern Wisconsin counties, employees of eligible companies and their immediate families, and anyone who donates $5 to the Fox Cares Foundation.",
+   "pros": [
+    "Anyone can qualify by donating $5 to the Fox Cares Foundation",
+    "$5 membership share deposit",
+    "Immediate family members of eligible people can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Joining through the foundation path costs a $5 donation on top of the $5 share deposit"
+   ],
+   "website": "https://foxcu.org",
+   "best_for": "Eastern Wisconsin residents, or anyone willing to make a $5 donation",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://foxcu.org/about-us/membership-benefits",
+    "https://foxcu.org/financial-resources/faqs",
+    "https://foxcu.org/about-us/community-involvement/fox-cares-foundation"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "west-virginia-fcu",
+   "name": "West Virginia Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "South Charleston",
+   "hq_state": "WV",
+   "founded": 1965,
+   "members_approx": 7068,
+   "assets_b_approx": 0.14,
+   "charter": "federal",
+   "ncua_charter": 17057,
+   "fom": {
+    "summary": "Membership is available to any individual who resides, works, worships or attends school in, and businesses and other legal entities located in, Kanawha, Putnam, Cabell, Wayne, Lincoln and Boone counties of West Virginia.",
+    "easy_path": "Live, work, worship or attend school in one of the six listed West Virginia counties and open a $1 Share Savings Account.",
+    "anyone_can_join": false,
+    "join_cost": "$1 Share Savings deposit"
+   },
+   "products_brief": "South Charleston, West Virginia credit union serving six counties in the Charleston–Huntington area of West Virginia.",
+   "blurb": "West Virginia Federal Credit Union is a federal-chartered credit union based in South Charleston, WV, organized in 1965. It reported 7,068 members and $140 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in Kanawha, Putnam, Cabell, Wayne, Lincoln and Boone counties, West Virginia, and to businesses located there.",
+   "pros": [
+    "$1 Share Savings deposit to join",
+    "Businesses located in the six counties can also join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to six West Virginia counties",
+    "Its How to Join page names no family-member path"
+   ],
+   "website": "https://www.wvfcu.org",
+   "best_for": "Kanawha, Putnam and Cabell county residents",
+   "categories": [],
+   "sources": [
+    "https://www.wvfcu.org/membership/how-to-join",
+    "https://www.wvfcu.org/how-to-join",
+    "https://www.wvfcu.org/products/services-overview/additional-services/faqs?question=57"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "sunlight-fcu",
+   "name": "Sunlight Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Cody",
+   "hq_state": "WY",
+   "founded": 1953,
+   "members_approx": 8426,
+   "assets_b_approx": 0.21,
+   "charter": "federal",
+   "ncua_charter": 8733,
+   "fom": {
+    "summary": "Sunlight's field of membership is persons who live, work, worship or attend school in, and businesses and other legal entities located in, the state of Wyoming and select counties in Montana and Colorado; spouses of persons who died while within the field of membership; credit union employees and retirees; members of their immediate families or households; and organizations of such persons.",
+    "easy_path": "Live, work, worship or attend school anywhere in Wyoming and open a savings account with a $25 member pledge, online or in person.",
+    "anyone_can_join": false,
+    "join_cost": "$25 member pledge (savings account)"
+   },
+   "products_brief": "Cody, Wyoming credit union serving all of Wyoming plus select counties in Montana and Colorado.",
+   "blurb": "Sunlight Federal Credit Union is a federal-chartered credit union based in Cody, WY, organized in 1953. It reported 8,426 members and $212 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school anywhere in Wyoming or in select Montana and Colorado counties, and to their immediate family and household members.",
+   "pros": [
+    "Eligibility covers the whole state of Wyoming",
+    "Immediate family and household members can join",
+    "Membership can be established online or in person",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "The Montana and Colorado counties are not named on its membership page",
+    "$25 member pledge to open the savings account"
+   ],
+   "website": "https://www.sunlightfcu.com",
+   "best_for": "Wyoming residents",
+   "categories": [],
+   "sources": [
+    "https://www.sunlightfcu.com/become-a-member/",
+    "https://www.sunlightfcu.com/savings-account",
+    "https://www.sunlightfcu.com/faqs?question=9"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "avadian",
+   "name": "Avadian Credit Union",
+   "tier": "regional",
+   "hq_city": "Birmingham",
+   "hq_state": "AL",
+   "founded": 1934,
+   "members_approx": 84078,
+   "assets_b_approx": 1.43,
+   "charter": "state",
+   "ncua_charter": 68583,
+   "fom": {
+    "summary": "Avadian says you are eligible if you live, work, worship or attend school in one of the Alabama counties it lists (including Jefferson, Madison, Mobile and Shelby), work for one of its Select Employee Groups, or are an immediate family member of a current member. You need to meet only one criterion.",
+    "easy_path": "Live, work, worship or attend school in one of Avadian's listed Alabama counties and open a savings account with a $5 minimum opening deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum opening deposit in a savings account"
+   },
+   "products_brief": "Birmingham, Alabama credit union serving people who live, work, worship or attend school in listed Alabama counties, plus select employee groups.",
+   "blurb": "Avadian Credit Union is a state-chartered credit union based in Birmingham, AL, organized in 1934. It reported 84,078 members and $1.4 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in listed Alabama counties, employees of Avadian's Select Employee Groups, and immediate family members of current members.",
+   "pros": [
+    "$5 minimum opening deposit to start membership",
+    "Covers listed Alabama counties, including Jefferson, Madison, Mobile and Shelby",
+    "Immediate family members of current members can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to listed Alabama counties, select employee groups and members' families",
+    "No path open to anyone nationwide"
+   ],
+   "website": "https://www.avadiancu.com",
+   "best_for": "Alabama residents in its listed counties",
+   "categories": [],
+   "sources": [
+    "https://www.avadiancu.com/About-Avadian/Membership/Why-Join-Avadian/Who-Is-Eligible",
+    "https://www.avadiancu.com/About-Avadian/Membership/Why-Join-Avadian/What-Do-I-Need-to-Join"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "timberline",
+   "name": "Timberline Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Crossett",
+   "hq_state": "AR",
+   "founded": 1957,
+   "members_approx": 10976,
+   "assets_b_approx": 0.08,
+   "charter": "federal",
+   "ncua_charter": 11678,
+   "fom": {
+    "summary": "Timberline serves anyone who lives, works, worships or attends school in the Arkansas counties of Ashley, Bradley, Calhoun, Chicot, Cleveland, Dallas, Desha, Drew, Lincoln and Union.",
+    "easy_path": "Live, work, worship or attend school in one of the 10 listed southeast/south-central Arkansas counties and deposit $20 into a regular share account, keeping a $5 balance.",
+    "anyone_can_join": false,
+    "join_cost": "$20 deposit into a regular share account; $5 balance must be maintained"
+   },
+   "products_brief": "Crossett, Arkansas credit union serving people who live, work, worship or attend school in 10 south Arkansas counties.",
+   "blurb": "Timberline Federal Credit Union is a federal-chartered credit union based in Crossett, AR, organized in 1957. It reported 10,976 members and $79 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in Ashley, Bradley, Calhoun, Chicot, Cleveland, Dallas, Desha, Drew, Lincoln and Union counties in Arkansas.",
+   "pros": [
+    "$20 deposit and $5 maintained balance to stay an active member",
+    "Covers 10 Arkansas counties, including Ashley, Drew and Union",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to 10 Arkansas counties",
+    "Its membership page names no family, employer-group or nationwide path"
+   ],
+   "website": "https://www.timberlinefcu.org",
+   "best_for": "South Arkansas residents",
+   "categories": [],
+   "sources": [
+    "https://www.timberlinefcu.org/about-us/become-a-member.html"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "tucson-fcu",
+   "name": "Tucson Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Tucson",
+   "hq_state": "AZ",
+   "founded": 1937,
+   "members_approx": 52248,
+   "assets_b_approx": 1.01,
+   "charter": "federal",
+   "ncua_charter": 2157,
+   "fom": {
+    "summary": "Tucson FCU says you are eligible if you live, work, volunteer, worship or attend school in Pima County, or are an immediate family or household member of someone who qualifies.",
+    "easy_path": "Live, work, volunteer, worship or attend school in Pima County and open a savings account with a $5 minimum deposit and balance.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum savings account deposit and balance"
+   },
+   "products_brief": "Tucson, Arizona credit union serving people who live, work, volunteer, worship or attend school in Pima County.",
+   "blurb": "Tucson Federal Credit Union is a federal-chartered credit union based in Tucson, AZ, organized in 1937. It reported 52,248 members and $1.0 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, volunteer, worship or attend school in Pima County, Arizona, and their immediate family or household members.",
+   "pros": [
+    "$5 minimum savings deposit to join",
+    "Immediate family and household members of eligible people can join",
+    "Volunteering in Pima County also qualifies",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to Pima County connections and family/household members"
+   ],
+   "website": "https://www.tucsonfcu.com",
+   "best_for": "Pima County residents",
+   "categories": [],
+   "sources": [
+    "https://www.tucsonfcu.com/service/join/",
+    "https://www.tucsonfcu.com/member-faqs/"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "eecu-fresno",
+   "name": "EECU (Educational Employees Credit Union)",
+   "tier": "regional",
+   "hq_city": "Fresno",
+   "hq_state": "CA",
+   "founded": 1934,
+   "members_approx": 405594,
+   "assets_b_approx": 5.34,
+   "charter": "state",
+   "ncua_charter": 60520,
+   "fom": {
+    "summary": "EECU is open to certificated or classified employees and students of schools or school districts in the 12 counties it serves (Fresno, Inyo, Kern, Kings, Madera, Mariposa, Merced, Monterey, San Benito, San Luis Obispo, Stanislaus and Tulare), retired school employees living there, and school board members. It also serves employees of named employers, including Valley Children's Healthcare, St. Agnes Medical Center, the City of Fresno and Adventist Health Central Coast, the former So-Val Tel FCU membership base, and relatives or household members of members or eligible people.",
+    "easy_path": "Work at or attend a school or school district in one of EECU's 12 Central California counties (or be a relative of a member) and open savings with a $5 deposit ($10 joint).",
+    "anyone_can_join": false,
+    "join_cost": "$5 opening deposit for savings ($10 joint); additional $5 for checking"
+   },
+   "products_brief": "Fresno, California credit union serving school employees and students in 12 Central California counties, plus employees of named local employers.",
+   "blurb": "EECU (Educational Employees Credit Union) is a state-chartered credit union based in Fresno, CA, organized in 1934. It reported 405,594 members and $5.3 billion in assets to the NCUA (September 30, 2026). Membership is open to school employees and students in 12 Central California counties, employees of several named local employers, and relatives or household members of members or eligible people.",
+   "pros": [
+    "$5 opening deposit for savings ($10 joint)",
+    "Relatives and household members of members or eligible people can join",
+    "Students of schools in its 12 counties qualify, not just staff",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to school employment or study, named employers, or family ties",
+    "Living in its service area alone does not qualify"
+   ],
+   "website": "https://www.myeecu.org",
+   "best_for": "Central California school employees and students",
+   "categories": [],
+   "sources": [
+    "https://www.myeecu.org/about/about-us/become-a-member"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "partner-colorado",
+   "name": "Partner Colorado Credit Union",
+   "tier": "regional",
+   "hq_city": "Arvada",
+   "hq_state": "CO",
+   "founded": 1931,
+   "members_approx": 37108,
+   "assets_b_approx": 0.65,
+   "charter": "state",
+   "ncua_charter": 62903,
+   "fom": {
+    "summary": "Partner Colorado says you qualify if you live or work in Adams, Denver, Jefferson, Douglas or Arapahoe County; are 55 or older and live in the Denver metro area; are a current or retired employee of the Colorado Post Office, Denver Water or HealthONE hospitals (or affiliated organizations, or their family); are an immediate family or household member of a member; or make a $5 donation to the Partner Colorado Foundation.",
+    "easy_path": "Make a $5 donation to the Partner Colorado Foundation (the credit union helps with it at account opening) and open a Basic Savings account with a $5 deposit.",
+    "anyone_can_join": true,
+    "join_cost": "$5 donation to the Partner Colorado Foundation + $5 Basic Savings opening deposit"
+   },
+   "products_brief": "Arvada, Colorado credit union serving the Denver metro area, with membership also available through a $5 Partner Colorado Foundation donation.",
+   "blurb": "Partner Colorado Credit Union is a state-chartered credit union based in Arvada, CO, organized in 1931. It reported 37,108 members and $654 million in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in Adams, Denver, Jefferson, Douglas or Arapahoe counties, Denver-metro residents 55 and older, several named employer groups, members' families and households, and anyone who makes a $5 donation to the Partner Colorado Foundation.",
+   "pros": [
+    "$5 Partner Colorado Foundation donation is listed as a way to qualify",
+    "$5 minimum deposit to open Basic Savings and become a member",
+    "Immediate family and household members of members can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Basic Savings needs a $25 balance to earn dividends"
+   ],
+   "website": "https://www.partnercoloradocu.org",
+   "best_for": "Denver-metro residents, or anyone willing to make a $5 foundation donation",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.partnercoloradocu.org/about/membership/how-to-join",
+    "https://www.partnercoloradocu.org/accounts/personal/savings/basic-savings",
+    "https://www.partnercoloradocu.org/about/explore/partner-colorado-foundation"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "mscu",
+   "name": "MSCU (Mutual Security Credit Union)",
+   "tier": "regional",
+   "hq_city": "Shelton",
+   "hq_state": "CT",
+   "founded": 1982,
+   "members_approx": 25687,
+   "assets_b_approx": 0.37,
+   "charter": "state",
+   "ncua_charter": 68479,
+   "fom": {
+    "summary": "Membership is open to people who live, work, worship or attend school in Fairfield, Litchfield or New Haven counties in Connecticut, employees of MSCU's Select Employer Group companies, and people with a family member who is already an MSCU member.",
+    "easy_path": "Live, work, worship or attend school in Fairfield, Litchfield or New Haven County, CT, and open a Membership Share Savings account with a $5 minimum deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum deposit into Membership Share Savings"
+   },
+   "products_brief": "Shelton, Connecticut credit union serving Fairfield, Litchfield and New Haven counties, select employer groups and members' families.",
+   "blurb": "MSCU (Mutual Security Credit Union) is a state-chartered credit union based in Shelton, CT, organized in 1982. It reported 25,687 members and $368 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in Fairfield, Litchfield or New Haven counties in Connecticut, employees of its Select Employer Group companies, and family members of current members.",
+   "pros": [
+    "$5 minimum deposit to join",
+    "Family members of current members can join",
+    "Employees of Select Employer Group companies are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Community eligibility limited to three Connecticut counties",
+    "No membership path open to anyone nationwide"
+   ],
+   "website": "https://www.mscu.net",
+   "best_for": "Fairfield, Litchfield and New Haven County, CT residents",
+   "categories": [],
+   "sources": [
+    "https://www.mscu.net/become-a-member"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "edu-fcu",
+   "name": "EDU Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "New Castle",
+   "hq_state": "DE",
+   "founded": 1953,
+   "members_approx": 8042,
+   "assets_b_approx": 0.04,
+   "charter": "federal",
+   "ncua_charter": 8609,
+   "fom": {
+    "summary": "Membership is open to current employees and retirees of any school in New Castle County, Delaware, students of public schools in the six New Castle County school districts, and immediate family members of existing members, including people living in their household.",
+    "easy_path": "Work at (or retire from) any school in New Castle County, DE, and open membership with a $10 minimum initial deposit plus a $2 one-time membership fee.",
+    "anyone_can_join": false,
+    "join_cost": "$10 minimum initial deposit + $2 one-time membership fee"
+   },
+   "products_brief": "New Castle, Delaware credit union serving New Castle County school employees, retirees, public school students and their families.",
+   "blurb": "EDU Federal Credit Union is a federal-chartered credit union based in New Castle, DE, organized in 1953. It reported 8,042 members and $43 million in assets to the NCUA (September 30, 2026). Membership is open to current and retired employees of any school in New Castle County, Delaware, students of the county's six public school districts, and immediate family and household members of existing members.",
+   "pros": [
+    "Low cost to join: $10 deposit and $2 one-time fee",
+    "Immediate family and household members of members can join",
+    "Members can remain members as long as they like after joining",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to the New Castle County, DE school community and members' families",
+    "$2 one-time membership fee on top of the deposit"
+   ],
+   "website": "https://www.edufcu.org",
+   "best_for": "New Castle County, DE school employees and their families",
+   "categories": [],
+   "sources": [
+    "https://www.edufcu.org/membership/"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "gte-financial",
+   "name": "GTE Financial (GTE Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Tampa",
+   "hq_state": "FL",
+   "founded": 1935,
+   "members_approx": 232676,
+   "assets_b_approx": 3.08,
+   "charter": "federal",
+   "ncua_charter": 196,
+   "fom": {
+    "summary": "GTE Financial says you can join through family, your place of employment, where you live, or its CU Savers club. Eligible paths include anyone who lives, works, worships or attends school in listed ZIP codes (portions of 33602-33607, 33609, 33610 and 33619), employees of Community Partner companies, GTE Financial employees and their immediate family, family members of members, and people who join the CU Savers non-profit educational financial club.",
+    "easy_path": "Join the CU Savers club for a one-time $10 membership fee, then open a Primary Savings account with a $5 deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 Primary Savings deposit (Member Owner Share); CU Savers path adds a one-time $10 membership fee"
+   },
+   "products_brief": "Tampa, Florida credit union serving listed ZIP codes, Community Partner employees, members' families and CU Savers club members.",
+   "blurb": "GTE Financial (GTE Federal Credit Union) is a federal-chartered credit union based in Tampa, FL, organized in 1935. It reported 232,676 members and $3.1 billion in assets to the NCUA (September 30, 2026). Membership is open to family members of members, employees of GTE Financial's Community Partner companies, people who live, work, worship or attend school in listed ZIP codes, and people who join the CU Savers financial club for a one-time $10 fee.",
+   "pros": [
+    "$5 Member Owner Share to join",
+    "CU Savers club path costs a one-time $10 fee",
+    "Broad family definition (spouse, child, parent, sibling, stepparent, stepchild, grandchild, grandparent)",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Its pages do not say whether the CU Savers path is open to people outside Florida",
+    "Community eligibility limited to listed ZIP codes"
+   ],
+   "website": "https://www.gtefinancial.org",
+   "best_for": "Tampa-area residents and families of members",
+   "categories": [],
+   "sources": [
+    "https://www.gtefinancial.org/services/eligibility",
+    "https://www.gtefinancial.org/personal/rates-fees-forms-faqs/faq/faqs"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "kinetic",
+   "name": "Kinetic Credit Union (Kinetic Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Columbus",
+   "hq_state": "GA",
+   "founded": 1956,
+   "members_approx": 45054,
+   "assets_b_approx": 0.66,
+   "charter": "federal",
+   "ncua_charter": 10866,
+   "fom": {
+    "summary": "Kinetic Credit Union serves anyone who lives, works, worships, volunteers, or attends school in Muscogee, Chattahoochee, Harris, or Marion counties in Georgia and Lee, Russell, and Macon counties in Alabama. People are also eligible through an immediate family member.",
+    "easy_path": "Live, work, worship, volunteer or attend school in one of the seven listed Georgia/Alabama counties and open a Regular Savings account, which keeps a $25 minimum deposit as your share.",
+    "anyone_can_join": false,
+    "join_cost": "$25 minimum deposit maintained in Regular Savings (share ownership)"
+   },
+   "products_brief": "Columbus, Georgia credit union serving four west Georgia and three east Alabama counties and members' immediate families.",
+   "blurb": "Kinetic Credit Union (Kinetic Federal Credit Union) is a federal-chartered credit union based in Columbus, GA, organized in 1956. It reported 45,054 members and $659 million in assets to the NCUA (September 30, 2026). Membership is open to anyone who lives, works, worships, volunteers or attends school in Muscogee, Chattahoochee, Harris or Marion counties in Georgia or Lee, Russell or Macon counties in Alabama, and their immediate family members.",
+   "pros": [
+    "Volunteering in the area counts toward eligibility, alongside living, working, worship or school",
+    "Immediate family members of eligible people can join",
+    "Online membership eligibility check by ZIP code",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to seven counties in Georgia and Alabama",
+    "$25 minimum share deposit must be kept in Regular Savings"
+   ],
+   "website": "https://www.kineticcu.com",
+   "best_for": "Residents of the Columbus, GA area and nearby east Alabama counties",
+   "categories": [],
+   "sources": [
+    "https://www.kineticcu.com/membership-eligibility",
+    "https://www.kineticcu.com/open-account",
+    "https://www.kineticcu.com/savings-accounts"
+   ],
+   "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "lokahi",
+   "name": "Lōkahi Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Honolulu",
+   "hq_state": "HI",
+   "founded": 1936,
+   "members_approx": 44627,
+   "assets_b_approx": 0.7,
+   "charter": "federal",
+   "ncua_charter": 1733,
+   "fom": {
+    "summary": "Membership is open to anyone who lives, works, worships, or attends school in the City and County of Honolulu (Island of Oahu), Hawaii; spouses of persons who died while within the field of membership; employees of Lōkahi FCU; and immediate family (spouse, child, sibling, parent, grandparent, grandchild) or household members.",
+    "easy_path": "Live, work, worship or attend school on Oahu and make a $5 initial deposit (per person) to establish membership.",
+    "anyone_can_join": false,
+    "join_cost": "$5 initial deposit per person"
+   },
+   "products_brief": "Honolulu, Hawaii credit union serving people who live, work, worship or attend school on Oahu and their families.",
+   "blurb": "Lōkahi Federal Credit Union is a federal-chartered credit union based in Honolulu, HI, organized in 1936. It reported 44,627 members and $696 million in assets to the NCUA (September 30, 2026). Membership is open to anyone who lives, works, worships or attends school in the City and County of Honolulu (Oahu), and their immediate family and household members.",
+   "pros": [
+    "$5 initial deposit to join",
+    "Immediate family and household members can join",
+    "Can join by mail or in a branch",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to the City and County of Honolulu (Oahu)",
+    "No membership path open to anyone nationwide"
+   ],
+   "website": "https://www.lokahifcu.com",
+   "best_for": "Oahu residents",
+   "categories": [],
+   "sources": [
+    "https://www.lokahifcu.com/membership/join/membership-eligibility",
+    "https://www.lokahifcu.com/membership/join/become-a-member"
+   ],
+   "verified_date": "2026-12-27"
   }
  ]
 }

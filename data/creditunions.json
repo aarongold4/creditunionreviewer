@@ -16326,6 +16326,941 @@
     "https://www.lokahifcu.com/membership/join/become-a-member"
    ],
    "verified_date": "2026-12-27"
+  },
+  {
+   "slug": "trugrocer",
+   "name": "TruGrocer Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Boise",
+   "hq_state": "ID",
+   "founded": 1965,
+   "members_approx": 23589,
+   "assets_b_approx": 0.32,
+   "charter": "federal",
+   "ncua_charter": 17127,
+   "fom": {
+    "summary": "TruGrocer serves the grocery and supermarket industry throughout the United States. Employees or retirees of a grocery industry employer (an employer focused specifically on the sale or distribution of grocery-based goods) can join, along with immediate family of a qualifying or existing member (spouse, child, sibling, parent, grandparent or grandchild, including step and adoptive relationships) and persons living in the same residence and maintaining a single economic unit. Applications are accepted from anywhere in the United States, online or by mobile.",
+    "easy_path": "Work for or retire from a grocery industry employer (or be immediate family or household of a member) and keep the $5 minimum balance in your Share 1 savings.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum balance in Share 1 savings"
+   },
+   "products_brief": "Boise, Idaho credit union serving grocery and supermarket industry workers nationwide.",
+   "blurb": "TruGrocer Federal Credit Union is a federal-chartered credit union based in Boise, ID, organized in 1965. It reported 23,589 members and $324 million in assets to the NCUA (September 30, 2026). Membership is open to employees and retirees of grocery industry employers anywhere in the United States, plus their immediate family and household members.",
+   "pros": [
+    "Applications accepted from anywhere in the United States, online or mobile",
+    "Immediate family and household members of members can join",
+    "$5 minimum balance in the Share 1 account",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to employment or retirement in the grocery industry",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.trugrocer.com",
+   "best_for": "Grocery and supermarket workers and their families",
+   "categories": [],
+   "sources": [
+    "https://www.trugrocer.com/Join/Eligibility.aspx",
+    "https://www.trugrocer.com/Accounts/Join-Now.aspx",
+    "https://www.trugrocer.com/Accounts/Shares.aspx"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "selfreliance",
+   "name": "SelfReliance Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Chicago",
+   "hq_state": "IL",
+   "founded": 1951,
+   "members_approx": 47052,
+   "assets_b_approx": 1.2,
+   "charter": "federal",
+   "ncua_charter": 7346,
+   "fom": {
+    "summary": "Membership in Selfreliance Federal Credit Union is open to any person who is a member of one of its listed associations: the Chicago, IL and Jersey City, NJ branches of the Selfreliance Association of American-Ukrainians, Inc.; the Selfreliance Association of American Ukrainians in Trenton, NJ and Newark, NJ; the Future Ukrainian American Aid Association of Detroit, MI; Selfreliance Association in Chicago, IL; and the Hartford Branch of the Selfreliance Association of American Ukrainians in Wethersfield, CT. Applicants choose which association to join and pay a $5 association membership fee, plus a $5 minimum deposit to fund a savings account.",
+    "easy_path": "Join one of the listed Selfreliance associations ($5 membership fee) and open a savings account with a $5 minimum deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 association membership fee plus $5 minimum savings deposit"
+   },
+   "products_brief": "Chicago, Illinois credit union serving members of Ukrainian American Selfreliance associations.",
+   "blurb": "SelfReliance Federal Credit Union is a federal-chartered credit union based in Chicago, IL, organized in 1951. It reported 47,052 members and $1.2 billion in assets to the NCUA (September 30, 2026). Membership is open to members of the Selfreliance and related Ukrainian American associations listed by the credit union in Illinois, New Jersey, Michigan and Connecticut.",
+   "pros": [
+    "Applicant chooses which listed association to join",
+    "Total stated cost to join is a $5 association fee plus a $5 savings deposit",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to membership in one of the listed associations",
+    "Its membership page does not state whether the associations are open to anyone nationwide"
+   ],
+   "website": "https://www.selfreliance.com",
+   "best_for": "Members of Ukrainian American Selfreliance associations",
+   "categories": [],
+   "sources": [
+    "https://www.selfreliance.com/join-about-us/membership/"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "iu-credit-union",
+   "name": "IU Credit Union (Indiana University Credit Union)",
+   "tier": "regional",
+   "hq_city": "Bloomington",
+   "hq_state": "IN",
+   "founded": 1956,
+   "members_approx": 72593,
+   "assets_b_approx": 2.14,
+   "charter": "state",
+   "ncua_charter": 68577,
+   "fom": {
+    "summary": "Membership to IU Credit Union is open to any persons who reside or work in one of 65 eligible Indiana counties (including Monroe, Allen, Hamilton, Lake, St. Joseph, Tippecanoe and Vanderburgh) or in listed Marion County townships (Center, Franklin, Lawrence, Perry, Pike, Warren, Washington and Wayne). Anyone with an immediate family member who is a current IU Credit Union member can also join. The opening deposit is a $5 membership share deposited into Membership Savings.",
+    "easy_path": "Live or work in an eligible Indiana county (or have an immediate family member who is a member) and deposit the $5 membership share.",
+    "anyone_can_join": false,
+    "join_cost": "$5 membership share"
+   },
+   "products_brief": "Bloomington, Indiana credit union serving people who live or work in its eligible Indiana counties.",
+   "blurb": "IU Credit Union (Indiana University Credit Union) is a state-chartered credit union based in Bloomington, IN, organized in 1956. It reported 72,593 members and $2.1 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in 65 eligible Indiana counties or listed Marion County townships, and to immediate family of current members.",
+   "pros": [
+    "Eligible area covers 65 Indiana counties plus eight Marion County townships",
+    "Immediate family of current members can join",
+    "$5 membership share to open",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to living or working in listed Indiana counties",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.iucu.org",
+   "best_for": "People living or working across much of Indiana",
+   "categories": [],
+   "sources": [
+    "https://www.iucu.org/membership/index.html",
+    "https://www.iucu.org/membership/eligible-counties.html",
+    "https://www.iucu.org/personal/what-to-bring-to-open-an-account.html"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "mainstreet-cu",
+   "name": "Mainstreet Credit Union (Mainstreet Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Lenexa",
+   "hq_state": "KS",
+   "founded": 1953,
+   "members_approx": 54488,
+   "assets_b_approx": 0.7,
+   "charter": "federal",
+   "ncua_charter": 24858,
+   "fom": {
+    "summary": "Membership is open to anyone who lives or works in the Kansas counties of Douglas, Franklin, Johnson, Leavenworth, Linn, Miami and Wyandotte, or the Missouri counties of Bates, Caldwell, Cass, Clay, Clinton, Jackson, Lafayette, Platte and Ray. Membership is free and starts when you open a share savings account with a $5 deposit.",
+    "easy_path": "Live or work in one of the listed Kansas City-area counties and open a share savings account with a $5 deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 share savings deposit (membership stated as free)"
+   },
+   "products_brief": "Lenexa, Kansas credit union serving people who live or work in the Kansas City area of Kansas and Missouri.",
+   "blurb": "Mainstreet Credit Union (Mainstreet Federal Credit Union) is a federal-chartered credit union based in Lenexa, KS, organized in 1953. It reported 54,488 members and $698 million in assets to the NCUA (September 30, 2026). Membership is open to anyone who lives or works in seven listed Kansas counties or nine listed Missouri counties in the Kansas City area.",
+   "pros": [
+    "Membership is free and starts with a $5 share savings deposit",
+    "Eligible area spans 16 counties in Kansas and Missouri",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to living or working in listed Kansas and Missouri counties",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.mainstreetcu.org",
+   "best_for": "Kansas City-area residents and workers on both sides of the state line",
+   "categories": [],
+   "sources": [
+    "https://www.mainstreetcu.org/become-a-member"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "ashland",
+   "name": "Ashland Credit Union",
+   "tier": "regional",
+   "hq_city": "Ashland",
+   "hq_state": "KY",
+   "founded": 1942,
+   "members_approx": 47456,
+   "assets_b_approx": 0.41,
+   "charter": "state",
+   "ncua_charter": 61792,
+   "fom": {
+    "summary": "Membership is extended to individuals who live, work, worship or attend school in an eligible county, or who are currently or previously employed by one of its sponsor companies (listed employers include Ashland, Marathon, Valvoline, Speedway and Pilot, among others). Eligible counties are the FIVCO Area Development District counties of Boyd, Carter, Elliott, Greenup and Lawrence in Kentucky, the Bluegrass Area Development District counties in Kentucky, and Washington, Dakota, Ramsey or Hennepin counties in Minnesota. Immediate family of eligible individuals may also become members.",
+    "easy_path": "Live, work, worship or attend school in an eligible Kentucky or Minnesota county, or work (now or previously) for a sponsor company; the deposit amount is not stated.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Ashland, Kentucky credit union serving eligible Kentucky and Minnesota counties and its sponsor companies' employees.",
+   "blurb": "Ashland Credit Union is a state-chartered credit union based in Ashland, KY, organized in 1942. It reported 47,456 members and $408 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in its eligible Kentucky (FIVCO and Bluegrass Area Development District) or Minnesota (Washington, Dakota, Ramsey, Hennepin) counties, current or former employees of its sponsor companies, and their immediate family.",
+   "pros": [
+    "Former as well as current employees of sponsor companies are eligible",
+    "Living, working, worshiping or attending school in an eligible county each qualifies",
+    "Immediate family of eligible individuals can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to listed counties or sponsor employers",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.ashlandcu.org",
+   "best_for": "Residents of its eligible Kentucky and Minnesota counties and sponsor-company employees",
+   "categories": [],
+   "sources": [
+    "https://www.ashlandcu.org/learn-more/why-acu/join-acu",
+    "https://www.ashlandcu.org/learn-more/why-acu/about-us"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "la-capitol",
+   "name": "La Capitol Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Baton Rouge",
+   "hq_state": "LA",
+   "founded": 1961,
+   "members_approx": 53192,
+   "assets_b_approx": 0.8,
+   "charter": "federal",
+   "ncua_charter": 14568,
+   "fom": {
+    "summary": "You are eligible if you live, work, worship or attend school in the City of Baton Rouge or in the underserved areas of listed Louisiana parishes (Allen, Grant, Jefferson, Lincoln, Natchitoches, Orleans, Ouachita, Plaquemine, Rapides, St. Bernard, St. Charles, St. John, Tangipahoa, Terrebonne). Students of listed schools (including ULM, Louisiana Tech, Northwestern State, Southeastern Louisiana, Delgado, Nunez and Baton Rouge Community College) and qualifying relatives of members (spouse, sibling, child/stepchild, grandchild, parent/stepparent, grandparent, or extended family in the same household) are eligible. You can also qualify by being or becoming a member of the Louisiana Association for Personal Financial Achievement (ACHIEVE), with membership fees applying, or by working for a select employee group or any Louisiana state agency without its own credit union.",
+    "easy_path": "Live, work, worship or attend school in the City of Baton Rouge or a listed parish area, then open the Regular Share savings account with a $5 minimum opening balance.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum opening balance in Regular Share savings (ACHIEVE association fee, if used, not stated)"
+   },
+   "products_brief": "Baton Rouge, Louisiana credit union serving residents, students and state-agency employees across listed Louisiana parishes.",
+   "blurb": "La Capitol Federal Credit Union is a federal-chartered credit union based in Baton Rouge, LA, organized in 1961. It reported 53,192 members and $803 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in the City of Baton Rouge or underserved areas of listed Louisiana parishes, students of listed Louisiana schools, qualifying relatives of members, members of the ACHIEVE association, and employees of select groups or Louisiana state agencies without their own credit union.",
+   "pros": [
+    "Regular Share savings opens with a $5 minimum opening balance",
+    "Association path: joining the Louisiana Association for Personal Financial Achievement (ACHIEVE) qualifies you",
+    "Eligibility covers employees of any Louisiana state agency without its own credit union",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Regular Share savings requires a $100 minimum balance to avoid a service fee",
+    "No path stated as open to anyone nationwide; ACHIEVE membership fees are not stated"
+   ],
+   "website": "https://www.lacapfcu.org",
+   "best_for": "Louisiana residents, students and state employees",
+   "categories": [],
+   "sources": [
+    "https://www.lacapfcu.org/membership-eligibility",
+    "https://www.lacapfcu.org/regular-savings"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "st-annes",
+   "name": "St. Anne's Credit Union",
+   "tier": "regional",
+   "hq_city": "Fall River",
+   "hq_state": "MA",
+   "founded": 1936,
+   "members_approx": 61267,
+   "assets_b_approx": 1.38,
+   "charter": "state",
+   "ncua_charter": 67605,
+   "fom": {
+    "summary": "You can become a member of St. Anne's Credit Union by opening an account with at least $5. Its stated service area is Barnstable, Bristol, Norfolk, Plymouth and Suffolk counties in Massachusetts; Bristol, Newport and Providence counties in Rhode Island; and the Rhode Island towns of Coventry, East Greenwich, North Kingstown, Warwick and West Warwick. Once you are a member, you and your family can use its products and services.",
+    "easy_path": "Live in the listed Massachusetts or Rhode Island service area and open an account with at least $5.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum opening deposit"
+   },
+   "products_brief": "Fall River, Massachusetts credit union serving five Massachusetts counties and parts of Rhode Island.",
+   "blurb": "St. Anne's Credit Union is a state-chartered credit union based in Fall River, MA, organized in 1936. It reported 61,267 members and $1.4 billion in assets to the NCUA (September 30, 2026). Membership is open to people in St. Anne's service area of Barnstable, Bristol, Norfolk, Plymouth and Suffolk counties in Massachusetts and Bristol, Newport and Providence counties in Rhode Island, plus the Rhode Island towns of Coventry, East Greenwich, North Kingstown, Warwick and West Warwick.",
+   "pros": [
+    "Membership opens with an account of at least $5",
+    "Service area spans five Massachusetts counties and parts of Rhode Island",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to listed Massachusetts and Rhode Island counties and towns",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.stannes.com",
+   "best_for": "Residents of its Massachusetts and Rhode Island service area",
+   "categories": [],
+   "sources": [
+    "https://www.stannes.com/about-us"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "point-breeze",
+   "name": "Point Breeze Credit Union",
+   "tier": "regional",
+   "hq_city": "Hunt Valley",
+   "hq_state": "MD",
+   "founded": 1935,
+   "members_approx": 73604,
+   "assets_b_approx": 1.04,
+   "charter": "state",
+   "ncua_charter": 66585,
+   "fom": {
+    "summary": "Employees and retirees of businesses located within 20 miles of a Point Breeze office, and members and volunteers of community organizations located within 20 miles of a Point Breeze office, can join. Employees, retirees, members and volunteers of organizations that have partnered with Point Breeze are eligible. Immediate family members of existing members or eligible persons, or anyone living in the same residence, also qualify.",
+    "easy_path": "Work for a business, or belong to or volunteer with a community organization, within 20 miles of a Point Breeze office, then open a Share Savings account with as little as $5.",
+    "anyone_can_join": false,
+    "join_cost": "$5 Share Savings deposit"
+   },
+   "products_brief": "Hunt Valley, Maryland credit union serving people who work or volunteer near its Maryland offices.",
+   "blurb": "Point Breeze Credit Union is a state-chartered credit union based in Hunt Valley, MD, organized in 1935. It reported 73,604 members and $1.0 billion in assets to the NCUA (September 30, 2026). Membership is open to employees, retirees, members and volunteers of businesses and community organizations within 20 miles of a Point Breeze office, of partner organizations, and to immediate family and household members of members or eligible persons.",
+   "pros": [
+    "Membership opens with a Share Savings account of as little as $5",
+    "Volunteers of community organizations within 20 miles of an office qualify",
+    "Household members of members or eligible persons qualify",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to businesses and organizations within 20 miles of a Point Breeze office",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.pbcu.com",
+   "best_for": "People who work or volunteer near Point Breeze offices in Maryland",
+   "categories": [],
+   "sources": [
+    "https://www.pbcu.com/about/join-us/become-a-member/member-eligibility"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "dirigo",
+   "name": "Dirigo Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Lewiston",
+   "hq_state": "ME",
+   "founded": 1956,
+   "members_approx": 28862,
+   "assets_b_approx": 0.51,
+   "charter": "federal",
+   "ncua_charter": 11144,
+   "fom": {
+    "summary": "Membership is open to people who live, work, worship or attend school in the Maine counties of Androscoggin, Cumberland, Franklin, Kennebec, Knox, Lincoln, Oxford, Sagadahoc, Somerset and York. Immediate family members of a Dirigo member in good standing can also join. Members must provide a photo ID and open and maintain a Share Account with a minimum balance of $25.",
+    "easy_path": "Live, work, worship or attend school in one of the ten listed Maine counties and open a Share Account with a $25 minimum balance.",
+    "anyone_can_join": false,
+    "join_cost": "$25 minimum Share Account balance"
+   },
+   "products_brief": "Lewiston, Maine credit union serving ten Maine counties.",
+   "blurb": "Dirigo Federal Credit Union is a federal-chartered credit union based in Lewiston, ME, organized in 1956. It reported 28,862 members and $511 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in ten Maine counties (Androscoggin, Cumberland, Franklin, Kennebec, Knox, Lincoln, Oxford, Sagadahoc, Somerset and York) and to immediate family of members.",
+   "pros": [
+    "Eligibility covers ten Maine counties",
+    "Immediate family of members in good standing can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to ten Maine counties",
+    "Requires a $25 minimum Share Account balance; no path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.dirigofcu.com",
+   "best_for": "Residents of its ten Maine counties",
+   "categories": [],
+   "sources": [
+    "https://www.dirigofcu.com/about-us/become-a-member/"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "dow-cu",
+   "name": "Dow Credit Union",
+   "tier": "regional",
+   "hq_city": "Midland",
+   "hq_state": "MI",
+   "founded": 1937,
+   "members_approx": 84321,
+   "assets_b_approx": 2.64,
+   "charter": "state",
+   "ncua_charter": 60137,
+   "fom": {
+    "summary": "Membership is open to everyone who lives in Michigan. No matter where you live, you can become a member by making a $10 donation to Dow Credit Union's Multipliers for Good charitable fund. Membership requires a $5.00 deposit into a prime savings account representing one share.",
+    "easy_path": "Live in Michigan, or make a $10 donation to the Multipliers for Good charitable fund from anywhere, and deposit $5 into a prime savings account.",
+    "anyone_can_join": true,
+    "join_cost": "$5 prime savings share deposit; plus a $10 Multipliers for Good donation for those outside Michigan"
+   },
+   "products_brief": "Midland, Michigan credit union serving Michigan residents and members nationwide.",
+   "blurb": "Dow Credit Union is a state-chartered credit union based in Midland, MI, organized in 1937. It reported 84,321 members and $2.6 billion in assets to the NCUA (September 30, 2026). Membership is open to everyone who lives in Michigan and to anyone elsewhere who makes a $10 donation to the Multipliers for Good charitable fund.",
+   "pros": [
+    "Anyone in the US can join with a $10 donation to the Multipliers for Good charitable fund",
+    "Everyone who lives in Michigan is eligible",
+    "Membership share is a $5 prime savings deposit",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Applicants outside Michigan pay a $10 donation in addition to the $5 share"
+   ],
+   "website": "https://dowcreditunion.org",
+   "best_for": "Michigan residents and out-of-state savers willing to make a $10 donation",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://dowcreditunion.org/join"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "ideal",
+   "name": "Ideal Credit Union",
+   "tier": "regional",
+   "hq_city": "Woodbury",
+   "hq_state": "MN",
+   "founded": 1926,
+   "members_approx": 47660,
+   "assets_b_approx": 1.07,
+   "charter": "state",
+   "ncua_charter": 62978,
+   "fom": {
+    "summary": "Ideal Credit Union's membership page says \"Anyone can become a member of Ideal Credit Union.\" You can qualify by living, working, worshiping, attending school or volunteering in Anoka, Carver, Chisago, Dakota, Hennepin, Isanti, Pierce, Ramsey, Saint Croix, Scott, Sherburne, Washington or Wright counties. You can also qualify by making a one-time $5 donation to the John D. Miller Foundation when you open your Share Account.",
+    "easy_path": "Make a one-time $5 donation to the John D. Miller Foundation when you open your Share Account. The page states no minimum share deposit.",
+    "anyone_can_join": true,
+    "join_cost": "$5 one-time donation to the John D. Miller Foundation; minimum share deposit not stated"
+   },
+   "products_brief": "Woodbury, Minnesota credit union serving the Twin Cities area and anyone who joins through the John D. Miller Foundation.",
+   "blurb": "Ideal Credit Union is a state-chartered credit union based in Woodbury, MN, organized in 1926. It reported 47,660 members and $1.1 billion in assets to the NCUA (September 30, 2026). Membership is open to anyone who lives, works, worships, attends school or volunteers in 13 listed Minnesota and Wisconsin counties, or who makes a one-time $5 donation to the John D. Miller Foundation.",
+   "pros": [
+    "Its own page says anyone can become a member through a one-time $5 donation to the John D. Miller Foundation",
+    "Geographic eligibility covers 13 listed counties, including Hennepin, Ramsey, Dakota and Washington",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Minimum share deposit not stated on the membership page"
+   ],
+   "website": "https://www.idealcu.com",
+   "best_for": "Twin Cities residents and anyone willing to make a $5 foundation donation",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.idealcu.com/about/become-a-member"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "assemblies-of-god",
+   "name": "Assemblies of God Credit Union",
+   "tier": "regional",
+   "hq_city": "Springfield",
+   "hq_state": "MO",
+   "founded": 1951,
+   "members_approx": 18219,
+   "assets_b_approx": 0.46,
+   "charter": "state",
+   "ncua_charter": 62897,
+   "fom": {
+    "summary": "AGCU membership is open to people who consider an Assemblies of God church their home church. It is also open to employees, officers, ministers, retirees and workers of Assemblies of God institutions, including credentialed ministers and World and U.S. Missions. Faculty, staff, students, alumni and retirees of listed Assemblies of God colleges qualify too. Immediate family of eligible members (including step, in-law and adoptive relationships) can join, and organizations of members can join subject to board approval.",
+    "easy_path": "Consider an Assemblies of God church your home church, or be immediate family of an eligible member. AGCU's pages state no deposit amount.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Springfield, Missouri credit union serving the Assemblies of God community.",
+   "blurb": "Assemblies of God Credit Union is a state-chartered credit union based in Springfield, MO, organized in 1951. It reported 18,219 members and $464 million in assets to the NCUA (September 30, 2026). Membership is open to adherents of Assemblies of God churches, to employees, ministers and workers of Assemblies of God institutions and colleges, and to their immediate family.",
+   "pros": [
+    "Eligibility follows the Assemblies of God affiliation, not where you live",
+    "Immediate family eligibility includes step, in-law and legally adoptive relationships",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to an Assemblies of God affiliation",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://agcu.org",
+   "best_for": "Assemblies of God church members, ministers and staff",
+   "categories": [],
+   "sources": [
+    "https://agcu.org/field-of-membership/",
+    "https://agcu.org/faq/"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "centuryfirst",
+   "name": "CenturyFirst Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Hattiesburg",
+   "hq_state": "MS",
+   "founded": 1956,
+   "members_approx": 11884,
+   "assets_b_approx": 0.15,
+   "charter": "federal",
+   "ncua_charter": 24668,
+   "fom": {
+    "summary": "CenturyFirst's membership application lists everyone who lives, works (or regularly conducts business in), worships or attends school in most of Forrest, Lamar, Jones and Hinds Counties, Mississippi. Businesses and other legal entities in that area also qualify. Employees of listed sponsor organizations, current and former University of Southern Mississippi students, certain federal and postal employees in specific counties, and immediate family of members are also eligible.",
+    "easy_path": "Live, work, worship or attend school in most of Forrest, Lamar, Jones or Hinds County, then open a share account and keep a $25 balance.",
+    "anyone_can_join": false,
+    "join_cost": "$25 share account balance (opens and maintains a lifetime membership)"
+   },
+   "products_brief": "Hattiesburg, Mississippi credit union serving the Pine Belt and the University of Southern Mississippi community.",
+   "blurb": "CenturyFirst Federal Credit Union is a federal-chartered credit union based in Hattiesburg, MS, organized in 1956. It reported 11,884 members and $150 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in most of Forrest, Lamar, Jones and Hinds Counties, Mississippi, to employees of sponsor groups, to current and former USM students, and to members' immediate family.",
+   "pros": [
+    "Current and former University of Southern Mississippi students are eligible",
+    "A $25 share account balance opens and keeps a lifetime membership",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to four Mississippi counties or listed sponsor groups",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://centuryfirstfcu.com",
+   "best_for": "Hattiesburg-area residents and USM students and alumni",
+   "categories": [],
+   "sources": [
+    "https://centuryfirstfcu.com/membership-application",
+    "https://centuryfirstfcu.com/about-us"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "1st-liberty",
+   "name": "1st Liberty Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Great Falls",
+   "hq_state": "MT",
+   "founded": 1955,
+   "members_approx": 14250,
+   "assets_b_approx": 0.21,
+   "charter": "federal",
+   "ncua_charter": 10375,
+   "fom": {
+    "summary": "1st Liberty's community charter covers people who live, regularly work, attend school, worship, volunteer or belong to associations headquartered in Cascade, Pondera, Teton, Chouteau or Glacier Counties, Montana. Certain U.S. Government and military personnel tied to Malmstrom, Glasgow or Grand Forks Air Force Bases and specified radar stations are also eligible. So are employees of listed Shelby employers and immediate family or household members of members.",
+    "easy_path": "Live, work, worship, attend school or volunteer in Cascade, Pondera, Teton, Chouteau or Glacier County, then open a general membership account with a $25.00 opening deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$25.00 opening deposit (general membership account)"
+   },
+   "products_brief": "Great Falls, Montana credit union serving north-central Montana and the Malmstrom AFB community.",
+   "blurb": "1st Liberty Federal Credit Union is a federal-chartered credit union based in Great Falls, MT, organized in 1955. It reported 14,250 members and $215 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, attend school or volunteer in Cascade, Pondera, Teton, Chouteau or Glacier Counties, Montana, to certain military and government personnel tied to Malmstrom and other listed bases, and to members' immediate family or household.",
+   "pros": [
+    "Eligibility covers five Montana counties, plus military and government personnel tied to listed Air Force bases",
+    "Immediate family and household members of members are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to north-central Montana or listed military installations",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.1stliberty.org",
+   "best_for": "Great Falls-area residents and Malmstrom AFB personnel",
+   "categories": [],
+   "sources": [
+    "https://www.1stliberty.org/about/eligibility-guidelines",
+    "https://www.1stliberty.org/accounts/checking-accounts/membership-details"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "fort-bragg",
+   "name": "Fort Bragg Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Fayetteville",
+   "hq_state": "NC",
+   "founded": 1960,
+   "members_approx": 34483,
+   "assets_b_approx": 0.69,
+   "charter": "federal",
+   "ncua_charter": 13690,
+   "fom": {
+    "summary": "Fort Bragg FCU membership is open to people who live, work, worship, attend school, own a business or volunteer in Cumberland, Harnett, Hoke, Lee, Moore, Robeson or Scotland County, North Carolina. Its FAQ also lists active-duty and retired military, and businesses and other legal entities in those counties. Immediate family and household members of eligible people can also join.",
+    "easy_path": "Live, work, worship or attend school in one of the seven listed North Carolina counties, or be immediate family of an eligible person. The site states no deposit amount.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Fayetteville, North Carolina credit union serving the Fort Bragg area and seven surrounding counties.",
+   "blurb": "Fort Bragg Federal Credit Union is a federal-chartered credit union based in Fayetteville, NC, organized in 1960. It reported 34,483 members and $692 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, attend school or volunteer in Cumberland, Harnett, Hoke, Lee, Moore, Robeson or Scotland County, North Carolina, to active-duty and retired military, and to their immediate family or household members.",
+   "pros": [
+    "Active-duty and retired military and their dependents are eligible",
+    "Geographic eligibility covers seven North Carolina counties",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Civilian eligibility tied to seven North Carolina counties",
+    "Membership deposit not stated on the pages read"
+   ],
+   "website": "https://www.fortbraggfcu.org",
+   "best_for": "Military families and residents around Fayetteville, NC",
+   "categories": [],
+   "sources": [
+    "https://www.fortbraggfcu.org/how-to-open-an-account",
+    "https://www.fortbraggfcu.org/faqs"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "railway",
+   "name": "Railway Credit Union",
+   "tier": "regional",
+   "hq_city": "Mandan",
+   "hq_state": "ND",
+   "founded": 1954,
+   "members_approx": 8874,
+   "assets_b_approx": 0.22,
+   "charter": "state",
+   "ncua_charter": 60787,
+   "fom": {
+    "summary": "Railway Credit Union's membership qualification sheet lists eligible organizations: active-service military and veterans, BNSF, MDU Resources and subsidiaries (including Montana-Dakota Utilities, Knife River Corporation and WBI Holdings), Ottertail Power (Coyote Substation), CP Rail, AT&T, Qwest, Teamsters 123, AFL-CIO union members, Farmers Union, NDEA or Teachers Union, and union employees of Bobcat, Marathon/Tesoro, the Post Office and UPS. If you or an immediate family member has been an employee or affiliate of one of these organizations, you qualify, and so does your immediate family (spouse, children, siblings, parents, grandparents and grandchildren). Railway's membership expansion notice welcomes all active military, veterans and their families \"regardless of your current residence or the period during which you served.\"",
+    "easy_path": "Qualify as active military, a veteran or a veteran's family member, or through a listed employer or union; no membership deposit is stated.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Mandan, North Dakota credit union serving military members, veterans, and employees and families of listed railroad, utility and union groups.",
+   "blurb": "Railway Credit Union is a state-chartered credit union based in Mandan, ND, organized in 1954. It reported 8,874 members and $220 million in assets to the NCUA (September 30, 2026). Membership is open to active military, veterans and their families wherever they live, and to employees, affiliates and immediate family of listed organizations such as BNSF, MDU Resources, CP Rail, AT&T, Teamsters 123 and AFL-CIO unions.",
+   "pros": [
+    "Active military, veterans and their families can join regardless of where they live or when they served",
+    "Immediate family of eligible people qualify, including grandparents and grandchildren",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Outside the military path, eligibility depends on ties to listed employers or unions",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.railwaycu.com",
+   "best_for": "Veterans and railroad, utility or union workers and their families",
+   "categories": [],
+   "sources": [
+    "https://www.railwaycu.com/Documents/Membership-Qualification-Sheet-(2).pdf",
+    "https://www.railwaycu.com/News/Membership-Expansion",
+    "https://www.railwaycu.com/",
+    "https://railwaycu.com/Apply/Become-a-Member.aspx",
+    "https://www.railwaycu.com/Accounts/Savings-Accounts"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "lincone",
+   "name": "LincOne Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Lincoln",
+   "hq_state": "NE",
+   "founded": 1955,
+   "members_approx": 16949,
+   "assets_b_approx": 0.18,
+   "charter": "federal",
+   "ncua_charter": 10585,
+   "fom": {
+    "summary": "LincOne's field of membership covers persons who live, work, worship or attend school in Lancaster County, Nebraska, and businesses and other legal entities in Lancaster County. It also covers credit union employees, the immediate family or household of a current member (grandparents, parents, spouses, brothers, sisters, children and grandchildren), and members of record of the credit union and of merged credit unions (Dorsey Laboratories FCU, Peoples Choice FCU). To become a member, you open a savings account with an initial deposit of at least $25.",
+    "easy_path": "Live, work, worship or study in Lancaster County, Nebraska, then open a savings account with a $25 minimum deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$25 minimum savings account deposit"
+   },
+   "products_brief": "Lincoln, Nebraska credit union serving Lancaster County.",
+   "blurb": "LincOne Federal Credit Union is a federal-chartered credit union based in Lincoln, NE, organized in 1955. It reported 16,949 members and $182 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in Lancaster County, Nebraska, and to immediate family or household members of current members.",
+   "pros": [
+    "Anyone who lives, works, worships or studies in Lancaster County can join",
+    "Immediate family or household members of current members are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to Lancaster County, Nebraska",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.linconefcu.org",
+   "best_for": "Lancaster County, Nebraska residents and workers",
+   "categories": [],
+   "sources": [
+    "https://www.linconefcu.org/build/who-we-serve",
+    "https://www.linconefcu.org/belong/why-join/7-reasons-to-join-lincone-federal-credit-union"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "nh-postal",
+   "name": "New Hampshire Postal Credit Union",
+   "tier": "regional",
+   "hq_city": "Manchester",
+   "hq_state": "NH",
+   "founded": 1940,
+   "members_approx": 3036,
+   "assets_b_approx": 0.07,
+   "charter": "state",
+   "ncua_charter": 66207,
+   "fom": {
+    "summary": "New Hampshire Postal Credit Union says you are eligible to become a member if you are a New Hampshire Postal employee, active or retired, living or working in New Hampshire, and so are your family members. A savings account is required for membership. To apply, you fill out the online form and a credit union representative will contact you.",
+    "easy_path": "Be an active or retired New Hampshire Postal employee, or a family member of one, and open the required savings account (no deposit amount is stated).",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Manchester, New Hampshire credit union serving New Hampshire postal employees and their families.",
+   "blurb": "New Hampshire Postal Credit Union is a state-chartered credit union based in Manchester, NH, organized in 1940. It reported 3,036 members and $68 million in assets to the NCUA (September 30, 2026). Membership is open to active and retired New Hampshire Postal employees living or working in New Hampshire, and to their family members.",
+   "pros": [
+    "Family members of postal employees are eligible",
+    "The savings account has no monthly fees",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to New Hampshire Postal employees and their families",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.nhpcu.com",
+   "best_for": "New Hampshire postal workers and their families",
+   "categories": [],
+   "sources": [
+    "https://nhpcu.com/become-a-member",
+    "https://nhpcu.com/shares-account"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "united-teletech",
+   "name": "United Teletech Financial Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Tinton Falls",
+   "hq_state": "NJ",
+   "founded": 1967,
+   "members_approx": 17669,
+   "assets_b_approx": 0.33,
+   "charter": "federal",
+   "ncua_charter": 18195,
+   "fom": {
+    "summary": "United Teletech Financial (UTF) is open to employees of its Select Employer Groups and to immediate family of existing members. Consumers can also join through the New Jersey Consumer Council (NJCC), a chapter of the American Consumer Council whose membership is open to all individuals and businesses in the Tri-State area (New Jersey, New York, Pennsylvania and Delaware). Individual lifetime NJCC membership costs nothing because UTF pays for it, and UTF enrolls you automatically when you choose NJCC as your eligibility option. Joining takes $5 and a state-issued ID, and you keep membership by holding at least $5 in your share account and using it once a year.",
+    "easy_path": "Live in New Jersey, New York, Pennsylvania or Delaware and join through the free NJCC option, with a $5 share deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 share deposit (individual NJCC membership paid by UTF)"
+   },
+   "products_brief": "Tinton Falls, New Jersey credit union serving select employer groups, member families and Tri-State-area consumers.",
+   "blurb": "United Teletech Financial Federal Credit Union is a federal-chartered credit union based in Tinton Falls, NJ, organized in 1967. It reported 17,669 members and $327 million in assets to the NCUA (September 30, 2026). Membership is open to employees of UTF's Select Employer Groups, to immediate family of existing members, and to people in the New Jersey, New York, Pennsylvania and Delaware area through the free New Jersey Consumer Council option.",
+   "pros": [
+    "UTF pays for individual lifetime NJCC membership, so this path costs nothing extra",
+    "Only $5 and a state-issued ID are needed to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "The NJCC path is limited to the Tri-State area (NJ, NY, PA, DE)",
+    "Membership requires keeping $5 in the share account and using it once a year"
+   ],
+   "website": "https://www.utfinancial.org",
+   "best_for": "New Jersey, New York, Pennsylvania and Delaware residents",
+   "categories": [],
+   "sources": [
+    "https://www.utfinancial.org/joinus/",
+    "https://www.utfinancial.org/resources/faqs/"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "rio-grande",
+   "name": "Rio Grande Credit Union",
+   "tier": "regional",
+   "hq_city": "Albuquerque",
+   "hq_state": "NM",
+   "founded": 1952,
+   "members_approx": 51917,
+   "assets_b_approx": 0.65,
+   "charter": "state",
+   "ncua_charter": 62573,
+   "fom": {
+    "summary": "Rio Grande Credit Union is open to people who live, work, worship, volunteer or go to school in Bernalillo County or Sandoval County, New Mexico (Albuquerque, Rio Rancho and surrounding areas). Employees, volunteers and retirees of the companies and organizations in its field of membership are also eligible; named examples include the City of Albuquerque, Bernalillo County, the VA Hospital and Presbyterian Health Care Services. Members of your family and household are eligible too. Applications are completed in person at a branch.",
+    "easy_path": "Live, work, worship, volunteer or go to school in Bernalillo or Sandoval County and apply at a branch (no deposit amount is stated).",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Albuquerque, New Mexico credit union serving Bernalillo and Sandoval counties.",
+   "blurb": "Rio Grande Credit Union is a state-chartered credit union based in Albuquerque, NM, organized in 1952. It reported 51,917 members and $651 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, volunteer or go to school in Bernalillo or Sandoval County, New Mexico, to employees and retirees of listed organizations, and to their family and household members.",
+   "pros": [
+    "Volunteering in Bernalillo or Sandoval County counts toward eligibility",
+    "Family and household members of eligible people can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to Bernalillo and Sandoval counties or listed organizations",
+    "Applications are completed in person at a branch"
+   ],
+   "website": "https://www.rgcu.org",
+   "best_for": "Albuquerque and Rio Rancho area residents",
+   "categories": [],
+   "sources": [
+    "https://www.rgcu.org/become-a-member",
+    "https://www.rgcu.org/faqs?question=60"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "pahranagat-valley",
+   "name": "Pahranagat Valley Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Alamo",
+   "hq_state": "NV",
+   "founded": 1958,
+   "members_approx": 2248,
+   "assets_b_approx": 0.04,
+   "charter": "federal",
+   "ncua_charter": 12686,
+   "fom": {
+    "summary": "Membership is open to any person who lives, worships, goes to school, or works in a business located within a 25-mile radius of the Alamo Post Office in Alamo, Nevada. Immediate family members and persons living in the household of a current member are also eligible. Members must supply a taxpayer identification or Social Security number and a copy of a current driver's license.",
+    "easy_path": "Live, work, worship or attend school within 25 miles of the Alamo, NV post office (or be family/household of a member) and open a savings account with a $5 minimum deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum deposit to open a savings account"
+   },
+   "products_brief": "Alamo, Nevada credit union serving people within 25 miles of the Alamo Post Office.",
+   "blurb": "Pahranagat Valley Federal Credit Union is a federal-chartered credit union based in Alamo, NV, organized in 1958. It reported 2,248 members and $40 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, worship, go to school or work within a 25-mile radius of the Alamo Post Office in Alamo, Nevada, and to immediate family and household members of current members.",
+   "pros": [
+    "A $5 minimum deposit opens a savings account",
+    "Immediate family and household members of current members are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to a 25-mile radius of Alamo, NV",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://pvfcu.net",
+   "best_for": "Residents and workers around Alamo, Nevada",
+   "categories": [],
+   "sources": [
+    "https://pvfcu.net/accounts/",
+    "https://pvfcu.net/about/"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "usalliance",
+   "name": "USALLIANCE Financial (USAlliance Federal Credit Union)",
+   "tier": "regional",
+   "hq_city": "Rye",
+   "hq_state": "NY",
+   "founded": 1966,
+   "members_approx": 197730,
+   "assets_b_approx": 3.33,
+   "charter": "federal",
+   "ncua_charter": 17587,
+   "fom": {
+    "summary": "USALLIANCE began in 1966 serving IBM employees and now serves employees of IBM, Marriott International, PepsiCo and American Express. Its community charters cover the town of West Haven, Connecticut; qualifying districts of Manhattan, Mount Vernon and the Bronx in New York; Barnstable, Essex, Middlesex, Norfolk, Plymouth, Suffolk and Worcester counties in Massachusetts; and Bergen and Passaic counties in New Jersey, plus many colleges and universities, houses of worship, and local and state employees of qualifying New York counties. It also provides membership services for organizations such as the American Consumer Council, AOPA, ASCAP, the New York Historical Society and Tread Lightly.",
+    "easy_path": "Qualify through a covered community, employer or partner organization and open a share account; the par value of a share is $1 and deposit accounts require a $1 minimum deposit to open.",
+    "anyone_can_join": false,
+    "join_cost": "$1 share par value ($1 minimum deposit to open)"
+   },
+   "products_brief": "Rye, New York credit union serving employer groups, partner organizations and communities in NY, CT, MA and NJ.",
+   "blurb": "USALLIANCE Financial (USAlliance Federal Credit Union) is a federal-chartered credit union based in Rye, NY, organized in 1966. It reported 197,730 members and $3.3 billion in assets to the NCUA (September 30, 2026). Membership is open to employees of IBM, Marriott International, PepsiCo and American Express, people in its community charters in West Haven (CT), qualifying parts of Manhattan, Mount Vernon and the Bronx (NY), seven Massachusetts counties and Bergen and Passaic counties (NJ), and members of partner organizations.",
+   "pros": [
+    "$1 minimum deposit to open a deposit account",
+    "Multiple qualifying routes: employers, community charters and partner organizations such as the American Consumer Council",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Its pages do not state whether the partner-organization paths (e.g. American Consumer Council) are open nationwide or what they cost",
+    "A $25 fee applies if a membership is closed within 6 months"
+   ],
+   "website": "https://www.usalliance.org",
+   "best_for": "Employees of IBM, Marriott, PepsiCo or American Express and residents of its charter communities",
+   "categories": [],
+   "sources": [
+    "https://www.usalliance.org/about-us",
+    "https://www.usalliance.org/open-an-account",
+    "https://www.usalliance.org/hubfs/assets/documents/disclosures/usalliance-tis-disclosure-membership-agreement.pdf",
+    "https://go.usalliance.org/marriott",
+    "https://go.usalliance.org/"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "atomic",
+   "name": "Atomic Credit Union",
+   "tier": "regional",
+   "hq_city": "Piketon",
+   "hq_state": "OH",
+   "founded": 1955,
+   "members_approx": 90857,
+   "assets_b_approx": 0.88,
+   "charter": "state",
+   "ncua_charter": 63532,
+   "fom": {
+    "summary": "To become a member of Atomic Credit Union, you must live, work, or worship in one of its 19 chartered counties in southeastern Ohio. Its pages read did not list all 19 counties; its history page says membership was extended to people who live, work or worship in Adams, Brown, Gallia, Highland, Lawrence, Pike and Scioto counties. A $5 deposit makes you a member-owner.",
+    "easy_path": "Live, work or worship in one of its chartered southeastern Ohio counties and open a savings account with a $5 deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 deposit"
+   },
+   "products_brief": "Piketon, Ohio credit union serving people in its chartered southeastern Ohio counties.",
+   "blurb": "Atomic Credit Union is a state-chartered credit union based in Piketon, OH, organized in 1955. It reported 90,857 members and $877 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work or worship in one of Atomic Credit Union's 19 chartered counties in southeastern Ohio.",
+   "pros": [
+    "A $5 deposit makes you a member-owner",
+    "Membership can be opened at a branch or online",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility tied to its chartered counties, which its pages do not list in full",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.atomiccu.com",
+   "best_for": "Residents and workers in southeastern Ohio",
+   "categories": [],
+   "sources": [
+    "https://www.atomiccu.com/resource-center/helpful-information/faqs",
+    "https://www.atomiccu.com/resource-center/member-support/become-a-member/open-an-account",
+    "https://www.atomiccu.com/about-us",
+    "https://www.atomiccu.com/student-run-program"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "fort-sill",
+   "name": "Fort Sill Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Lawton",
+   "hq_state": "OK",
+   "founded": 1956,
+   "members_approx": 23353,
+   "assets_b_approx": 0.39,
+   "charter": "federal",
+   "ncua_charter": 10832,
+   "fom": {
+    "summary": "Membership is open to persons who live, work, worship, attend school or participate in programs to alleviate poverty or distress, and to businesses and organizations, located in an underserved community of 331 census tracts in Caddo, Canadian, Carter, Cleveland, Comanche, Cotton, Garvin, Grady, Jefferson, Kiowa, Oklahoma, McClain, Stephens, Tillman and Washita counties in Oklahoma and Archer, Haskell, Montague, Shackelford, Throckmorton, Wichita and Wilbarger counties in Texas. Family members of existing FSFCU members may also qualify, as may individuals affiliated with select groups or organizations (for example, Lawton Friends of the Library); select-group qualification cannot be used during online account opening.",
+    "easy_path": "Live, work, worship or attend school in the covered Oklahoma/Texas census tracts (or have a family member who is a member) and open an account with a $5 minimum deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum deposit"
+   },
+   "products_brief": "Lawton, Oklahoma credit union serving communities in southwestern and central Oklahoma and north Texas.",
+   "blurb": "Fort Sill Federal Credit Union is a federal-chartered credit union based in Lawton, OK, organized in 1956. It reported 23,353 members and $393 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in covered census tracts across 15 southwestern and central Oklahoma counties and 7 north Texas counties, family members of members, and people affiliated with select groups.",
+   "pros": [
+    "$5 minimum deposit to open an account",
+    "Family members of existing members may qualify",
+    "Eligibility area spans 15 Oklahoma and 7 Texas counties",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Geographic eligibility limited to specific census tracts within the listed counties",
+    "Select-group qualification cannot be used when opening online"
+   ],
+   "website": "https://fsfcu.com",
+   "best_for": "Residents of the Lawton/Fort Sill area and surrounding Oklahoma and north Texas counties",
+   "categories": [],
+   "sources": [
+    "https://fsfcu.com/membership"
+   ],
+   "verified_date": "2026-12-28"
+  },
+  {
+   "slug": "mid-oregon",
+   "name": "Mid Oregon Credit Union",
+   "tier": "regional",
+   "hq_city": "Bend",
+   "hq_state": "OR",
+   "founded": 1957,
+   "members_approx": 54401,
+   "assets_b_approx": 0.94,
+   "charter": "state",
+   "ncua_charter": 68748,
+   "fom": {
+    "summary": "Membership is open to individuals who live or work in, or organizations located in, the Oregon counties of Benton, Clackamas, Crook, Deschutes, Douglas, Gilliam, Grant, Harney, Hood River, Jackson, Jefferson, Josephine, Klamath, Lane, Lake, Linn, Marion, Multnomah, Polk, Sherman, Wasco, Washington, Wheeler and Yamhill. Immediate family of members (including grandparents, parents, foster parents, spouses, children, stepchildren, grandchildren, siblings, half-siblings, aunts and uncles) and domestic partners who sign a joint affidavit also qualify, as do retirees of eligible groups and employees of the credit union. To join, deposit $5 into a Regular Share Savings Account and pay a one-time $10 new account fee.",
+    "easy_path": "Live or work in one of the listed Oregon counties, deposit $5 into a Regular Share Savings Account and pay a one-time $10 new account fee.",
+    "anyone_can_join": false,
+    "join_cost": "$5 Regular Share Savings deposit plus one-time $10 new account fee"
+   },
+   "products_brief": "Bend, Oregon credit union serving people who live or work in central, western and southern Oregon counties.",
+   "blurb": "Mid Oregon Credit Union is a state-chartered credit union based in Bend, OR, organized in 1957. It reported 54,401 members and $943 million in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in 24 listed Oregon counties, including Deschutes, Crook, Jefferson, Multnomah and Lane, and to members' immediate family and domestic partners.",
+   "pros": [
+    "Eligibility covers a wide list of Oregon counties, including the Portland-area and Willamette Valley counties",
+    "Broad family definition including grandparents, aunts, uncles and domestic partners",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "One-time $10 new account fee in addition to the $5 share deposit",
+    "No path stated as open to anyone nationwide"
+   ],
+   "website": "https://www.midoregon.com",
+   "best_for": "People who live or work in central and western Oregon",
+   "categories": [],
+   "sources": [
+    "https://www.midoregon.com/membership/"
+   ],
+   "verified_date": "2026-12-28"
   }
  ]
 }

@@ -161,9 +161,11 @@
    "id": "year-end-member-rebates",
    "title": "Credit Unions That Pay You Back: Year-End Rebates, Bonus Dividends and Profit Payouts",
    "why_now": "December is payout season: Robins Financial says it is returning more than $20 million through its annual Member Rebate (deposited Dec. 8, 2026); DFCU Financial says it has returned more than $511 million over 20 years; Desert Financial says members were awarded $122 million over 9 years; CommunityAmerica's Profit Payout is approved by its board each year and not guaranteed. Each has different eligibility rules.",
-   "status": "idea",
+   "status": "drafted",
    "added": "2026-12-14",
-   "updated": "2026-12-14"
+   "updated": "2026-12-14",
+   "drafted": "2026-12-28",
+   "draft_id": "credit-union-member-payouts"
   },
   {
    "id": "certificate-rates-moved-december",
@@ -208,6 +210,27 @@
    "why_now": "The audit found separate higher-yield savings products the base-rate tables miss: Lake Michigan Max Savings 1.75%, DCU Advantage Savings 3.00%, ICCU High-Yield Online Savings 3.40%, Alliant 3.01% (all on their own sites, 2026-12-21).",
    "status": "idea",
    "added": "2026-12-21"
+  },
+  {
+   "id": "small-balance-high-rate",
+   "title": "5% to 7% on Your First $500 or $1,000: Credit Union Accounts That Pay Big on Small Balances",
+   "why_now": "The 2026-12-28 audit re-read three such accounts on the credit unions' own sites: Suncoast High Yield Checking 7.00% APY on the first $500 (with $2,000 in monthly deposits), DCU Primary Savings 5.00% on the first $1,000 (0.05% above), and BECU Checking with Member Advantage 3.04% on the first $500. A table from rates.json notes would keep it current.",
+   "status": "idea",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "mortgage-origination-fees",
+   "title": "Credit Union Mortgage Origination Fees: Who Charges One and What It Adds to Your APR",
+   "why_now": "On 2026-12-28 SECU's fixed-rate mortgage page showed a 1% origination fee capped at $2,500, Connexus's 30-year quote includes a 1-point origination fee, and Navy Federal's footnote describes a 1% fee that can be waived for a 0.25% higher rate, while BECU, RBFCU and Consumers quote no origination fee. Complements the mortgage-points guide.",
+   "status": "idea",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "credit-unions-buying-banks",
+   "title": "When a Credit Union Buys a Bank: What Happens to the Bank's Customers",
+   "why_now": "Several credit unions we cover report bank acquisitions on their own sites: American Heritage converted LINKBANK accounts on April 1, 2025, and Landmark lists a 2026 North Shore Bank (McHenry, IL) branch acquisition. HAPO and DFCU pages mention others (not yet read). Re-read each before drafting.",
+   "status": "idea",
+   "added": "2026-12-28"
   }
  ]
 }

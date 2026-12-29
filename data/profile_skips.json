@@ -15,13 +15,6 @@
    "date": "2026-12-15"
   },
   {
-   "charter": 15741,
-   "name": "Trona Valley Community Federal Credit Union",
-   "state": "WY",
-   "reason": "Site says only 'live, work, worship, or study in our field of membership' without naming the area; 2026 bylaws refer to a charter section that is not published",
-   "date": "2026-12-15"
-  },
-  {
    "charter": 13737,
    "name": "Arkansas Best Federal Credit Union",
    "state": "AR",
@@ -132,6 +125,20 @@
    "state": "RI",
    "reason": "Its site names no field of membership: oceanstatecu.org home, about and 'how to become a member' pages describe eligibility only in general terms (employer, organization or community charter) without naming any area, employer or family path",
    "date": "2026-12-27"
+  },
+  {
+   "charter": 24077,
+   "name": "Altra Federal Credit Union",
+   "state": "WI",
+   "reason": "altra.org/about-us/membership refers to 'a select eligibility area' without naming it; the qualifying census-tract and school-district subpages could not be fetched",
+   "date": "2026-12-29"
+  },
+  {
+   "charter": 11786,
+   "name": "Hurricane Creek Federal Credit Union",
+   "state": "AR",
+   "reason": "No page on hurricanecreekfcu.org states an eligibility rule (home, about, savings, rates and account agreement read); the Become a Member link goes to an application site that could not be fetched",
+   "date": "2026-12-29"
   }
  ]
 }

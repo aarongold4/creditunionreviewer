@@ -161,11 +161,14 @@
    "id": "year-end-member-rebates",
    "title": "Credit Unions That Pay You Back: Year-End Rebates, Bonus Dividends and Profit Payouts",
    "why_now": "December is payout season: Robins Financial says it is returning more than $20 million through its annual Member Rebate (deposited Dec. 8, 2026); DFCU Financial says it has returned more than $511 million over 20 years; Desert Financial says members were awarded $122 million over 9 years; CommunityAmerica's Profit Payout is approved by its board each year and not guaranteed. Each has different eligibility rules.",
-   "status": "drafted",
+   "status": "published",
    "added": "2026-12-14",
    "updated": "2026-12-14",
    "drafted": "2026-12-28",
-   "draft_id": "credit-union-member-payouts"
+   "draft_id": "credit-union-member-payouts",
+   "published_url": "https://creditunionreviewer.com/credit-union-member-payouts/",
+   "published": "2026-12-29",
+   "draft_branch": "draft/credit-union-member-payouts"
   },
   {
    "id": "certificate-rates-moved-december",

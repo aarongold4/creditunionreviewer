@@ -8,13 +8,6 @@
    "date": "2026-12-09"
   },
   {
-   "charter": 24927,
-   "name": "Credit Union of New Jersey",
-   "state": "NJ",
-   "reason": "No readable eligibility page: cunj.org/home/home/enroll could not be fetched, and its application page and employer-group form state no eligibility rules",
-   "date": "2026-12-15"
-  },
-  {
    "charter": 13737,
    "name": "Arkansas Best Federal Credit Union",
    "state": "AR",
@@ -139,6 +132,13 @@
    "state": "AR",
    "reason": "No page on hurricanecreekfcu.org states an eligibility rule (home, about, savings, rates and account agreement read); the Become a Member link goes to an application site that could not be fetched",
    "date": "2026-12-29"
+  },
+  {
+   "charter": 9164,
+   "name": "Carter Federal Credit Union",
+   "state": "LA",
+   "reason": "cartercu.org /About-Us/Join, /Join, about and savings pages explain how to apply but state no eligibility rule; open.cartercu.org shows only a login",
+   "date": "2026-12-30"
   }
  ]
 }

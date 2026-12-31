@@ -8,20 +8,6 @@
    "date": "2026-12-09"
   },
   {
-   "charter": 13737,
-   "name": "Arkansas Best Federal Credit Union",
-   "state": "AR",
-   "reason": "Its about, resources and accounts pages on abfcu.org do not say who can join",
-   "date": "2026-12-16"
-  },
-  {
-   "charter": 68376,
-   "name": "Frontier Credit Union",
-   "state": "ID",
-   "reason": "Its site says only that membership covers 'specific counties' without naming them; the welcome page states no eligibility rules",
-   "date": "2026-12-16"
-  },
-  {
    "charter": 24941,
    "name": "GECU Federal Credit Union",
    "state": "TX",
@@ -139,6 +125,34 @@
    "state": "LA",
    "reason": "cartercu.org /About-Us/Join, /Join, about and savings pages explain how to apply but state no eligibility rule; open.cartercu.org shows only a login",
    "date": "2026-12-30"
+  },
+  {
+   "charter": 687,
+   "name": "StagePoint Federal Credit Union",
+   "state": "WY",
+   "reason": "No readable StagePoint page states an eligibility rule (2026-12-31). WebFetch failed on stagepointfcu.com (ROBOTS_UNREACHABLE); pages read via direct download: / (home), /about-us, /apply, /save/savings-accounts, /manage/fees, /manage/savings-rates, /spend/personal-checking. /about-us says only 'Working for You in Albany, Carbon, Converse, Laramie, Natrona, Platte, and Sweetwater Counties in Wyoming and Jackson, Larimer, Routt, and Weld Counties in Colorado.' (a service-area statement, not a who-can-join rule). /save/savings-accounts states the $5.00 Primary Savings minimum balance 'as your ownership share' but no eligibility. The 'Open an Account' link (app.loanspq.com xpressApp, lenderref LaramiePFCU102919) is a JavaScript app that returned only 'Loading...'. No membership/eligibility/join/FAQ page exists in the site navigation or site-restricted search results.",
+   "date": "2026-12-31"
+  },
+  {
+   "charter": 13737,
+   "name": "Arkansas Best Federal Credit Union",
+   "state": "AR",
+   "reason": "No readable abfcu.org page states who can join (2026-12-31). Read: /about and /about-us (incl. #GeneralInfo 'General Info & Membership' section: only 'There are three ways to begin your credit union membership:' Online/In Person at 3501 Old Greenwood Road Suite 1, Fort Smith/By Mail via 479-649-2060; initial deposit amount not stated), /home ('Become a Member' button to abfcu.symapp.jhahosted.com), /accounts and /accounts-main, /forms (only Account Change and SMS forms; no application or bylaws), /resources-main, /disclosures (Membership and Account Agreement available only 'upon request'), /notices. The application at abfcu.symapp.jhahosted.com is a JavaScript app (page title 'SymAppUI', no text). Site-restricted searches for eligibility/field of membership returned only these pages. No FAQ or bylaws page found.",
+   "date": "2026-12-31"
+  },
+  {
+   "charter": 64271,
+   "name": "Premier Credit Union",
+   "state": "IA",
+   "reason": "premiercu.org blocks fetching: https://premiercu.org/membership/become-a-member/, https://premiercu.org/membership/, https://premiercu.org/services/quick-tools/become-a-member/ and https://premiercu.org/ankeny-branch/ all returned client errors (curl got HTTP 403). Only cached copies of unknown retrieval date were readable: https://premiercu.org/about-premier/ (community charter, '31 counties in Iowa', no counties named) and a June 7, 2024 blog post https://premiercu.org/blog/sioux-city-iowa/ listing 28 Iowa counties plus Dixon and Dakota (NE) and Union (SD), which conflicts with the About page's '31 counties in Iowa'. No current, readable membership page; retry later.",
+   "date": "2026-12-31"
+  },
+  {
+   "charter": 68376,
+   "name": "Frontier Credit Union",
+   "state": "ID",
+   "reason": "No Frontier page names the counties. Tried https://frontiercreditunion.com/ and /welcome/ (Join links only to the olb.frontiercreditunion.com/application app; no eligibility text), /services/member/ (no eligibility; says contact a branch), the consumer membership agreement PDF (only 'must qualify under our approved field of membership'; share amount on a fee schedule not read), and Frontier_Acquisition_FAQs.pdf (cached 2026-12-16: 'open to those who live, work, are headquartered in, or paid from specific counties' plus family members; counties not named). Same gap as 2026-12-16.",
+   "date": "2026-12-31"
   }
  ]
 }

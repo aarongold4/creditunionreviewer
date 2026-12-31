@@ -18956,6 +18956,775 @@
     "https://www.cmecreditunion.org/about-cme-credit-union"
    ],
    "verified_date": "2026-12-30"
+  },
+  {
+   "slug": "family-trust",
+   "name": "Family Trust Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Rock Hill",
+   "hq_state": "SC",
+   "founded": 1957,
+   "members_approx": 60807,
+   "assets_b_approx": 0.82,
+   "charter": "federal",
+   "ncua_charter": 11554,
+   "fom": {
+    "summary": "People who live, work, worship or attend school in Abbeville, Anderson, Cherokee, Chester, Greenville, Greenwood, Lancaster, Laurens, Oconee, Pickens, Spartanburg, Union or York County, South Carolina, or Cleveland, Gaston, Lincoln or Mecklenburg County, North Carolina; immediate family or household members of current members; and employees of certain local companies.",
+    "easy_path": "Live, work, worship or attend school in one of the 13 listed South Carolina counties or 4 listed North Carolina counties.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum deposit to open Prime Share Savings (share par value $5)"
+   },
+   "products_brief": "Rock Hill, South Carolina credit union serving 13 South Carolina counties and four North Carolina counties.",
+   "blurb": "Family Trust Federal Credit Union is a federal-chartered credit union based in Rock Hill, SC, organized in 1957. It reported 60,807 members and $816 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in 13 South Carolina counties or four North Carolina counties (Cleveland, Gaston, Lincoln and Mecklenburg), plus family and household members of current members and employees of certain local companies.",
+   "pros": [
+    "Immediate family members and household members of current members can join",
+    "Membership savings account opens with a $5 deposit",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to 17 named counties in South Carolina and North Carolina"
+   ],
+   "website": "https://www.familytrust.org",
+   "best_for": "Residents and workers in upstate South Carolina and the Charlotte-area North Carolina counties",
+   "categories": [],
+   "sources": [
+    "https://www.familytrust.org/become-a-member.html",
+    "https://www.familytrust.org/join-today/about/become-a-member.html",
+    "https://www.familytrust.org/personal-banking/personal-accounts.html/personal-savings",
+    "https://www.familytrust.org/services/member-services/rates.html"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "area-fcu",
+   "name": "Area Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Aberdeen",
+   "hq_state": "SD",
+   "founded": 1935,
+   "members_approx": 11964,
+   "assets_b_approx": 0.2,
+   "charter": "federal",
+   "ncua_charter": 274,
+   "fom": {
+    "summary": "Anyone who lives, works, worships or attends school in Brown, Codington, Day, Edmunds, Spink or Walworth County, South Dakota; immediate family members of members; and current employees of Agtegra in South Dakota.",
+    "easy_path": "Live, work, worship or attend school in Brown, Codington, Day, Edmunds, Spink or Walworth County, South Dakota.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Aberdeen, South Dakota credit union serving six northeastern South Dakota counties.",
+   "blurb": "Area Federal Credit Union is a federal-chartered credit union based in Aberdeen, SD, organized in 1935. It reported 11,964 members and $202 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in Brown, Codington, Day, Edmunds, Spink or Walworth County, South Dakota, their immediate family members, and current Agtegra employees in South Dakota.",
+   "pros": [
+    "Immediate family members (parent, grandparent, sibling, son or daughter) of members can join",
+    "Membership is for life once you join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to six counties in South Dakota"
+   ],
+   "website": "https://www.areafcu.org",
+   "best_for": "Residents and workers in Brown, Codington, Day, Edmunds, Spink and Walworth counties, South Dakota",
+   "categories": [],
+   "sources": [
+    "https://www.areafcu.org/membership/",
+    "https://www.areafcu.org/faqs/",
+    "https://www.areafcu.org/share-accounts/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "first-south-financial",
+   "name": "First South Financial Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Bartlett",
+   "hq_state": "TN",
+   "founded": 1957,
+   "members_approx": 72112,
+   "assets_b_approx": 0.85,
+   "charter": "federal",
+   "ncua_charter": 24963,
+   "fom": {
+    "summary": "People who live, work, worship or attend school in listed areas, including the Memphis-Clarksdale-Forrest City CSA (Shelby, Fayette and Tipton in Tennessee; DeSoto, Marshall, Tate and Tunica in Mississippi; Crittenden and St. Francis in Arkansas), the Nashville-Davidson-Murfreesboro CSA, 15 West Tennessee counties and designated underserved census tracts in Tennessee, Arkansas, Mississippi, Alabama and Georgia; plus employees of companies in Tennessee, members of the Financial Fitness Association and partner associations, and family of members.",
+    "easy_path": "Live, work, worship or attend school in the Memphis area (including Shelby, Fayette and Tipton counties, Tennessee) or another listed area, or have a family member who is a member.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Bartlett, Tennessee credit union serving the Memphis and Nashville areas and parts of Tennessee, Arkansas, Mississippi, Alabama and Georgia.",
+   "blurb": "First South Financial Federal Credit Union is a federal-chartered credit union based in Bartlett, TN, organized in 1957. It reported 72,112 members and $849 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in the Memphis and Nashville areas, 15 West Tennessee counties and designated census tracts in Tennessee, Arkansas, Mississippi, Alabama and Georgia, plus employees of Tennessee employer groups, members of the Financial Fitness Association and partner associations, and family of members.",
+   "pros": [
+    "Family members of members and relatives of eligible people can join",
+    "Field of membership includes members of the Financial Fitness Association and partner associations",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "First South's pages do not say whether the Financial Fitness Association path is open to anyone nationwide"
+   ],
+   "website": "https://www.firstsouth.com",
+   "best_for": "Residents and workers in the Memphis and Nashville areas and West Tennessee",
+   "categories": [],
+   "sources": [
+    "https://www.firstsouth.com/about-us/join-first-south-financial",
+    "https://www.firstsouth.com/fom",
+    "https://www.firstsouth.com/resources/faqs-for-first-south-financial"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "gecu",
+   "name": "GECU Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "El Paso",
+   "hq_state": "TX",
+   "founded": 1932,
+   "members_approx": 447666,
+   "assets_b_approx": 4.83,
+   "charter": "federal",
+   "ncua_charter": 24941,
+   "fom": {
+    "summary": "People who live or work in one of 127 listed counties (96 in Texas, including El Paso, Bexar, Travis and Lubbock, and 31 in New Mexico, including Doña Ana, Bernalillo and Santa Fe); relatives of current members; members of the American Consumer Council (ACC), which GECU enrolls applicants in at no additional cost; and employees of listed employer groups.",
+    "easy_path": "Live or work in one of the listed Texas or New Mexico counties, such as El Paso County, Texas.",
+    "anyone_can_join": false,
+    "join_cost": "$10 to open a share account (returned on closing if the account was kept six months)"
+   },
+   "products_brief": "El Paso, Texas credit union serving communities across Texas and New Mexico.",
+   "blurb": "GECU Federal Credit Union is a federal-chartered credit union based in El Paso, TX, organized in 1932. It reported 447,666 members and $4.8 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in 127 listed Texas and New Mexico counties, relatives of current members, members of the American Consumer Council (GECU enrolls applicants at no additional cost), and employees of listed employer groups.",
+   "pros": [
+    "Joining takes a valid picture ID and $10 to open a share account",
+    "The $10 is returned when you close your membership if you kept the account six months",
+    "The application offers an American Consumer Council path, with ACC enrollment at no additional cost",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "The application does not say whether the American Consumer Council path is open to applicants outside Texas and New Mexico"
+   ],
+   "website": "https://www.gecu.com",
+   "best_for": "Residents and workers in El Paso and other listed Texas and New Mexico counties",
+   "categories": [],
+   "sources": [
+    "https://www.gecu.com/community-culture/membership",
+    "https://www.gecu.com/community-culture/blog/BlogArticle25-Ready-to-keep-growing",
+    "https://app.consumer.meridianlink.com/xa/xpressApp.aspx?enc=Kw21Wblm1yxpjJabdoZaD7c9UGZ0OWPgwIvmGMcN-bu80QuoFjPyJ6h6dGuj1BfACP6O7s2W5837ecbynvEOh011H1XYKJriKWWQy835wg8"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "jordan",
+   "name": "Jordan Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "South Jordan",
+   "hq_state": "UT",
+   "founded": 1950,
+   "members_approx": 25950,
+   "assets_b_approx": 0.43,
+   "charter": "federal",
+   "ncua_charter": 24698,
+   "fom": {
+    "summary": "People who live, worship, volunteer, work (or regularly conduct business in) or attend school in Davis, Morgan, Salt Lake, Tooele, Utah or Weber County, Utah; their immediate family members; businesses and legal entities in those counties; Jordan Credit Union employees; and spouses of people who died while within the field of membership.",
+    "easy_path": "Live, work, worship, volunteer or attend school in Davis, Morgan, Salt Lake, Tooele, Utah or Weber County, Utah.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "South Jordan, Utah credit union serving six Wasatch Front counties.",
+   "blurb": "Jordan Federal Credit Union is a federal-chartered credit union based in South Jordan, UT, organized in 1950. It reported 25,950 members and $428 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, volunteer or attend school in Davis, Morgan, Salt Lake, Tooele, Utah or Weber County, Utah, and to their immediate family members.",
+   "pros": [
+    "Immediate family, including spouses, children, siblings, parents, grandparents and grandchildren (step and adoptive included), can join",
+    "Members who later no longer meet the requirements can keep their membership",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to six counties in Utah"
+   ],
+   "website": "https://jordan-cu.org",
+   "best_for": "Residents and workers in Salt Lake, Utah, Davis, Weber, Tooele and Morgan counties",
+   "categories": [],
+   "sources": [
+    "https://jordan-cu.org/about-us/membership-eligibility/",
+    "https://jordan-cu.org/about-us/about-us/",
+    "https://jordan-cu.org/accounts/savings-accounts/",
+    "https://jordan-cu.org/about-us/our-rates/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "ussfcu",
+   "name": "United States Senate Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Alexandria",
+   "hq_state": "VA",
+   "founded": 1935,
+   "members_approx": 53061,
+   "assets_b_approx": 1.41,
+   "charter": "federal",
+   "ncua_charter": 624,
+   "fom": {
+    "summary": "Employees of the US Senate, Architect of the Capitol, US Capitol Police, US Supreme Court, GAO or one of over 100 select employee groups are eligible; anyone who does not work on Capitol Hill can establish eligibility through the USSFCU Foundation with a $10 donation. Services are offered only to U.S. citizens and U.S. permanent residents with a non-conditional green card.",
+    "easy_path": "Make a $10 donation to the USSFCU Foundation during the application's funding step.",
+    "anyone_can_join": true,
+    "join_cost": "$5 minimum to open Primary Savings, a one-time $1 membership fee, plus a $10 non-refundable Foundation donation if qualifying through the Foundation"
+   },
+   "products_brief": "Alexandria, Virginia credit union serving U.S. Senate and Capitol Hill employees, select employee groups and USSFCU Foundation donors nationwide.",
+   "blurb": "United States Senate Federal Credit Union is a federal-chartered credit union based in Alexandria, VA, organized in 1935. It reported 53,061 members and $1.4 billion in assets to the NCUA (September 30, 2026). Capitol Hill employees and select employee groups qualify directly, and anyone else can establish eligibility with a $10 donation to the USSFCU Foundation.",
+   "pros": [
+    "Anyone not working on Capitol Hill can establish eligibility through the USSFCU Foundation",
+    "Low cost to join: $5 savings deposit and $1 membership fee",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Foundation path requires a $10 non-refundable donation",
+    "Services offered only to U.S. citizens and permanent residents with a non-conditional green card"
+   ],
+   "website": "https://www.ussfcu.org",
+   "best_for": "Capitol Hill employees, or anyone willing to make a $10 Foundation donation",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.ussfcu.org/about-us/membership/join-ussfcu"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "members-1st-vt",
+   "name": "Members 1st Credit Union",
+   "tier": "regional",
+   "hq_city": "Brattleboro",
+   "hq_state": "VT",
+   "founded": 1957,
+   "members_approx": 2061,
+   "assets_b_approx": 0.02,
+   "charter": "state",
+   "ncua_charter": 63899,
+   "fom": {
+    "summary": "Anyone who lives or works in Windham, Bennington, Rutland or Windsor counties in Vermont, Sullivan or Cheshire counties in New Hampshire, or Franklin County in Massachusetts, plus immediate family members of current members.",
+    "easy_path": "Live or work in one of the listed Vermont, New Hampshire or Massachusetts counties, or be an immediate family member of a current member.",
+    "anyone_can_join": false,
+    "join_cost": "$25 minimum Share Account balance (must remain in the account while a member)"
+   },
+   "products_brief": "Brattleboro, Vermont credit union serving southern Vermont and neighboring counties in New Hampshire and Massachusetts.",
+   "blurb": "Members 1st Credit Union is a state-chartered credit union based in Brattleboro, VT, organized in 1957. It reported 2,061 members and $23 million in assets to the NCUA (September 30, 2026). Membership is open to anyone who lives or works in Windham, Bennington, Rutland or Windsor counties in Vermont, Sullivan or Cheshire counties in New Hampshire, or Franklin County in Massachusetts, and to immediate family of members.",
+   "pros": [
+    "Living or working in an eligible county qualifies",
+    "Immediate family members of current members can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to seven counties in Vermont, New Hampshire and Massachusetts",
+    "$25 share balance must stay in the account for as long as you are a member"
+   ],
+   "website": "https://members1cu.com",
+   "best_for": "Residents and workers in southern Vermont and nearby NH and MA counties",
+   "categories": [],
+   "sources": [
+    "https://members1cu.com/links-and-faqs/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "columbia-cu",
+   "name": "Columbia Credit Union (Columbia Community Credit Union)",
+   "tier": "regional",
+   "hq_city": "Vancouver",
+   "hq_state": "WA",
+   "founded": 1952,
+   "members_approx": 124656,
+   "assets_b_approx": 2.59,
+   "charter": "state",
+   "ncua_charter": 68186,
+   "fom": {
+    "summary": "Membership is open to individuals and businesses in Washington State and in the Oregon communities of Clackamas, Marion, Multnomah and Washington counties, and to the families of eligible individuals.",
+    "easy_path": "Live or work in Washington State or in Clackamas, Marion, Multnomah or Washington County, Oregon (a family member's residence or workplace also qualifies).",
+    "anyone_can_join": false,
+    "join_cost": "$10 lifetime membership fee"
+   },
+   "products_brief": "Vancouver, Washington credit union serving Washington State and four Portland-area Oregon counties.",
+   "blurb": "Columbia Credit Union (Columbia Community Credit Union) is a state-chartered credit union based in Vancouver, WA, organized in 1952. It reported 124,656 members and $2.6 billion in assets to the NCUA (September 30, 2026). Columbia Credit Union membership is open to people and businesses in Washington State and in Clackamas, Marion, Multnomah and Washington counties in Oregon, and to their families.",
+   "pros": [
+    "Anyone who lives or works anywhere in Washington State qualifies",
+    "Families of eligible individuals can join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to Washington State and four Oregon counties",
+    "$10 lifetime membership fee"
+   ],
+   "website": "https://www.columbiacu.org",
+   "best_for": "Washington residents and Portland-area Oregonians",
+   "categories": [],
+   "sources": [
+    "https://www.columbiacu.org/join/",
+    "https://www.columbiacu.org/open-an-account/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "capital-cu",
+   "name": "Capital Credit Union",
+   "tier": "regional",
+   "hq_city": "Green Bay",
+   "hq_state": "WI",
+   "founded": 1934,
+   "members_approx": 132030,
+   "assets_b_approx": 2.89,
+   "charter": "state",
+   "ncua_charter": 66865,
+   "fom": {
+    "summary": "Anyone who lives, works, attends school in, owns property in, or owns/runs a business in 18 Wisconsin counties (Brown, Calumet, Dane, Dodge, Door, Fond du Lac, Kewaunee, Manitowoc, Marathon, Marinette, Menominee, Oconto, Outagamie, Portage, Shawano, Sheboygan, Waupaca, Winnebago), employees of Goodwill of North Central Wisconsin, and relatives of members.",
+    "easy_path": "Live, work, attend school, own property or run a business in one of the 18 listed Wisconsin counties.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Green Bay, Wisconsin credit union serving 18 Wisconsin counties.",
+   "blurb": "Capital Credit Union is a state-chartered credit union based in Green Bay, WI, organized in 1934. It reported 132,030 members and $2.9 billion in assets to the NCUA (September 30, 2026). Anyone who lives, works, attends school, owns property or runs a business in one of 18 Wisconsin counties can join, as can Goodwill of North Central Wisconsin employees and relatives of members.",
+   "pros": [
+    "Owning property or a business in an eligible county also qualifies",
+    "Relatives of members are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to 18 Wisconsin counties plus one employer group"
+   ],
+   "website": "https://www.capitalcu.com",
+   "best_for": "Residents, workers and property owners in its 18 Wisconsin counties",
+   "categories": [],
+   "sources": [
+    "https://www.capitalcu.com/join-capitalcu"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "the-united-fcu",
+   "name": "The United Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Morgantown",
+   "hq_state": "WV",
+   "founded": 1973,
+   "members_approx": 5957,
+   "assets_b_approx": 0.11,
+   "charter": "federal",
+   "ncua_charter": 21305,
+   "fom": {
+    "summary": "Serves those who live, work, worship, or attend school in Monongalia and Preston counties in West Virginia, and also Fayette and Westmoreland counties in Pennsylvania.",
+    "easy_path": "Live, work, worship or attend school in Monongalia or Preston County, West Virginia (Fayette and Westmoreland counties, Pennsylvania, are also served).",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Morgantown, West Virginia credit union serving Monongalia and Preston counties in West Virginia and Fayette and Westmoreland counties in Pennsylvania.",
+   "blurb": "The United Federal Credit Union is a federal-chartered credit union based in Morgantown, WV, organized in 1973. It reported 5,957 members and $108 million in assets to the NCUA (September 30, 2026). The United Federal Credit Union serves people who live, work, worship or attend school in Monongalia and Preston counties in West Virginia, as well as Fayette and Westmoreland counties in Pennsylvania.",
+   "pros": [
+    "Worshipping or attending school in an eligible county also qualifies",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to four counties in West Virginia and Pennsylvania"
+   ],
+   "website": "https://tufcu.org",
+   "best_for": "Residents and workers in the Morgantown, WV area and southwestern Pennsylvania",
+   "categories": [],
+   "sources": [
+    "https://tufcu.org/resources/about-us"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "five-star",
+   "name": "Five Star Credit Union",
+   "tier": "regional",
+   "hq_city": "Dothan",
+   "hq_state": "AL",
+   "founded": 1964,
+   "members_approx": 69735,
+   "assets_b_approx": 1.27,
+   "charter": "state",
+   "ncua_charter": 68302,
+   "fom": {
+    "summary": "People who live, work, or worship in Barbour, Coffee, Dale, Geneva, Henry, Houston, Pike or Russell County, Alabama; who live, work, or attend school in any of 41 listed Georgia counties (including Dougherty, Lee, Muscogee, Bibb, Glynn and Tift); or who live, work, worship, or attend school in Hinds County, Mississippi.",
+    "easy_path": "Live, work, worship or attend school in one of the listed Alabama, Georgia or Mississippi counties (the qualifying activities differ by state) and open a savings account with $5.",
+    "anyone_can_join": false,
+    "join_cost": "$5 deposit to savings"
+   },
+   "products_brief": "Dothan, Alabama credit union serving listed counties in Alabama, Georgia and Hinds County, Mississippi.",
+   "blurb": "Five Star Credit Union is a state-chartered credit union based in Dothan, AL, organized in 1964. It reported 69,735 members and $1.3 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in eight southeast Alabama counties, 41 listed Georgia counties, or Hinds County, Mississippi.",
+   "pros": [
+    "Membership established with a $5 savings deposit",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "No membership path open to anyone nationwide is stated",
+    "Eligibility tied to specific counties in Alabama, Georgia and Mississippi"
+   ],
+   "website": "https://www.fivestarcu.com",
+   "best_for": "Residents, workers and students in the listed Alabama, Georgia and Hinds County, Mississippi counties",
+   "categories": [],
+   "sources": [
+    "https://www.fivestarcu.com/connect/about-five-star",
+    "https://www.fivestarcu.com/personal/personal-savings",
+    "https://www.fivestarcu.com/your-five-star-checking"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "arizona-central",
+   "name": "Arizona Central Credit Union",
+   "tier": "regional",
+   "hq_city": "Phoenix",
+   "hq_state": "AZ",
+   "founded": 1939,
+   "members_approx": 45491,
+   "assets_b_approx": 0.73,
+   "charter": "state",
+   "ncua_charter": 62881,
+   "fom": {
+    "summary": "Arizona Central says 'anyone is welcome to join' and, under 'Who Can Join?', 'Everyone is welcome to apply!'; its field of membership includes more than 2,000 partner groups, and online applicants are told to choose 'I work for or belong to one of AZ Central CU's partners'.",
+    "easy_path": "Apply online, choosing 'I work for or belong to one of AZ Central CU's partners' when prompted, and open a Share Savings account with a $5 minimum deposit.",
+    "anyone_can_join": true,
+    "join_cost": "$5 minimum deposit to Share Savings (balance must be maintained)"
+   },
+   "products_brief": "Phoenix, Arizona credit union whose site says anyone is welcome to join.",
+   "blurb": "Arizona Central Credit Union is a state-chartered credit union based in Phoenix, AZ, organized in 1939. It reported 45,491 members and $735 million in assets to the NCUA (September 30, 2026). Arizona Central's own site says anyone is welcome to join, through its field of more than 2,000 partner groups.",
+   "pros": [
+    "Its own site says 'anyone is welcome to join'",
+    "Membership savings opens with a $5 minimum deposit",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Applicants who are not U.S. citizens or are subject to backup withholding cannot apply online"
+   ],
+   "website": "https://www.azcentralcu.org",
+   "best_for": "Anyone who wants an Arizona-based credit union",
+   "categories": [
+    "nationwide"
+   ],
+   "sources": [
+    "https://www.azcentralcu.org/about-us/",
+    "https://www.azcentralcu.org/join-us-today/",
+    "https://www.azcentralcu.org/banking/savings/personal-savings-accounts/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "tech-cu",
+   "name": "Tech CU (Technology Credit Union)",
+   "tier": "regional",
+   "hq_city": "San Jose",
+   "hq_state": "CA",
+   "founded": 1960,
+   "members_approx": 173434,
+   "assets_b_approx": 4.6,
+   "charter": "state",
+   "ncua_charter": 68383,
+   "fom": {
+    "summary": "Anyone who lives, works, worships, or attends school in 15 listed California counties (including Santa Clara, San Mateo, Alameda, San Francisco, Los Angeles, Orange, San Diego and Sacramento) or lives or works in Canyon or Ada County, Idaho; employees of TechCU@Work companies and family members of current members anywhere in the US; members of the Financial Fitness Association, NCHRA or SJSU Alumni Association; and employees and employers of technology-based entities with a California location.",
+    "easy_path": "Live, work, worship or attend school in one of the 15 listed California counties and open a Membership Savings Account with $25.",
+    "anyone_can_join": false,
+    "join_cost": "$25 minimum balance in Membership Savings Account"
+   },
+   "products_brief": "San Jose, California credit union serving 15 California counties, Ada and Canyon counties in Idaho, and affiliated employer and association groups.",
+   "blurb": "Tech CU (Technology Credit Union) is a state-chartered credit union based in San Jose, CA, organized in 1960. It reported 173,434 members and $4.6 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship or attend school in 15 California counties or live or work in Ada or Canyon County, Idaho, plus TechCU@Work employees and members' family nationwide and members of affiliated organizations.",
+   "pros": [
+    "Family members of current members anywhere in the US can join",
+    "Employees of TechCU@Work companies anywhere in the US can join",
+    "Several association paths (Financial Fitness Association, NCHRA, SJSU Alumni Association)",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "The site does not say the association paths are open to anyone nationwide",
+    "The $25 membership share must remain in the account"
+   ],
+   "website": "https://www.techcu.com",
+   "best_for": "Residents and workers in the Bay Area and other listed California counties, Boise-area Idaho, and tech employees in California",
+   "categories": [],
+   "sources": [
+    "https://www.techcu.com/Membership/Eligibility",
+    "https://www.techcu.com/Personal/Accounts/Savings-Accounts/CA-Other"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "colorado-cu",
+   "name": "Colorado Credit Union",
+   "tier": "regional",
+   "hq_city": "Littleton",
+   "hq_state": "CO",
+   "founded": 1973,
+   "members_approx": 27967,
+   "assets_b_approx": 0.44,
+   "charter": "state",
+   "ncua_charter": 68443,
+   "fom": {
+    "summary": "People who live, work, attend school or worship in Adams, Douglas, Jefferson, Arapahoe, Weld, Denver, Broomfield or Boulder counties; family members of Colorado Credit Union members; employees of a select employer group; or members of Consumers United Association.",
+    "easy_path": "Live, work, attend school or worship in one of the eight listed Colorado counties, or be a family member of a current member.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum to open a savings (main share) account"
+   },
+   "products_brief": "Littleton, Colorado credit union serving Adams, Douglas, Jefferson, Arapahoe, Weld, Denver, Broomfield and Boulder counties.",
+   "blurb": "Colorado Credit Union is a state-chartered credit union based in Littleton, CO, organized in 1973. It reported 27,967 members and $444 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, attend school or worship in eight Colorado counties (Adams, Douglas, Jefferson, Arapahoe, Weld, Denver, Broomfield and Boulder), family of members, select employer groups and members of Consumers United Association.",
+   "pros": [
+    "Family members of current members are eligible",
+    "Membership through Consumers United Association is listed as an eligibility path",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Geographic eligibility limited to eight Colorado counties",
+    "Its pages do not say the Consumers United Association path is open nationwide or what it costs"
+   ],
+   "website": "https://www.ccu.org",
+   "best_for": "Residents and workers in Adams, Douglas, Jefferson, Arapahoe, Weld, Denver, Broomfield and Boulder counties",
+   "categories": [],
+   "sources": [
+    "https://www.ccu.org/about/become-a-member",
+    "https://www.ccu.org/blog-who-can-join"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "360-fcu",
+   "name": "360 Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Windsor Locks",
+   "hq_state": "CT",
+   "founded": 1952,
+   "members_approx": 18667,
+   "assets_b_approx": 0.32,
+   "charter": "federal",
+   "ncua_charter": 7723,
+   "fom": {
+    "summary": "People who live, work, worship, volunteer or attend school in Hartford, Tolland, New Haven or Middlesex counties, businesses located there, and people related to or living with an eligible member.",
+    "easy_path": "Live, work, worship, volunteer or attend school in Hartford, Tolland, New Haven or Middlesex County, Connecticut.",
+    "anyone_can_join": false,
+    "join_cost": "$5"
+   },
+   "products_brief": "Windsor Locks, Connecticut credit union serving Hartford, Tolland, New Haven and Middlesex counties.",
+   "blurb": "360 Federal Credit Union is a federal-chartered credit union based in Windsor Locks, CT, organized in 1952. It reported 18,667 members and $316 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, work, worship, volunteer or attend school in Hartford, Tolland, New Haven or Middlesex counties in Connecticut, and to their family and household members.",
+   "pros": [
+    "Relatives and household members of eligible members can join",
+    "Businesses located in the four counties are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to four Connecticut counties"
+   ],
+   "website": "https://www.360fcu.org",
+   "best_for": "Residents and workers in Hartford, Tolland, New Haven and Middlesex counties",
+   "categories": [],
+   "sources": [
+    "https://www.360fcu.org/become-a-member/",
+    "https://www.360fcu.org/join-the-360-federal-credit-union-family-today/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "priority-plus",
+   "name": "Priority Plus Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Wilmington",
+   "hq_state": "DE",
+   "founded": 1935,
+   "members_approx": 1914,
+   "assets_b_approx": 0.02,
+   "charter": "federal",
+   "ncua_charter": 663,
+   "fom": {
+    "summary": "U.S. Postal Service employees who work in New Castle County and postal retirees; employees and families of Ronnie's Auto Repair in Newport, Delaware; residents of Tuxedo Park/Westview; members of The Marshallton Civic Association and The Civic Association of Belvedere and Vicinity; and family of these groups.",
+    "easy_path": "Work for the U.S. Postal Service in New Castle County, live in Tuxedo Park/Westview, or be family of an eligible member.",
+    "anyone_can_join": false,
+    "join_cost": "$5 deposit to savings"
+   },
+   "products_brief": "Wilmington, Delaware credit union serving postal employees in New Castle County and select community groups.",
+   "blurb": "Priority Plus Federal Credit Union is a federal-chartered credit union based in Wilmington, DE, organized in 1935. It reported 1,914 members and $23 million in assets to the NCUA (September 30, 2026). Membership is open to New Castle County postal employees and postal retirees, residents of Tuxedo Park/Westview, members of two named civic associations, a few employer groups, and their families.",
+   "pros": [
+    "Family members of eligible groups (including parents, siblings and grandchildren) can join",
+    "Employers or organizations can apply to offer membership as a select employer group",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to specific postal, employer and neighborhood groups in the Wilmington area"
+   ],
+   "website": "https://www.priorityplusfcu.org",
+   "best_for": "Postal Service employees and retirees in New Castle County, Delaware",
+   "categories": [],
+   "sources": [
+    "https://www.priorityplusfcu.org/membership/join-priority-plus-federal-credit-union/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "florida-cu",
+   "name": "Florida Credit Union",
+   "tier": "regional",
+   "hq_city": "Gainesville",
+   "hq_state": "FL",
+   "founded": 1954,
+   "members_approx": 190054,
+   "assets_b_approx": 2.87,
+   "charter": "state",
+   "ncua_charter": 60497,
+   "fom": {
+    "summary": "People who live or work in one of the 48 Florida counties it serves, immediate family of current members, students and alumni of Santa Fe College or Florida Gateway College, parents of children attending school in certain counties, and businesses in the same counties.",
+    "easy_path": "Live or work in one of the 48 Florida counties Florida Credit Union serves.",
+    "anyone_can_join": false,
+    "join_cost": "$5 savings balance (one share); no membership fee"
+   },
+   "products_brief": "Gainesville, Florida credit union serving people who live or work in 48 Florida counties.",
+   "blurb": "Florida Credit Union is a state-chartered credit union based in Gainesville, FL, organized in 1954. It reported 190,054 members and $2.9 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in 48 Florida counties, immediate family of members, and students and alumni of Santa Fe College or Florida Gateway College.",
+   "pros": [
+    "No membership fee",
+    "Immediate family of current members are eligible",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to listed Florida counties and groups"
+   ],
+   "website": "https://flcu.org",
+   "best_for": "Residents and workers in its 48 Florida counties",
+   "categories": [],
+   "sources": [
+    "https://flcu.org/about/information/membership/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "midsouth-community",
+   "name": "Midsouth Community Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Macon",
+   "hq_state": "GA",
+   "founded": 1936,
+   "members_approx": 44487,
+   "assets_b_approx": 0.48,
+   "charter": "federal",
+   "ncua_charter": 1410,
+   "fom": {
+    "summary": "Anyone who lives, works, worships or attends school in Baldwin, Bibb, Crawford, Hancock, Houston, Jones, Monroe, Peach, Pulaski, Putnam, Twiggs, Washington or Wilkinson County, Georgia.",
+    "easy_path": "Live, work, worship or attend school in one of the 13 listed middle Georgia counties.",
+    "anyone_can_join": false,
+    "join_cost": "$5 initial deposit to share savings"
+   },
+   "products_brief": "Macon, Georgia credit union serving 13 middle Georgia counties.",
+   "blurb": "Midsouth Community Federal Credit Union is a federal-chartered credit union based in Macon, GA, organized in 1936. It reported 44,487 members and $478 million in assets to the NCUA (September 30, 2026). Membership is open to anyone who lives, works, worships or attends school in 13 middle Georgia counties, including Bibb and Houston.",
+   "pros": [
+    "Worshipping or attending school in the area also qualifies",
+    "The $5 deposit is returned if the account is closed",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to 13 Georgia counties",
+    "Members must keep a $5 balance and regular account activity to keep the account open"
+   ],
+   "website": "https://www.midsouthfcu.org",
+   "best_for": "Residents and workers in its 13 middle Georgia counties, including Bibb and Houston",
+   "categories": [],
+   "sources": [
+    "https://www.midsouthfcu.org/savings-accounts/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "maui-county",
+   "name": "Maui County Federal Credit Union",
+   "tier": "regional",
+   "hq_city": "Wailuku",
+   "hq_state": "HI",
+   "founded": 1937,
+   "members_approx": 21004,
+   "assets_b_approx": 0.48,
+   "charter": "federal",
+   "ncua_charter": 1866,
+   "fom": {
+    "summary": "Anyone who lives, learns or works in the County of Maui (Maui, Molokai, Lanai) is eligible to join, as are immediate family members of a member or potential member; you don't have to be a County of Maui employee.",
+    "easy_path": "Live, learn or work in the County of Maui (Maui, Molokai or Lanai) and open a savings (share) account with a $5 deposit.",
+    "anyone_can_join": false,
+    "join_cost": "$5 deposit to savings"
+   },
+   "products_brief": "Wailuku, Hawaii credit union serving the County of Maui (Maui, Molokai and Lanai).",
+   "blurb": "Maui County Federal Credit Union is a federal-chartered credit union based in Wailuku, HI, organized in 1937. It reported 21,004 members and $484 million in assets to the NCUA (September 30, 2026). Membership is open to people who live, learn or work in the County of Maui (Maui, Molokai and Lanai) and to immediate family members of members.",
+   "pros": [
+    "You don't have to be a County of Maui employee to join",
+    "Immediate family members (grandparents, parents, stepparents, siblings, children, stepchildren, grandchildren) are eligible",
+    "$5 savings deposit to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to people who live, learn or work in the County of Maui, Hawaii, or their family"
+   ],
+   "website": "https://www.mauicountyfcu.org",
+   "best_for": "Residents, students and workers in Maui County, Hawaii",
+   "categories": [],
+   "sources": [
+    "https://www.mauicountyfcu.org/discover-mcfcu/membership-benefits/how-to-join/"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "1st-midamerica",
+   "name": "1st MidAmerica Credit Union",
+   "tier": "regional",
+   "hq_city": "Bethalto",
+   "hq_state": "IL",
+   "founded": 1934,
+   "members_approx": 64970,
+   "assets_b_approx": 1.03,
+   "charter": "state",
+   "ncua_charter": 63932,
+   "fom": {
+    "summary": "You can join if you are related by blood, marriage or adoption to a current member, are a donor to the 1st MidAmerica Foundation, work for one of its select employee groups, or live in one of 39 listed Illinois counties or in Jackson, St. Charles or St. Louis counties or St. Louis City in Missouri.",
+    "easy_path": "Live in one of the listed Illinois or Missouri counties (e.g. Madison or St. Clair County, IL, or St. Louis County, MO), or be related to a current member.",
+    "anyone_can_join": false,
+    "join_cost": "Not stated"
+   },
+   "products_brief": "Bethalto, Illinois credit union serving residents of listed Illinois and Missouri counties.",
+   "blurb": "1st MidAmerica Credit Union is a state-chartered credit union based in Bethalto, IL, organized in 1934. It reported 64,970 members and $1.0 billion in assets to the NCUA (September 30, 2026). Membership is open to residents of 39 listed Illinois counties and of Jackson, St. Charles and St. Louis counties and St. Louis City in Missouri, relatives of members, employees of select employee groups and donors to the 1st MidAmerica Foundation.",
+   "pros": [
+    "Relatives by blood, marriage or adoption of current members can join",
+    "Donors to the 1st MidAmerica Foundation qualify",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "The membership page states no donation amount for the 1st MidAmerica Foundation path and does not say it is open nationwide"
+   ],
+   "website": "https://www.1stmidamerica.org",
+   "best_for": "Residents of its listed Illinois counties and the St. Louis area",
+   "categories": [],
+   "sources": [
+    "https://www.1stmidamerica.org/about-us/about/becoming-a-member"
+   ],
+   "verified_date": "2026-12-31"
+  },
+  {
+   "slug": "crane",
+   "name": "Crane Credit Union",
+   "tier": "regional",
+   "hq_city": "Odon",
+   "hq_state": "IN",
+   "founded": 1955,
+   "members_approx": 68505,
+   "assets_b_approx": 1.23,
+   "charter": "state",
+   "ncua_charter": 68672,
+   "fom": {
+    "summary": "You qualify if someone in your immediate family is already a member, you live or work in one of 28 Indiana counties (Marion County only in certain townships), Clark County, IL, or Henderson County, KY, or you or an immediate family member work for or belong to one of its eligible employers.",
+    "easy_path": "Live or work in one of the 28 listed Indiana counties, Clark County, IL, or Henderson County, KY, and open a savings account with $5.",
+    "anyone_can_join": false,
+    "join_cost": "$5 minimum balance in savings"
+   },
+   "products_brief": "Odon, Indiana credit union serving 28 Indiana counties plus Clark County, Illinois, and Henderson County, Kentucky.",
+   "blurb": "Crane Credit Union is a state-chartered credit union based in Odon, IN, organized in 1955. It reported 68,505 members and $1.2 billion in assets to the NCUA (September 30, 2026). Membership is open to people who live or work in 28 Indiana counties, Clark County, Illinois, or Henderson County, Kentucky, to employees of eligible employers and to immediate family of members.",
+   "pros": [
+    "Immediate family (including step and adoptive relatives) of members can join",
+    "Employees or members of eligible employers, and their immediate family, qualify",
+    "$5 savings balance to join",
+    "Federally insured by the NCUA"
+   ],
+   "cons": [
+    "Eligibility limited to 28 Indiana counties (Marion County only in Center, Decatur, Franklin, Lawrence, Perry, Pike, Washington and Wayne townships), Clark County, IL, and Henderson County, KY",
+    "Online applicants must be a US citizen and at least 18"
+   ],
+   "website": "https://www.cranecu.org",
+   "best_for": "Residents and workers in its 28 Indiana counties",
+   "categories": [],
+   "sources": [
+    "https://www.cranecu.org/about-us/become-a-member/"
+   ],
+   "verified_date": "2026-12-31"
   }
  ]
 }

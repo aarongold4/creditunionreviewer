@@ -1,6 +1,6 @@
 {
  "meta": {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-31",
   "disclaimer": "Rates checked against each credit union's own rate pages on the as-of date (fields we could not re-confirm are flagged on each review). Rates are APY for deposits, APR for loans, and change frequently. Verify current rates directly with each credit union before opening an account or applying.",
   "fields": {
    "savings_apy": "APY %",
@@ -34,7 +34,7 @@
     "min_deposit": "$50",
     "condition": "needs Navy Federal checking and direct deposit; $3,000 max",
     "source_url": "https://www.navyfederal.org/checking-savings/savings/certificates.html",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "secu-north-carolina": {
@@ -55,22 +55,15 @@
    "savings_apy": 2.7,
    "checking_apy": 0.05,
    "mm_apy": 0.05,
-   "cd_12": 3.6,
-   "cd_36": 3.7,
-   "cd_60": 3.8,
+   "cd_12": 4.2,
+   "cd_36": 4.2,
+   "cd_60": 4.1,
    "auto_new_apr": 5.49,
    "card_apr_low": 17.99,
-   "mortgage_30_apr": 6.813,
-   "checking_note": "Access America Checking pays 0.05% APY on balances under $20,000.",
+   "mortgage_30_apr": 6.964,
+   "checking_note": "Access America Checking pays 0.05% APY on balances up to $50,000; dividends require recurring direct deposits of $500 or more.",
    "unverified_fields": [
     "auto_new_apr",
-    "mortgage_30_apr",
-    "savings_apy",
-    "checking_apy",
-    "mm_apy",
-    "cd_12",
-    "cd_36",
-    "cd_60",
     "card_apr_low"
    ],
    "cd_special": null
@@ -84,7 +77,7 @@
    "cd_60": 4.3,
    "auto_new_apr": 4.69,
    "card_apr_low": 10.5,
-   "mortgage_30_apr": 7.19,
+   "mortgage_30_apr": 7.32,
    "checking_note": "Investment Checking pays 0.05% APY under $25,000 and 0.10% from $25,000; Free Checking pays no dividend.",
    "unverified_fields": [],
    "cd_special": {
@@ -93,7 +86,7 @@
     "min_deposit": "$500",
     "condition": "limited-time promo; promo rate for the initial term only",
     "source_url": "https://www.schoolsfirstfcu.org/rates/dividend/",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "becu": {
@@ -105,7 +98,7 @@
    "cd_60": 1.15,
    "auto_new_apr": 5.89,
    "card_apr_low": 12.74,
-   "mortgage_30_apr": 7.345,
+   "mortgage_30_apr": 7.358,
    "checking_note": "Checking pays 0.05% APY; Checking with Member Advantage pays 3.04% APY on the first $500 and 0.10% above that.",
    "unverified_fields": [],
    "cd_special": {
@@ -114,7 +107,7 @@
     "min_deposit": "$500",
     "condition": "needs Member Advantage; $500 to $99,999.99 (4.25% from $100,000)",
     "source_url": "https://www.becu.org/everyday-banking/cds",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "golden-1": {
@@ -135,7 +128,7 @@
     "min_deposit": "$500",
     "condition": "New Money Term Savings Certificate (limited-time offer); new money only (not on deposit at Golden 1 in the prior 30 days)",
     "source_url": "https://www.golden1.com/manage-accounts/all-rates",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "america-first": {
@@ -147,7 +140,7 @@
    "cd_60": 4.6,
    "auto_new_apr": 5.49,
    "card_apr_low": 11.49,
-   "mortgage_30_apr": 7.16,
+   "mortgage_30_apr": 7.261,
    "checking_note": "Premium Checking pays 0.10% APY on balances of $500 or more; Regular and Classic Checking pay no interest.",
    "unverified_fields": [],
    "cd_special": null
@@ -233,11 +226,9 @@
    "cd_60": 3.25,
    "auto_new_apr": 5.24,
    "card_apr_low": 10.74,
-   "mortgage_30_apr": 7.685,
+   "mortgage_30_apr": 7.812,
    "checking_note": "Rewards Checking pays 0.01% APY when you spend $1,000 a month with your First Tech cards and receive $1,000 in ACH deposits; the old Dividend Rewards Checking is open to existing accounts only.",
-   "unverified_fields": [
-    "mortgage_30_apr"
-   ],
+   "unverified_fields": [],
    "cd_special": null
   },
   "vystar": {
@@ -258,7 +249,7 @@
     "min_deposit": "$500",
     "condition": "limited-time CD promotion (rates accurate as of Dec 9, 2026)",
     "source_url": "https://vystarcu.org/who-we-are/promotions/cd-promo-0626",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "security-service": {
@@ -279,7 +270,7 @@
     "min_deposit": "$500",
     "condition": "odd-term certificate (same rate at all three terms; 4.09% from $25,000, 4.15% from $50,000); priced by ZIP code, read with ZIP 78249 (San Antonio)",
     "source_url": "https://www.ssfcu.org/rates/certificate-rates",
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-31"
    }
   },
   "dcu": {
@@ -291,7 +282,7 @@
    "cd_60": 3.25,
    "auto_new_apr": 5.24,
    "card_apr_low": 12.25,
-   "mortgage_30_apr": 7.622,
+   "mortgage_30_apr": 7.748,
    "checking_note": "Free Checking pays no interest (0.00% APY); Primary Savings pays 5.00% APY on the first $1,000 and 0.05% above that.",
    "unverified_fields": [],
    "cd_special": null
@@ -314,7 +305,7 @@
     "min_deposit": "$2,000",
     "condition": "promo; renews into a regular 12-month certificate",
     "source_url": "https://www.sdccu.com/rates/consumer-deposit-rates",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "bethpage": {
@@ -327,7 +318,7 @@
    "auto_new_apr": 5.68,
    "card_apr_low": 13.9,
    "mortgage_30_apr": 7.22,
-   "checking_note": "Free Checking earns its 0.40% APY in months you use online banking with eStatements, receive a direct deposit and make 10 debit card transactions.",
+   "checking_note": "Free Checking earns its 0.40% APY in months you use online banking with eStatements, receive a direct deposit and make 10 point-of-sale debit card transactions; otherwise it earns 0.00% that month.",
    "unverified_fields": [],
    "cd_special": {
     "apy": 4.0,
@@ -335,7 +326,7 @@
     "min_deposit": "$50",
     "condition": "labelled \"8 Month Promotional Certificate\" on FourLeaf's rates page",
     "source_url": "https://www.fourleaffcu.com/rates-calculators/",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "greenstate": {
@@ -355,9 +346,7 @@
     "cd_60",
     "auto_new_apr",
     "card_apr_low",
-    "mortgage_30_apr",
-    "savings_apy",
-    "mm_apy"
+    "mortgage_30_apr"
    ],
    "cd_special": {
     "apy": 4.55,
@@ -377,7 +366,7 @@
    "cd_60": 3.75,
    "auto_new_apr": 5.74,
    "card_apr_low": 10.0,
-   "mortgage_30_apr": 7.237,
+   "mortgage_30_apr": 7.336,
    "checking_note": "Max Checking pays 4.00% APY on balances up to $15,000 in months you make a direct deposit or ACH deposit, 10 debit or credit card purchases and 4 online or mobile banking logins, and stay on eStatements; nothing above the cap or in a month you miss.",
    "unverified_fields": [],
    "cd_special": null
@@ -389,7 +378,7 @@
    "cd_12": 0.7,
    "cd_36": 0.95,
    "cd_60": 1.1,
-   "auto_new_apr": 5.69,
+   "auto_new_apr": 5.89,
    "card_apr_low": 11.74,
    "mortgage_30_apr": null,
    "checking_note": "Central Checking is free; Central Plus Checking costs $7 a month after a free first month. ICCU publishes no checking APY.",
@@ -400,7 +389,7 @@
     "min_deposit": "$500",
     "condition": "\"13 Month Promo CD\" on ICCU's deposit rates page",
     "source_url": "https://www.iccu.com/rates/accounts/",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "delta-community": {
@@ -449,7 +438,7 @@
     "min_deposit": "$250",
     "condition": "new money only; limited time",
     "source_url": "https://www.patelco.org/checking-and-savings/savings-accounts/share-certificates",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "redstone": {
@@ -461,7 +450,7 @@
    "cd_60": 4.16,
    "auto_new_apr": 5.05,
    "card_apr_low": 10.75,
-   "mortgage_30_apr": 7.132,
+   "mortgage_30_apr": 7.229,
    "checking_note": "Rewards Checking pays 5 cents cash back per debit card purchase rather than an APY; its $8 monthly fee is waived with direct deposit or 4+ debit purchases, and for members 24 and under.",
    "unverified_fields": [],
    "cd_special": null
@@ -484,7 +473,7 @@
     "min_deposit": "$5,000",
     "condition": "limited-time special; at least $5,000 must be new money (funds not already at Connexus)",
     "source_url": "https://www.connexuscu.org/special-certificate",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   },
   "consumers": {
@@ -505,7 +494,7 @@
     "min_deposit": "$250",
     "condition": "limited-time promo term",
     "source_url": "https://www.myconsumers.org/rates",
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-31"
    }
   }
  }

@@ -153,6 +153,41 @@
    "state": "ID",
    "reason": "No Frontier page names the counties. Tried https://frontiercreditunion.com/ and /welcome/ (Join links only to the olb.frontiercreditunion.com/application app; no eligibility text), /services/member/ (no eligibility; says contact a branch), the consumer membership agreement PDF (only 'must qualify under our approved field of membership'; share amount on a fee schedule not read), and Frontier_Acquisition_FAQs.pdf (cached 2026-12-16: 'open to those who live, work, are headquartered in, or paid from specific counties' plus family members; counties not named). Same gap as 2026-12-16.",
    "date": "2026-12-31"
+  },
+  {
+   "charter": 17793,
+   "name": "NGM Employees Federal Credit Union",
+   "state": "NH",
+   "reason": "ngmcu.com is down: the homepage shows only an outage notice and /about-us/ and other pages return errors",
+   "date": "2027-01-01"
+  },
+  {
+   "charter": 7960,
+   "name": "White Sands Federal Credit Union",
+   "state": "NM",
+   "reason": "wsfcu.org/open-an-account and other pages could not be fetched (robots.txt unreadable); the homepage states no eligibility rule",
+   "date": "2027-01-01"
+  },
+  {
+   "charter": 1644,
+   "name": "Corning Federal Credit Union",
+   "state": "NY",
+   "reason": "corningcu.org pages (you-can-join, about-us) load by JavaScript and return no readable text; join and FAQ pages return errors",
+   "date": "2027-01-01"
+  },
+  {
+   "charter": 21971,
+   "name": "CPM Federal Credit Union",
+   "state": "SC",
+   "reason": "no cpmfed.com page states its field of membership; bylaws refer only to Section 5 of its charter and online joining runs through a third-party flow",
+   "date": "2027-01-01"
+  },
+  {
+   "charter": 61336,
+   "name": "Community Credit Union",
+   "state": "ND",
+   "reason": "community-credit-union.org says only that it has a 'community field of membership' and names no area or eligibility rule",
+   "date": "2027-01-01"
   }
  ]
 }
